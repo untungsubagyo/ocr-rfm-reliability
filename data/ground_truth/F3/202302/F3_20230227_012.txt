@@ -1,0 +1,39 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000012
+Kasir    : KASIR
+Customer : C0017
+------------------------------------------
+ABC SUSU/CTN
+06024      5 x    134.000         670.000
+HATARI/CTN
+02441      2 x    103.000         206.000
+TERIGU PAYUNG/SAK
+32145      3 x    219.000         657.000
+KAPAL API SUSU (CTN)
+06032      1 x    137.500         137.500
+KAPAS SELECTION/DZ
+21050      2 x     55.500         111.000
+ROMA SUPERSTAR/CTN
+02248      1 x    123.000         123.000
+BENG BENG BARU/CTN
+02257      1 x    223.500         223.500
+HOTIN CREAM/PAK
+08375     10 x     14.100         141.000
+KOMIX (SLOP)
+08043      1 x     40.000          40.000
+ANTANGIN KOTAK ISI 12/PAK
+08414      5 x     32.000         160.000
+NUTRIJEL COKLAT/PAK
+32161      3 x     27.000          81.000
+CIPTADEN 75GR PASTA/LSN
+24004      2 x     37.000          74.000
+------------------------------------------
+Subtotal       :                 2.624.000
+Bayar Tunai    :                 2.624.000
+Tot. Item      : 12 
+
+     ----- 27/02/2023 11:47:42 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

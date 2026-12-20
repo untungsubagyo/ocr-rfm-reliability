@@ -1,0 +1,17 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+DII MAS 800 BTL   150 KARTON    22.200.000
+JERIGEN 18 KG     250 PIECES     6.250.000
+MINYAK CURAH    4.500 KILOGRA   59.400.000
+------------------------------------------
+Subtotal       :                87.850.000
+Bayar Tunai    :                87.850.000
+Tot. Item      : 3 
+Customer       : C0125
+
+     ----- 27/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

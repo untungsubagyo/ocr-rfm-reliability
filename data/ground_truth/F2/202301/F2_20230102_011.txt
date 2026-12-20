@@ -1,0 +1,37 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+DII MAS 750 BTL
+   20 KARTON  x    142.000
+Diskon           -150            2.837.000
+ESEPULUH
+    1 PACK    x    120.000         120.000
+DII MAS 800 BTL
+   20 KARTON  x    152.000
+Diskon           -150            3.037.000
+SUNKARA (36)
+    5 KARTON  x     91.000         455.000
+RHEUMACYL
+    2 PACK    x    179.000         358.000
+HANSAPLAST
+    2 PACK    x     26.000          52.000
+JERIGEN 18 KG
+   30 PIECES  x     25.000         750.000
+MINYAK CURAH
+  540 KILOGRA x     14.700       7.938.000
+------------------------------------------
+Subtotal       :                15.433.000
+Bayar Tunai    :                15.433.000
+Tot. Item      : 8 
+Customer       : C0141
+
+     ----- 02/01/2023 16.16.33 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

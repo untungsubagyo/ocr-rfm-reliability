@@ -1,0 +1,39 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+LEM G
+    1 PACK    x    170.000         170.000
+BDR PUTIH
+    2 KARTON  x    149.000         298.000
+ADEM SARI
+    6 PACK    x     41.000         246.000
+DII MAS 1L BTL
+    5 KARTON  x    193.000
+Diskon           -400              963.000
+GPU 60 ML
+    1 PACK    x    168.000         168.000
+DII MAS 400 BTL
+   17 KARTON  x    163.000
+Diskon           -118            2.769.000
+LUWAK WHITE
+    1 KARTON  x    216.000         216.000
+BDR COKLAT
+    2 KARTON  x    149.000         298.000
+JOSS
+    1 PACK    x     58.000          58.000
+------------------------------------------
+Subtotal       :                 5.146.000
+Bayar Tunai    :                 5.146.000
+Tot. Item      : 9 
+Customer       : C0055
+
+     ----- 31/01/2023 11.04.55 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

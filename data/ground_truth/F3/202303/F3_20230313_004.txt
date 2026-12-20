@@ -1,0 +1,25 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000004
+Kasir    : KASIR
+Customer : C0002
+------------------------------------------
+TERIGU LENCANA MRH (SAK)
+32081      1 x    219.500         219.500
+SOKLIN 700GR/CTN
+23244      1 x     97.000          97.000
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+SLAI O LAI FAM 240G/CTN
+02597      1 x    158.000         158.000
+BENG-BENG BARU/PAK
+02282      2 x     29.000          58.000
+------------------------------------------
+Subtotal       :                   765.500
+Bayar Tunai    :                   765.500
+Tot. Item      : 5 
+
+     ----- 13/03/2023 11:00:56 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

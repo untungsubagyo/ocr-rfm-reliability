@@ -1,0 +1,48 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+HEMA STAMINA
+    1 PACK    x     59.000          59.000
+BDR PUTIH
+   10 KARTON  x    147.000       1.470.000
+ADEM SARI
+   12 PACK    x     41.000         492.000
+FAMILY 2L RVL
+   20 KARTON  x    185.000
+Diskon           -100            3.698.000
+SUNKARA (36)
+    5 KARTON  x     92.000         460.000
+CAPLANG 30ML
+    1 PACK    x    117.000         117.000
+MINYAK KITA 1L RVL
+   30 KARTON  x    162.000       4.860.000
+KOYO CABE
+    1 PACK    x    192.000         192.000
+BODREX FLU
+    1 PACK    x     44.000          44.000
+ULTRAFLU
+    2 PACK    x     71.000         142.000
+JERIGEN 18 KG
+    2 PIECES  x     25.000          50.000
+MIXAGRIP HIJAU
+    2 PACK    x     58.000         116.000
+PROMAG
+   10 PACK    x     78.000         780.000
+MINYAK CURAH
+   36 KILOGRA x     13.300         478.800
+------------------------------------------
+Subtotal       :                12.920.800
+Bayar Tunai    :                12.920.800
+Tot. Item      : 14 
+Customer       : C0066
+
+     ----- 10/03/2023 10.49.48 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

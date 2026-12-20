@@ -1,0 +1,25 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0014
+------------------------------------------
+PUCUK HARUM JASMINE 24/CTN
+03179      1 x     59.500          59.500
+MIE SEDAP GRG KOREA/CTN
+07020      1 x    106.500         106.500
+MIE SEDAP AB (CTN)
+07013      1 x    101.500         101.500
+ROMA MALKIS KELAPA KOPYOR/BJ
+02550      6 x      6.850          41.100
+BENG BENG KALPA/BOX
+02222      1 x     20.500          20.500
+------------------------------------------
+Subtotal       :                   329.100
+Bayar Tunai    :                   329.100
+Tot. Item      : 5 
+
+     ----- 19/02/2023 10:57:36 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,31 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+SHINZUI
+    1 KARTON  x    563.000         563.000
+BDR PUTIH
+    2 KARTON  x    148.000         296.000
+SURYA 16
+    5 PACK    x    306.000       1.530.000
+KUCING 3KG
+    5 KARTON  x     36.000         180.000
+SUNKARA (36)
+    2 KARTON  x     92.000         184.000
+LP KALENG BADAK
+    1 KARTON  x    120.000         120.000
+------------------------------------------
+Subtotal       :                 2.873.000
+Bayar Tunai    :                 2.873.000
+Tot. Item      : 6 
+Customer       : C0110
+
+     ----- 17/03/2023 08.51.09 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

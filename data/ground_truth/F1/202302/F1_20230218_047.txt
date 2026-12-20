@@ -1,0 +1,22 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SUKUN 2012          1 KARTON2    1.792.000
+SURYA 12            1 KARTON2    4.370.000
+DJARUM 12           1 KARTON2    4.370.000
+SUKUN PUTIH 16      3 KARTON2   11.634.000
+SUKUN PUTIH 12      3 KARTON2    9.000.000
+SAMPOERNA KRETEK    1 KARTON2    2.709.000
+JERIGEN 18 KG      35 PIECES       875.000
+MINYAK CURAH      630 KILOGRA    8.316.000
+------------------------------------------
+Subtotal       :                43.066.000
+Bayar Tunai    :                43.066.000
+Tot. Item      : 8 
+Customer       : C0049
+
+     ----- 18/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

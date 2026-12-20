@@ -1,0 +1,25 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BDR KALENG COKLA    1 KARTON       528.000
+KRATINGDENG         1 KARTON       218.000
+MAMAMIA  1/2 L      5 KARTON       950.000
+Diskon           -400              948.000
+AUTAN               1 KARTON       428.000
+KUCING 3KG          2 KARTON        70.000
+SUNKARA (36)        5 KARTON       450.000
+LP KALENG BADAK     1 KARTON       119.000
+JERIGEN 18 KG      25 PIECES       625.000
+BE 40               3 KARTON       315.000
+MINYAK CURAH      450 KILOGRA    6.637.500
+------------------------------------------
+Subtotal       :                10.330.500
+Bayar Tunai    :                10.330.500
+Tot. Item      : 10 
+Customer       : C0049
+
+     ----- 15/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

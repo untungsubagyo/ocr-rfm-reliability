@@ -1,0 +1,33 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000003
+Kasir    : KASIR
+Customer : C0018
+------------------------------------------
+BIMOLI 1LT /CTN
+10068      2 x    238.500         477.000
+TERIGU CAKRA/SAK
+32143      1 x    253.000         253.000
+KAPAL API SPC MIX (CTN)
+06133      1 x    138.000         138.000
+INDOCAFE COFFEMIX/BAG
+06153      1 x    120.500         120.500
+INDOCAFE CAPUCINO/BAG 5RTG
+06204      1 x     89.500          89.500
+LUWAK WHITE COFFIE/CTN
+03165      1 x    215.000         215.000
+MIE TELOR 3 AYAM/CTN
+07038      1 x     37.250          37.250
+INDOFOOD BUMBU SOTO/BJ
+32049     96 x      4.850         465.600
+KAPAL API 65 G/RTG
+06220      3 x     51.500         154.500
+------------------------------------------
+Subtotal       :                 1.950.350
+Bayar Tunai    :                 1.950.350
+Tot. Item      : 9 
+
+     ----- 01/03/2023 11:04:17 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,18 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+PARAMEX NYERI OT    3 PACK         117.000
+HANSAPLAST        100 PACK       2.550.000
+PARAMEX             5 PACK         490.000
+BODREX             50 PACK       4.250.000
+------------------------------------------
+Subtotal       :                 7.407.000
+Bayar Tunai    :                 7.407.000
+Tot. Item      : 4 
+Customer       : C0136
+
+     ----- 05/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

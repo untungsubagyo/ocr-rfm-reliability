@@ -1,0 +1,23 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0002
+------------------------------------------
+KOPIKAP CAPUCINO/CTN
+06169      3 x     20.500          61.500
+INDOMILK KID/CTN
+04082      1 x     90.000          90.000
+REAL GOOD /CTN ISI 60
+04073      2 x     52.000         104.000
+KAPAL API 65 G/CTN
+06219      1 x    254.000         254.000
+------------------------------------------
+Subtotal       :                   509.500
+Bayar Tunai    :                   509.500
+Tot. Item      : 4 
+
+     ----- 01/01/2023 11:04:02 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

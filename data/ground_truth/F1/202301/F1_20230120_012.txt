@@ -1,0 +1,21 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+MA'LEZAT 1L         2 KARTON       370.000
+BATU KECIL          6 PACK         285.000
+BDR PUTIH           1 KARTON       148.000
+KRATINGDENG         1 KARTON       220.000
+LP KALENG BADAK     1 KARTON       120.000
+BDR COKLAT          1 KARTON       148.000
+JOSS                1 PACK          58.000
+------------------------------------------
+Subtotal       :                 1.349.000
+Bayar Tunai    :                 1.349.000
+Tot. Item      : 7 
+Customer       : C0108
+
+     ----- 20/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

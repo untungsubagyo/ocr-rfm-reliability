@@ -1,0 +1,24 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SURYA 12           10 PACK       2.110.000
+LA 16               5 PACK       1.320.000
+SENIOR              1 KARTON2    2.900.000
+DJARUM 12           1 KARTON2    4.220.000
+SURYA 16            1 KARTON1    2.750.000
+SAMPOERNA MILD16    1 KARTON1    2.755.000
+SUKUN PUTIH 16      5 PACK         945.000
+LA BOLD 20          1 KARTON1    2.690.000
+SUKUN PUTIH 12      2 KARTON2    5.840.000
+SAMPOERNA KRETEK    5 PACK         677.500
+------------------------------------------
+Subtotal       :                26.207.500
+Bayar Tunai    :                26.207.500
+Tot. Item      : 10 
+Customer       : C0066
+
+     ----- 06/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,39 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0030
+------------------------------------------
+TERIGU LENCANA MRH (SAK)
+32081      1 x    223.000         223.000
+EKO/WING 900K/CTN "12"
+23242      2 x     52.000         104.000
+BENDERA SCT PTH (CTN)
+04002      1 x    146.500         146.500
+BENDERA SCT COKLAT (CTN)
+04003      1 x    146.500         146.500
+MIE SEDAP KARE/CTN
+07045      1 x    101.500         101.500
+MIE SEDAP ST (CTN)
+07014      1 x    101.500         101.500
+MIE SEDAP GORENG/CTN
+07051      3 x    106.500         319.500
+MIE SEDAP AB (CTN)
+07013      3 x    101.500         304.500
+TOP KOPI SUSU RTGAN/CTN
+10297      1 x    102.500         102.500
+KAPAL API 7 GR MINI MINI MINI/CTN
+06010      1 x     84.500          84.500
+SABRINA 2 LTR/CTN NEW
+10225      2 x    190.000         380.000
+TIGA SAPI/KALENG
+04116     10 x     12.000         120.000
+------------------------------------------
+Subtotal       :                 2.134.000
+Bayar Tunai    :                 2.134.000
+Tot. Item      : 12 
+
+     ----- 09/02/2023 10:16:29 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

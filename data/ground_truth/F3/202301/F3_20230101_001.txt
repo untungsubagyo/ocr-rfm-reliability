@@ -1,0 +1,25 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0014
+------------------------------------------
+ABC SUSU/CTN
+06024      1 x    135.000         135.000
+INDOMILK KID/CTN
+04082      1 x     90.000          90.000
+MILKUAT BOTOL 1500/CTN
+03089      1 x     83.000          83.000
+KAPAL API SPC MIX (RTG)
+06027      6 x     11.700          70.200
+SOSIS SO NICE/TOPLES
+02264      2 x     19.500          39.000
+------------------------------------------
+Subtotal       :                   417.200
+Bayar Tunai    :                   417.200
+Tot. Item      : 5 
+
+     ----- 01/01/2023 11:00:31 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

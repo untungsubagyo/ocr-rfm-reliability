@@ -1,0 +1,21 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+HUGO 2000           2 PACK         148.000
+BDR PUTIH           1 KARTON       148.000
+DII MAS 900 BTL     2 KARTON       352.000
+LUWAK WHITE         1 KARTON       216.000
+PARAMEX             1 PACK         100.000
+BODREX              1 PACK          88.000
+PROMAG              1 PACK          78.000
+------------------------------------------
+Subtotal       :                 1.130.000
+Bayar Tunai    :                 1.130.000
+Tot. Item      : 7 
+Customer       : C0068
+
+     ----- 17/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

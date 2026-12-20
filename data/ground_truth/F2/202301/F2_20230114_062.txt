@@ -1,0 +1,83 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000062
+Kasir    : KASIR
+------------------------------------------
+CONTREXIN
+    1 PACK    x     20.000          20.000
+BDR KALENG COKLAT
+    1 KARTON  x    525.000         525.000
+BATU KECIL
+    1 KARTON  x    560.000         560.000
+KIT SHAMPO
+    1 KARTON  x    129.000         129.000
+BODREXIN
+    2 PACK    x     41.000          82.000
+BDR PUTIH
+   32 KARTON  x    146.500       4.688.000
+SASA SANTAN 65ML (32)
+    6 KARTON  x     83.000         498.000
+AUTAN
+    1 KARTON  x    425.000         425.000
+GPU 60 ML
+    1 PACK    x    166.000         166.000
+OSKADON SP
+    1 PACK    x     37.500          37.500
+SUNKARA (36)
+    5 KARTON  x     90.000         450.000
+LUWAK WHITE
+    6 KARTON  x    212.000       1.272.000
+MAMAMIA 2L
+    1 KARTON  x    182.000         182.000
+KUDA TERBANG
+    1 KARTON  x    190.000         190.000
+CAPLANG 30ML
+    2 PACK    x    115.000         230.000
+HEMA ACTION
+    1 PACK    x     59.000          59.000
+MAMAMIA 1L
+   16 KARTON  x    182.000       2.912.000
+KOYO CABE
+    2 PACK    x    190.000         380.000
+TOLAK ANGIN 
+    3 PACK    x     36.000         108.000
+PUYER 38
+    1 PACK    x    143.000         143.000
+DIAPET 12X10 BLS
+    1 PACK    x     50.000          50.000
+MIXAGRIP
+    3 PACK    x     53.000         159.000
+RHEUMACYL
+    3 PACK    x    178.000         534.000
+LP KALENG BADAK
+    1 KARTON  x    118.000         118.000
+HANSAPLAST
+   15 PACK    x     25.500         382.500
+PARAMEX
+    2 PACK    x     98.000         196.000
+MIXAGRIP HIJAU
+    3 PACK    x     56.500         169.500
+JOSS
+    2 PACK    x     57.500         115.000
+KOMIX
+   20 PACK    x     38.000         760.000
+SIKAT FORMULA
+    1 KARTON  x    176.000         176.000
+BODREX
+    4 PACK    x     86.000         344.000
+PROMAG
+    6 PACK    x     76.500         459.000
+------------------------------------------
+Subtotal       :                16.519.500
+Bayar Tunai    :                16.519.500
+Tot. Item      : 32 
+Customer       : C0090
+
+     ----- 14/01/2023 15.02.10 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

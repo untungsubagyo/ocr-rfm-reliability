@@ -1,0 +1,31 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000005
+Kasir    : KASIR
+Customer : C0026
+------------------------------------------
+TERIGU PAYUNG/SAK
+32145      1 x    215.000         215.000
+MARIMAS/CTN
+06141      1 x    211.500         211.500
+TOP KOPI SUSU RTGAN/CTN
+10297      1 x    102.500         102.500
+BENDERA SCT COKLAT (CTN)
+04003      1 x    146.500         146.500
+SOKLIN 380GR/CTN ISI 24
+23181      2 x     97.000         194.000
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+SOSIS SO NICE/CTN
+02263      1 x    110.000         110.000
+NUTRISARI/PAK
+32021      2 x     45.500          91.000
+------------------------------------------
+Subtotal       :                 1.303.500
+Bayar Tunai    :                 1.303.500
+Tot. Item      : 8 
+
+     ----- 24/03/2023 10:08:34 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

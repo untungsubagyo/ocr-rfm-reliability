@@ -1,0 +1,17 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH           6 KARTON       879.000
+DII MAS 400 BTL     3 KARTON       465.000
+BDR COKLAT          4 KARTON       586.000
+------------------------------------------
+Subtotal       :                 1.930.000
+Bayar Tunai    :                 1.930.000
+Tot. Item      : 3 
+Customer       : C0148
+
+     ----- 26/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

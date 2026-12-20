@@ -1,0 +1,24 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+LILINKU            10 KARTON     2.440.000
+DII MAS 750 BTL    25 KARTON     3.625.000
+Diskon            -80            3.623.000
+DJARUM BLACK        2 KARTON1    5.280.000
+KIT MULTIGUNA       1 KARTON       197.000
+SURYA 12            2 KARTON2    8.440.000
+LA 16               1 KARTON1    2.640.000
+SENIOR              1 KARTON2    2.900.000
+SURYA 16            2 KARTON1    5.500.000
+LA BOLD 20          1 KARTON1    2.690.000
+------------------------------------------
+Subtotal       :                33.662.000
+Bayar Tunai    :                33.662.000
+Tot. Item      : 9 
+Customer       : C0074
+
+     ----- 10/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

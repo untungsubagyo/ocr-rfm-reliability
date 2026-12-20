@@ -1,0 +1,29 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+DII MAS 750 BTL
+    1 KARTON  x    155.000         155.000
+MIWON 250G
+    1 PACK    x    109.000         109.000
+KUCING 3KG
+    2 KARTON  x     36.000          72.000
+FAMILY 1L RVL
+    2 KARTON  x    190.000         380.000
+BE 40
+    1 KARTON  x    106.000         106.000
+------------------------------------------
+Subtotal       :                   822.000
+Bayar Tunai    :                   822.000
+Tot. Item      : 5 
+Customer       : C0120
+
+     ----- 09/02/2023 09.17.56 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

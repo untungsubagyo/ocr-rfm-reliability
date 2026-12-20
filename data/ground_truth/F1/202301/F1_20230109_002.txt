@@ -1,0 +1,22 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SBY TIPIS           1 KARTON       176.000
+MIXADIN             1 PACK          55.000
+MAMAMIA 1L         20 KARTON     3.700.000
+Diskon           -100            3.698.000
+PUYER 38            1 PACK         145.000
+PARAMEX             1 PACK         100.000
+BODREX              2 PACK         176.000
+PROMAG              2 PACK         156.000
+------------------------------------------
+Subtotal       :                 4.468.000
+Bayar Tunai    :                 4.468.000
+Tot. Item      : 7 
+Customer       : C0045
+
+     ----- 09/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

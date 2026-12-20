@@ -1,0 +1,67 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+ENTROSTOP
+    1 PACK    x     79.000          79.000
+PMH
+    1 PACK    x     52.000          52.000
+KAPAK 5ML
+    2 PACK    x    107.000         214.000
+BODREXIN
+    3 PACK    x     42.000         126.000
+MIXADIN
+    1 PACK    x     54.000          54.000
+SALONPAS
+    2 PACK    x     68.000         136.000
+INZANA
+    1 PACK    x     22.500          22.500
+POLDANMIG
+    1 PACK    x     80.000          80.000
+CAPLANG 30ML
+    2 PACK    x    116.000         232.000
+PUYER 38
+    2 PACK    x    144.000         288.000
+BODREX EXTRA
+    2 PACK    x     47.000          94.000
+BODREX MIGRA 
+    2 PACK    x     50.000         100.000
+MIXAGRIP
+    2 PACK    x     54.000         108.000
+BALSEM LANG
+    1 PACK    x     94.000          94.000
+RHEUMACYL
+    1 PACK    x    179.000         179.000
+GELIGA
+    1 PACK    x     94.000          94.000
+ULTRAFLU
+    1 PACK    x     70.500          70.500
+KAPAK 10ML
+    1 PACK    x    167.000         167.000
+HANSAPLAST
+   10 PACK    x     26.000         260.000
+OSKADON
+    1 PACK    x     78.000          78.000
+MIXAGRIP HIJAU
+    2 PACK    x     57.000         114.000
+KOMIX
+   15 PACK    x     38.250         573.750
+BODREX
+    1 PACK    x     87.000          87.000
+PROMAG
+    5 PACK    x     77.000         385.000
+------------------------------------------
+Subtotal       :                 3.687.750
+Bayar Tunai    :                 3.687.750
+Tot. Item      : 24 
+Customer       : C0049
+
+     ----- 15/01/2023 12.36.22 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

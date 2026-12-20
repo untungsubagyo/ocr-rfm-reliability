@@ -1,0 +1,25 @@
+TOKO F2
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+DII MAS 750 BTL    20 KARTON     3.100.000
+Diskon           -100            3.098.000
+DII MAS 400 BTL     5 KARTON       825.000
+Diskon           -400              823.000
+SUNKARA (36)        3 KARTON       273.000
+BE 40               5 KARTON       525.000
+------------------------------------------
+Subtotal       :                 4.673.000
+Bayar Tunai    :                 4.673.000
+Tot. Item      : 4 
+Customer       : C0096
+
+     ----- 06/02/2023 07.07.05 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+
+i

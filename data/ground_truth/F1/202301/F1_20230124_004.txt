@@ -1,0 +1,21 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SURYA 12           10 PACK       2.185.000
+DIVO                5 PACK         875.000
+SURYA 16            5 PACK       1.450.000
+SUKUN PUTIH 16     10 PACK       1.890.000
+SUKUN PUTIH 12      1 KARTON2    2.920.000
+INTER 12            2 PACK         874.000
+SAMPOERNA KRETEK    5 PACK         677.500
+------------------------------------------
+Subtotal       :                10.871.500
+Bayar Tunai    :                10.871.500
+Tot. Item      : 7 
+Customer       : C0054
+
+     ----- 24/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

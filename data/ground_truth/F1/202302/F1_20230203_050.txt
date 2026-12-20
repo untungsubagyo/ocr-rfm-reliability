@@ -1,0 +1,24 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SHINZUI             1 KARTON       560.000
+ADEM SARI           2 KARTON2    1.910.000
+REMASON             5 PACK         415.000
+KRATINGDENG        10 KARTON     2.160.000
+LP BOTOL BADAK 5    3 KARTON       417.000
+KOYO CABE           5 PACK         950.000
+RHEUMACYL           5 PACK         890.000
+ANTIMO              1 PACK IS      265.000
+JOSS                4 KARTON     2.740.000
+KOMIX              50 PACK       1.900.000
+------------------------------------------
+Subtotal       :                12.207.000
+Bayar Tunai    :                12.207.000
+Tot. Item      : 10 
+Customer       : C0134
+
+     ----- 03/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

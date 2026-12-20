@@ -1,0 +1,16 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+DII MAS 400 BTL     2 KARTON       320.000
+MAMAMIA 1L          6 KARTON     1.140.000
+------------------------------------------
+Subtotal       :                 1.460.000
+Bayar Tunai    :                 1.460.000
+Tot. Item      : 2 
+Customer       : C0137
+
+     ----- 30/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

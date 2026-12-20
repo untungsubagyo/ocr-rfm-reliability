@@ -1,0 +1,41 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+LA 16 
+    3 PACK    x    264.000         792.000
+SENIOR
+    2 KARTON2 x  2.900.000       5.800.000
+DJARUM 12
+    2 KARTON2 x  4.220.000       8.440.000
+SURYA 16
+    2 KARTON1 x  2.900.000       5.800.000
+SAMPOERNA MILD16 
+    5 PACK    x    275.500       1.377.500
+SUKUN PUTIH 16
+    1 KARTON2 x  3.778.000       3.778.000
+234
+    5 PACK    x    171.750         858.750
+SUKUN PUTIH 12
+    1 KARTON2 x  2.920.000       2.920.000
+SUKUN PUTIH 12
+   10 PACK    x    146.000       1.460.000
+SAMPOERNA KRETEK (EDISI)
+    5 PACK    x    135.500         677.500
+234 REFILL
+    5 PACK    x    183.000         915.000
+------------------------------------------
+Subtotal       :                32.818.750
+Bayar Tunai    :                32.818.750
+Tot. Item      : 11 
+Customer       : C0060
+
+     ----- 18/01/2023 09.13.36 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

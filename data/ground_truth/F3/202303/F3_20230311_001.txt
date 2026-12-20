@@ -1,0 +1,27 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0011
+------------------------------------------
+MIE SUKSES 2 GORENG/CTN
+07076      1 x     81.000          81.000
+EKOMIE 2000"12RTG"/CTN
+07068      2 x     71.000         142.000
+MINYAK KITA 1 LTR/CTN
+10141      1 x    175.000         175.000
+INDOMILK KID/CTN
+04082      2 x     90.000         180.000
+MIE SEDAP AB (CTN)
+07013      2 x    101.000         202.000
+ADEM SARI CHINGKU KALENG/BJ
+08377     12 x      5.750          69.000
+------------------------------------------
+Subtotal       :                   849.000
+Bayar Tunai    :                   849.000
+Tot. Item      : 6 
+
+     ----- 11/03/2023 10:55:58 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

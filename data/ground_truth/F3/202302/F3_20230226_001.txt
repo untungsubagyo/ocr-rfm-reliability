@@ -1,0 +1,33 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0004
+------------------------------------------
+INDOMIE GORENG GEPREK/CTN
+07056      4 x    111.500         446.000
+ROMA KELAPA "28"/CTN
+02297      1 x    216.500         216.500
+EKOMIE 2000"12RTG"/CTN
+07068      3 x     70.750         212.250
+EKO/WING 900K/CTN "12"
+23242      2 x     52.000         104.000
+MAMALIME 55ML/CTN 1000AN
+23096      1 x     56.000          56.000
+INDOMILK KID/CTN
+04082      4 x     89.000         356.000
+ZINC RTG (CTN)
+24139      1 x     87.500          87.500
+SISRI GULA BATU/CTN
+06090      1 x    196.000         196.000
+INDOMIE AB/SOTO(CTN)
+07017      8 x    105.000         840.000
+------------------------------------------
+Subtotal       :                 2.514.250
+Bayar Tunai    :                 2.514.250
+Tot. Item      : 9 
+
+     ----- 26/02/2023 11:30:54 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

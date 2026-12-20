@@ -1,0 +1,41 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000005
+Kasir    : KASIR
+Customer : C0032
+------------------------------------------
+EKOMIE 3.6/CTN
+10380000      3 x     59.500         178.500
+INDOMILK KID/CTN
+04082      5 x     89.500         447.500
+SOKLIN PK/CTN
+23148      3 x     56.000         168.000
+SOKLIN CAIR RTG 500/CTN
+23019      3 x     45.500         136.500
+MIE SEDAP AB (CTN)
+07013      4 x    101.350         405.400
+MIE SEDAP GORENG/CTN
+07051      4 x    106.400         425.600
+MIE SEDAP ST (CTN)
+07014      2 x    101.350         202.700
+MIE SEDAP KARE/CTN
+07045      2 x    101.350         202.700
+TEPUNG KTN ROSEBRND 500/CTN
+05005      1 x    176.000         176.000
+TOP KOPI CAPUCINNO/CTN
+10306      1 x    172.000         172.000
+KAPAL API 65 G/CTN
+06219      1 x    254.500         254.500
+INDOCAFE COFFEMIX/BAG
+06153      1 x    120.500         120.500
+NABATI WAFER 5000/CTN
+02688      1 x    102.000         102.000
+------------------------------------------
+Subtotal       :                 2.991.900
+Bayar Tunai    :                 2.991.900
+Tot. Item      : 13 
+
+     ----- 04/02/2023 10:54:55 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

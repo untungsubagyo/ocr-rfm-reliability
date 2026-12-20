@@ -1,0 +1,25 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+MA'LEZAT 1L
+    1 KARTON  x    185.000         185.000
+MIWON 50G
+    1 PACK    x     56.500          56.500
+SASA SANTAN 65ML (32)
+    1 KARTON  x     85.000          85.000
+------------------------------------------
+Subtotal       :                   326.500
+Bayar Tunai    :                   326.500
+Tot. Item      : 3 
+Customer       : C0122
+
+     ----- 19/01/2023 09.11.07 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

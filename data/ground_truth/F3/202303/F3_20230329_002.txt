@@ -1,0 +1,25 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0025
+------------------------------------------
+INDOMILK KID/CTN
+04082      1 x     90.000          90.000
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+ABC SUSU/CTN
+06024      1 x    135.000         135.000
+MAMALIME 115ML/CTN
+23033      1 x     37.000          37.000
+ROMA KELAPA 350GR (BJ)
+02201      7 x      8.050          56.350
+------------------------------------------
+Subtotal       :                   551.350
+Bayar Tunai    :                   551.350
+Tot. Item      : 5 
+
+     ----- 29/03/2023 10:19:34 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

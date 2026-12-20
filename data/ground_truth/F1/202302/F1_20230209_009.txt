@@ -1,0 +1,19 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BODREXIN           15 PACK         615.000
+HEMA JRENG         36 PACK       2.700.000
+SANGOBION          48 PACK       2.976.000
+HEMA ACTION        48 PACK       2.832.000
+BODREX            100 PACK       8.400.000
+------------------------------------------
+Subtotal       :                17.523.000
+Bayar Tunai    :                17.523.000
+Tot. Item      : 5 
+Customer       : C0123
+
+     ----- 09/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

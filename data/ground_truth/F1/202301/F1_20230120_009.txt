@@ -1,0 +1,19 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SENIOR              1 KARTON2    2.980.000
+SURYA 16            1 KARTON1    2.900.000
+SAMPOERNA MILD16    1 KARTON1    2.900.000
+SUKUN PUTIH 12      2 KARTON2    5.840.000
+SAMPOERNA KRETEK   10 PACK       1.355.000
+------------------------------------------
+Subtotal       :                15.975.000
+Bayar Tunai    :                15.975.000
+Tot. Item      : 5 
+Customer       : C0066
+
+     ----- 20/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

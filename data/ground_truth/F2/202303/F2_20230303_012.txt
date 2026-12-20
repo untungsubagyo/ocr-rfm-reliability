@@ -1,0 +1,27 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+LUWAK WHITE
+    1 KARTON  x    216.000         216.000
+MAMAMIA 2L
+    2 KARTON  x    190.000         380.000
+JERIGEN 18 KG
+    5 PIECES  x     25.000         125.000
+MINYAK CURAH
+   90 KILOGRA x     13.500       1.215.000
+------------------------------------------
+Subtotal       :                 1.936.000
+Bayar Tunai    :                 1.936.000
+Tot. Item      : 4 
+Customer       : C0094
+
+     ----- 03/03/2023 09.50.12 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

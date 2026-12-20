@@ -1,0 +1,25 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BATU KECIL          1 KARTON       565.000
+DII MAS 750 BTL    20 KARTON     3.060.000
+Diskon           -100            3.058.000
+MIWON 50G           1 KARTON       665.000
+ADEM SARI           1 KARTON2      965.000
+MIWON 250G          1 KARTON       855.000
+AUTAN               1 KARTON       430.000
+MIWON 5.000         1 KARTON       350.000
+HANSAPLAST          5 PACK         132.500
+JERIGEN 18 KG      10 PIECES       250.000
+MINYAK CURAH      180 KILOGRA    2.628.000
+------------------------------------------
+Subtotal       :                 9.860.500
+Bayar Tunai    :                 9.860.500
+Tot. Item      : 10 
+Customer       : C0072
+
+     ----- 30/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

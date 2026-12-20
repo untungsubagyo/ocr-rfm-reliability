@@ -1,0 +1,18 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+DII MAS 900 BTL     1 KARTON       176.000
+MINYAK KITA 1L R    3 KARTON       486.000
+MAMAMIA 1L          3 KARTON       570.000
+PROMAG              2 PACK         156.000
+------------------------------------------
+Subtotal       :                 1.388.000
+Bayar Tunai    :                 1.388.000
+Tot. Item      : 4 
+Customer       : C0067
+
+     ----- 24/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

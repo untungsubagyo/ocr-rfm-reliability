@@ -1,0 +1,19 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+KRATINGDENG        10 KARTON     2.230.000
+AUTAN              10 KARTON     4.250.000
+RHEUMACYL          24 PACK       4.224.000
+HANSAPLAST        100 PACK       2.450.000
+SIKAT FORMULA      25 KARTON     4.350.000
+------------------------------------------
+Subtotal       :                17.504.000
+Bayar Tunai    :                17.504.000
+Tot. Item      : 5 
+Customer       : C0050
+
+     ----- 28/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

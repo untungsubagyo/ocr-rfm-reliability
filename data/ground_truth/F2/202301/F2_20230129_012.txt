@@ -1,0 +1,43 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+SUKUN 2012
+    2 KARTON2 x  1.792.000       3.584.000
+DIPLOMAT
+    5 PACK    x    205.000       1.025.000
+SURYA 12
+    2 KARTON2 x  4.370.000       8.740.000
+LA 16 
+    1 KARTON1 x  2.790.000       2.790.000
+SENIOR
+    1 KARTON2 x  2.980.000       2.980.000
+DJARUM 12
+    2 KARTON2 x  4.370.000       8.740.000
+SURYA 16
+    2 KARTON1 x  2.900.000       5.800.000
+SUKUN PUTIH 16
+    7 KARTON2 x  3.878.000      27.146.000
+234
+   10 PACK    x    171.750       1.717.500
+LA BOLD 20
+    1 KARTON1 x  2.890.000       2.890.000
+SUKUN PUTIH 12
+   15 KARTON2 x  3.000.000      45.000.000
+SAMPOERNA KRETEK (EDISI)
+    1 KARTON2 x  2.709.000       2.709.000
+------------------------------------------
+Subtotal       :               113.121.504
+Bayar Tunai    :               113.121.504
+Tot. Item      : 12 
+Customer       : C0049
+
+     ----- 29/01/2023 12.29.11 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

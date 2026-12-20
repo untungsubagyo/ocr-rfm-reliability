@@ -1,0 +1,25 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0008
+------------------------------------------
+MARIMAS (PAK)
+06123      1 x     36.000          36.000
+ROMA MALKIST ABON PAK135/BJ
+02669      6 x      5.200          31.200
+ROMA KELAPA "28"/CTN
+02297      1 x    216.500         216.500
+NUTRISARI/PAK
+32021      3 x     45.500         136.500
+KAPAL API 165 GR/BJ
+06224     10 x     12.250         122.500
+------------------------------------------
+Subtotal       :                   542.700
+Bayar Tunai    :                   542.700
+Tot. Item      : 5 
+
+     ----- 01/03/2023 10:52:03 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

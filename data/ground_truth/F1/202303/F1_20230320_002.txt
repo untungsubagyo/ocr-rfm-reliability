@@ -1,0 +1,18 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SURYA 12            1 KARTON2    4.500.000
+SUKUN PUTIH 16      1 KARTON2    3.978.000
+SUKUN PUTIH 12      1 KARTON2    3.080.000
+234 REFILL          1 KARTON1    1.836.000
+------------------------------------------
+Subtotal       :                13.394.000
+Bayar Tunai    :                13.394.000
+Tot. Item      : 4 
+Customer       : C0045
+
+     ----- 20/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

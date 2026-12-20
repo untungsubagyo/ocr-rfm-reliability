@@ -1,0 +1,31 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000013
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH
+    2 KARTON  x    147.000         294.000
+COFFE MIX
+    1 PACK    x    121.000         121.000
+MAMAMIA 1L
+    2 KARTON  x    185.000         370.000
+JERIGEN 18 KG
+    1 PIECES  x     25.000          25.000
+PARAMEX
+    1 PACK    x     99.000          99.000
+MINYAK CURAH
+   18 KILOGRA x     14.800         266.400
+------------------------------------------
+Subtotal       :                 1.175.400
+Bayar Tunai    :                 1.175.400
+Tot. Item      : 6 
+Customer       : C0056
+
+     ----- 17/01/2023 15.21.09 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

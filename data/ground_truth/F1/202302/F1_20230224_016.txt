@@ -1,0 +1,19 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SALONPAS            1 PACK          69.000
+DIAPET 12X10 BLS    1 PACK          52.000
+HANSAPLAST          3 PACK          79.500
+BE 40               1 KARTON       106.000
+SIKAT FORMULA       1 KARTON       178.000
+------------------------------------------
+Subtotal       :                   484.500
+Bayar Tunai    :                   484.500
+Tot. Item      : 5 
+Customer       : C0097
+
+     ----- 24/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

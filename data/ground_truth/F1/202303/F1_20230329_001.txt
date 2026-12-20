@@ -1,0 +1,16 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH          20 KARTON     2.940.000
+BDR COKLAT         15 KARTON     2.205.000
+------------------------------------------
+Subtotal       :                 5.145.000
+Bayar Tunai    :                 5.145.000
+Tot. Item      : 2 
+Customer       : C0091
+
+     ----- 29/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

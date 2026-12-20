@@ -1,0 +1,35 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0011
+------------------------------------------
+PUCUK HARUM JASMINE 24/CTN
+03179      1 x     59.500          59.500
+POCARI SWEAT 350ML (CTN)
+03017      1 x    122.000         122.000
+TEPUNG BRS ROSEBRND 500/CTN
+05006      1 x    113.000         113.000
+SOKLIN PK/CTN
+23148      1 x     56.000          56.000
+FLORIDINA/CTN ISI 12
+03119      1 x     28.500          28.500
+EKOMIE 2000"12RTG"/CTN
+07068      2 x     71.000         142.000
+DAIA PK (CTN)
+23115      1 x     56.000          56.000
+MAMALIME 115ML/CTN
+23033      2 x     37.000          74.000
+INDOFOOD S EX PDS 140
+10105     12 x      5.950          71.400
+LARUTAN K-3 KALENG/BJ
+03077     12 x      5.050          60.600
+------------------------------------------
+Subtotal       :                   783.000
+Bayar Tunai    :                   783.000
+Tot. Item      : 10 
+
+     ----- 17/02/2023 10:30:12 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

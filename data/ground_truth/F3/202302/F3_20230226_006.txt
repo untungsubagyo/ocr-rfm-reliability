@@ -1,0 +1,21 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000006
+Kasir    : KASIR
+Customer : C0036
+------------------------------------------
+TOP KOPI 165GR/CTN "24"
+10296      1 x    243.500         243.500
+ROMA MALKIS KELAPA KOPYOR/BJ
+02550     12 x      6.850          82.200
+ANTANGIN PIL (PAK)
+08259      1 x     57.500          57.500
+------------------------------------------
+Subtotal       :                   383.200
+Bayar Tunai    :                   383.200
+Tot. Item      : 3 
+
+     ----- 26/02/2023 12:10:57 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,21 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+DIPLOMAT            1 KARTON2    4.098.600
+SURYA 12            3 KARTON2   13.110.000
+SAMPOERNA MILD16   10 KARTON1   28.998.000
+234                 3 KARTON2   10.297.800
+SAMPOERNA KRETEK    2 KARTON2    5.418.000
+GG KRETEK           2 KARTON2    5.440.000
+JERIGEN 18 KG      33 PIECES       825.000
+------------------------------------------
+Subtotal       :                68.187.400
+Bayar Tunai    :                68.187.400
+Tot. Item      : 7 
+Customer       : C0144
+
+     ----- 01/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

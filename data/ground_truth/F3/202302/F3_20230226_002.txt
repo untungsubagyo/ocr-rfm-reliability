@@ -1,0 +1,39 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0038
+------------------------------------------
+ZINC RTG (CTN)
+24139      2 x     87.500         175.000
+DAVOS (BAL)
+09059      1 x     90.000          90.000
+PIKOPI AREN/CTN
+06110      1 x    112.000         112.000
+INDOCAFE COFFEMIX (CTN)
+06093      1 x    599.000         599.000
+SISRI GULA BATU/CTN
+06090      1 x    196.000         196.000
+ANGETSARI SUSUJAHE 5X5/CTN
+06205      1 x    224.500         224.500
+KECAP SEDAP SCT 500/CTN
+10080      1 x     75.000          75.000
+LARUTAN BOTOL JUMBO/CTN"24"
+08393      1 x    137.000         137.000
+KAPAL API 165 GR/CTN
+06223      1 x    238.500         238.500
+KISS SAK 150G(CTN)
+09084      1 x    130.000         130.000
+ROMA KELAPA "28"/CTN
+02297      2 x    216.500         433.000
+MAMALIME 55ML/CTN 1000AN
+23096      1 x     56.500          56.500
+------------------------------------------
+Subtotal       :                 2.466.500
+Bayar Tunai    :                 2.466.500
+Tot. Item      : 12 
+
+     ----- 26/02/2023 11:35:57 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

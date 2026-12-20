@@ -1,0 +1,41 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0011
+------------------------------------------
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+MIE SEDAP AB (CTN)
+07013      1 x    100.500         100.500
+MIE SEDAP GORENG/CTN
+07051      1 x    105.300         105.300
+MIE SEDAP ST (CTN)
+07014      1 x    100.500         100.500
+MIE SUKSES 2 KUAH/CTN
+07075      1 x     78.000          78.000
+BENDERA SCT PTH (CTN)
+04002      2 x    146.500         293.000
+KECAP SEDAP SCT 500/CTN
+10080      1 x     75.000          75.000
+MAMALIME 230ML/CTN
+25093      2 x     78.000         156.000
+TOP KOPI AREN/CTN
+06213      1 x    153.500         153.500
+LAVENDA (RTG)
+22003      8 x      4.500          36.000
+ANTANGIN KOTAK ISI 12/PAK
+08414      3 x     33.000          99.000
+CIPTADEN 75GR PASTA/LSN
+24004      1 x     37.000          37.000
+CIPTADEN PASTA 35 GR MINI/LSN
+24137      1 x     15.000          15.000
+------------------------------------------
+Subtotal       :                 1.481.800
+Bayar Tunai    :                 1.481.800
+Tot. Item      : 13 
+
+     ----- 28/03/2023 10:43:17 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,17 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH           1 KARTON       149.000
+JERIGEN 18 KG       1 PIECES        25.000
+MINYAK CURAH       18 KILOGRA      264.600
+------------------------------------------
+Subtotal       :                   438.600
+Bayar Tunai    :                   438.600
+Tot. Item      : 3 
+Customer       : C0095
+
+     ----- 25/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,51 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+SHINZUI
+    1 KARTON  x    562.000         562.000
+DII MAS 750 BTL
+    2 KARTON  x    155.000         310.000
+SALONPAS
+    1 PACK    x     68.000          68.000
+HEMA JRENG
+    2 PACK    x     76.000         152.000
+RAKYAT 900 RVL
+    1 KARTON  x    176.000         176.000
+DII MAS 800 BTL
+    2 KARTON  x    165.000         330.000
+TOKAI
+    3 PACK    x     85.000         255.000
+MAMAMIA 1L
+    1 KARTON  x    190.000         190.000
+SALEP 88 
+    1 PACK    x    121.000         121.000
+MIXAGRIP
+    1 PACK    x     54.000          54.000
+RHEUMACYL
+    1 PACK    x    179.000         179.000
+ULTRAFLU
+    1 PACK    x     70.500          70.500
+ANTIMO
+   10 PIECES  x      4.000          40.000
+MIXAGRIP HIJAU
+    1 PACK    x     57.000          57.000
+SIKAT FORMULA
+    1 KARTON  x    177.000         177.000
+LP KALENG ANAK K3
+    1 KARTON  x    110.000         110.000
+------------------------------------------
+Subtotal       :                 2.851.500
+Bayar Tunai    :                 2.851.500
+Tot. Item      : 16 
+Customer       : C0105
+
+     ----- 28/02/2023 10.06.16 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

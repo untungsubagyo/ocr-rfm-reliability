@@ -1,0 +1,41 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000052
+Kasir    : KASIR
+------------------------------------------
+BATU KECIL
+    5 KARTON  x    560.000       2.800.000
+BDR PUTIH
+  100 KARTON  x    147.500      14.750.000
+KRATINGDENG
+   10 KARTON  x    216.000       2.160.000
+HEMA JRENG
+    1 KARTON1 x  1.350.000       1.350.000
+TOKAI
+   60 PACK    x     84.500       5.070.000
+BDR KALENG PUTIH
+    5 KARTON  x    525.000       2.625.000
+BDR COKLAT
+   50 KARTON  x    147.500       7.375.000
+JOSS
+    1 KARTON  x    685.000         685.000
+KOMIX
+  150 PACK    x     38.000       5.700.000
+SIKAT FORMULA
+    2 KARTON  x    176.000         352.000
+PROMAG
+   45 PACK    x     76.500       3.442.500
+------------------------------------------
+Subtotal       :                46.309.500
+Bayar Tunai    :                46.309.500
+Tot. Item      : 11 
+Customer       : C0058
+
+     ----- 03/02/2023 08.26.39 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

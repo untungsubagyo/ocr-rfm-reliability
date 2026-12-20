@@ -1,0 +1,21 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH           7 KARTON     1.043.000
+DII MAS 800 BTL    10 KARTON     1.650.000
+Diskon           -200            1.648.000
+LUWAK WHITE         2 KARTON       432.000
+MAMAMIA 1L         10 KARTON     1.900.000
+Diskon           -200            1.898.000
+BDR COKLAT          3 KARTON       447.000
+------------------------------------------
+Subtotal       :                 5.432.000
+Bayar Tunai    :                 5.432.000
+Tot. Item      : 5 
+Customer       : C0151
+
+     ----- 27/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

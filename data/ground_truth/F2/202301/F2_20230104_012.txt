@@ -1,0 +1,23 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+JERIGEN 18 KG
+    1 PIECES  x     25.000          25.000
+MINYAK CURAH
+   18 KILOGRA x     14.500         261.000
+------------------------------------------
+Subtotal       :                   286.000
+Bayar Tunai    :                   286.000
+Tot. Item      : 2 
+Customer       : C0059
+
+     ----- 04/01/2023 09.40.04 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

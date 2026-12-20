@@ -1,0 +1,25 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000013
+Kasir    : KASIR
+Customer : C0033
+------------------------------------------
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+MIE SEDAP GORENG/CTN
+07051      1 x    105.300         105.300
+GPU LANG 60/BJ
+08207      6 x     14.250          85.500
+PROTEX MRH (BJ)
+21005      6 x      3.000          18.000
+KOPIKO SAK (BJ)
+09091      5 x      8.250          41.250
+------------------------------------------
+Subtotal       :                   483.050
+Bayar Tunai    :                   483.050
+Tot. Item      : 5 
+
+     ----- 18/03/2023 12:14:17 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

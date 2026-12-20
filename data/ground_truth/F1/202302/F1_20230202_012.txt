@@ -1,0 +1,19 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+OSKADON SP         40 PACK       1.500.000
+SUNKARA (36)       50 KARTON     4.400.000
+RHEUMACYL         120 PACK      21.120.000
+OSKADON            80 PACK       6.040.000
+KUKUBIMA            3 KARTON     1.944.000
+------------------------------------------
+Subtotal       :                35.004.000
+Bayar Tunai    :                35.004.000
+Tot. Item      : 5 
+Customer       : C0117
+
+     ----- 02/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

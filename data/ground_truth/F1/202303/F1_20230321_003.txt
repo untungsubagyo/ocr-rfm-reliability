@@ -1,0 +1,18 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BATU KECIL          3 KARTON     1.689.000
+LA 16               5 PACK       1.395.000
+DJARUM 12          10 PACK       2.250.000
+LA BOLD 20          5 PACK       1.445.000
+------------------------------------------
+Subtotal       :                 6.779.000
+Bayar Tunai    :                 6.779.000
+Tot. Item      : 4 
+Customer       : C0071
+
+     ----- 21/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

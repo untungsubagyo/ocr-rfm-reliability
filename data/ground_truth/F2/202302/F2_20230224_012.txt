@@ -1,0 +1,29 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+MINYAK KITA 5L (4)
+    2 KARTON  x    270.000         540.000
+SUNKARA (36)
+    1 KARTON  x     92.000          92.000
+MAMAMIA 1L
+    2 KARTON  x    190.000         380.000
+JERIGEN 18 KG
+    3 PIECES  x     25.000          75.000
+MINYAK CURAH
+   54 KILOGRA x     13.600         734.400
+------------------------------------------
+Subtotal       :                 1.821.400
+Bayar Tunai    :                 1.821.400
+Tot. Item      : 5 
+Customer       : C0099
+
+     ----- 24/02/2023 09.27.20 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

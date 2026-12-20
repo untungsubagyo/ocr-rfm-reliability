@@ -1,0 +1,37 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+ESEPULUH
+    5 PACK    x    119.000         595.000
+MEXTRIL
+    5 PACK    x     53.000         265.000
+MIXAGRIP
+    5 PACK    x     52.500         262.500
+RHEUMACYL
+   10 PACK    x    175.500       1.755.000
+ULTRAFLU
+   10 PACK    x     68.750         687.500
+PARAMEX
+    5 PACK    x     96.500         482.500
+MIXAGRIP HIJAU
+    5 PACK    x     54.500         272.500
+BODREX
+   10 PACK    x     83.500         835.000
+PROMAG
+   10 PACK    x     75.500         755.000
+------------------------------------------
+Subtotal       :                 5.910.000
+Bayar Tunai    :                 5.910.000
+Tot. Item      : 9 
+Customer       : C0133
+
+     ----- 05/03/2023 12.30.21 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

@@ -1,0 +1,20 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH           4 KARTON       588.000
+ALIBABA 18 L        1 KARTON       243.000
+MINYAK KITA 1L R    3 KARTON       486.000
+BDR COKLAT          1 KARTON       147.000
+JERIGEN 18 KG      15 PIECES       375.000
+MINYAK CURAH      270 KILOGRA    3.564.000
+------------------------------------------
+Subtotal       :                 5.403.000
+Bayar Tunai    :                 5.403.000
+Tot. Item      : 6 
+Customer       : C0093
+
+     ----- 31/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

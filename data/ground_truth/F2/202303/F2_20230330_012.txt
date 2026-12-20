@@ -1,0 +1,29 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+SURYA 12
+    1 PACK    x    226.000         226.000
+DII MAS 900 BTL
+    2 KARTON  x    173.000         346.000
+SUKUN PUTIH 16
+    1 PACK    x    200.000         200.000
+SUNKARA (36)
+    1 KARTON  x     91.000          91.000
+SUKUN PUTIH 12
+    2 PACK    x    155.000         310.000
+------------------------------------------
+Subtotal       :                 1.173.000
+Bayar Tunai    :                 1.173.000
+Tot. Item      : 5 
+Customer       : C0084
+
+     ----- 30/03/2023 09.42.22 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

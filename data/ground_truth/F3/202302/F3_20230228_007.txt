@@ -1,0 +1,29 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000007
+Kasir    : KASIR
+Customer : C0009
+------------------------------------------
+SOKLIN 380GR/CTN ISI 24
+23181      1 x     97.000          97.000
+EKOMIE 2000"12RTG"/CTN
+07068      1 x     71.000          71.000
+BENDERA SCT PTH (CTN)
+04002      1 x    146.500         146.500
+TEPUNG PADI/PAK
+32175      1 x     57.000          57.000
+SASA 250GR/BJ
+10308     10 x     12.300         123.000
+ROYAL SOFT RTG 500/RTG
+23198      4 x      4.600          18.400
+INDOFOOD RACIK AYAM GR/RTG
+10014      3 x     15.250          45.750
+------------------------------------------
+Subtotal       :                   558.650
+Bayar Tunai    :                   558.650
+Tot. Item      : 7 
+
+     ----- 28/02/2023 11:31:19 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

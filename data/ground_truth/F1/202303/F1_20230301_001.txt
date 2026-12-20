@@ -1,0 +1,17 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+1001 MA             3 PACK         102.000
+MIXADIN             3 PACK         162.000
+DII MAS 900 BTL     5 KARTON       880.000
+------------------------------------------
+Subtotal       :                 1.144.000
+Bayar Tunai    :                 1.144.000
+Tot. Item      : 3 
+Customer       : C0103
+
+     ----- 01/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

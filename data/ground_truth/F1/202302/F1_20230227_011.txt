@@ -1,0 +1,17 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SUNKARA (36)        1 KARTON        91.000
+JERIGEN 18 KG       4 PIECES       100.000
+MINYAK CURAH       72 KILOGRA      972.000
+------------------------------------------
+Subtotal       :                 1.163.000
+Bayar Tunai    :                 1.163.000
+Tot. Item      : 3 
+Customer       : C0147
+
+     ----- 27/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

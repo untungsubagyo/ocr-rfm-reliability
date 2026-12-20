@@ -1,0 +1,59 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0030
+------------------------------------------
+TERIGU LENCANA MRH (SAK)
+32081      1 x    225.500         225.500
+TERIGU SEGITIGA (SAK)
+32082      1 x    247.000         247.000
+PATI GA 25KG/ZAK
+32083      1 x    202.500         202.500
+SABRINA 2 LTR/CTN NEW
+10225      1 x    183.500         183.500
+MINYAK KITA 1 LTR/CTN
+10141      2 x    175.000         350.000
+GOODAY CAPUCINO/CTN
+06228      1 x    193.000         193.000
+GOODDAY MOCA/COCOCINO/BAG
+06190      1 x     56.000          56.000
+MIE SEDAP KARE/CTN
+07045      1 x    101.500         101.500
+MIE SEDAP GORENG/CTN
+07051      2 x    106.500         213.000
+MIE SEDAP GRG KOREA/CTN
+07020      1 x    106.500         106.500
+POPMIE BESAR/CTN
+07007      2 x     98.000         196.000
+SOKLIN 380GR/CTN ISI 24
+23181      2 x     97.500         195.000
+SOKLIN PK/CTN
+23148      2 x     55.500         111.000
+SOKLIN 700GR/CTN
+23244      1 x     97.500          97.500
+ABC SUSU/CTN
+06024      1 x    136.000         136.000
+TOP KOPI SUSU RTGAN/CTN
+10297      1 x    102.500         102.500
+MIE SUKSES 2 KUAH/CTN
+07075      1 x     77.500          77.500
+MADURASA (SLOP)
+08086      3 x      9.500          28.500
+KODOMO PASTA GIGI 45 G/BJ
+29046      6 x      5.250          31.500
+CUSSONS BABY SHAMPO 50
+29021      3 x      6.500          19.500
+CUSSONS BABY OIL 50 PINK
+29036      3 x     11.000          33.000
+SASA TPG PISANG/BAKWAN/RTG
+10192      2 x     22.500          45.000
+------------------------------------------
+Subtotal       :                 2.951.500
+Bayar Tunai    :                 2.951.500
+Tot. Item      : 22 
+
+     ----- 17/01/2023 10:27:31 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

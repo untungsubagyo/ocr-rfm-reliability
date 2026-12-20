@@ -1,0 +1,35 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000006
+Kasir    : KASIR
+Customer : C0029
+------------------------------------------
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+GULA PASIR/SAK
+05026      1 x    615.000         615.000
+MIE SEDAP GRG KOREA/CTN
+07020      1 x    105.500         105.500
+TERIGU PAYUNG/SAK
+32145      1 x    215.000         215.000
+MIE SEDAP AB (CTN)
+07013      1 x    100.500         100.500
+TIGA SAPI/KALENG
+04116     12 x     12.200         146.400
+DESAKU KUNYIT/KETUMBAR/PAK 
+10177      2 x     20.000          40.000
+ROMA SARIGANDUM CKT/PAK 2000
+02380      3 x     20.500          61.500
+NUTRISARI/PAK
+32021      4 x     45.500         182.000
+INDOFOOD RACIK AYAM GR/RTG
+10014      1 x     15.250          15.250
+------------------------------------------
+Subtotal       :                 1.714.150
+Bayar Tunai    :                 1.714.150
+Tot. Item      : 10 
+
+     ----- 27/03/2023 11:09:34 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

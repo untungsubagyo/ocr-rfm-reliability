@@ -1,0 +1,17 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+HEMA JRENG          1 PACK          77.000
+LP KALENG BADAK     2 KARTON       240.000
+KUKUBIMA            1 PACK          56.000
+------------------------------------------
+Subtotal       :                   373.000
+Bayar Tunai    :                   373.000
+Tot. Item      : 3 
+Customer       : C0138
+
+     ----- 14/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

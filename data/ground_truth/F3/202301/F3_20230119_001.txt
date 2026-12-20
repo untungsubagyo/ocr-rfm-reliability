@@ -1,0 +1,15 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0044
+------------------------------------------
+------------------------------------------
+Subtotal       :                   595.500
+Bayar Tunai    :                   595.500
+Tot. Item      : 0 
+
+     ----- 19/01/2023 10:15:17 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

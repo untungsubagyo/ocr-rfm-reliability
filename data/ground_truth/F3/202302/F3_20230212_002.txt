@@ -1,0 +1,35 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0011
+------------------------------------------
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+TOP KOPI SUSU RTGAN/CTN
+10297      2 x    102.500         205.000
+ABC SUSU/CTN
+06024      1 x    134.000         134.000
+DAIA 325GR/CTN ISI 24
+23171      1 x     98.000          98.000
+MAMALIME 115ML/CTN
+23033      2 x     37.000          74.000
+TEPUNG BRS ROSEBRND 500/CTN
+05006      2 x    113.000         226.000
+SASA 5000/BJ
+10276     12 x      4.600          55.200
+SASA 100S /PAK
+10275      4 x      6.500          26.000
+SASA 50S/PAK
+10235      4 x      6.500          26.000
+SASA 500S (PAK)
+10081      4 x     13.650          54.600
+------------------------------------------
+Subtotal       :                 1.131.800
+Bayar Tunai    :                 1.131.800
+Tot. Item      : 10 
+
+     ----- 12/02/2023 10:45:01 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

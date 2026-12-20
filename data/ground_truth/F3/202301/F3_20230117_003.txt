@@ -1,0 +1,23 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000003
+Kasir    : KASIR
+Customer : C0040
+------------------------------------------
+INDOCAFE COFFEMIX (CTN)
+06093      2 x    598.500       1.197.000
+MIE SEDAP GRG KOREA/CTN
+07020     10 x    106.300       1.063.000
+TOP KOPI SUSU RTGAN/CTN
+10297     10 x    101.800       1.018.000
+ROMA KELAPA/CREAM "28"/CTN
+02297      5 x    216.500       1.082.500
+------------------------------------------
+Subtotal       :                 4.360.500
+Bayar Tunai    :                 4.360.500
+Tot. Item      : 4 
+
+     ----- 17/01/2023 10:42:57 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

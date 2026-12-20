@@ -1,0 +1,37 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000004
+Kasir    : KASIR
+Customer : C0041
+------------------------------------------
+TERIGU PAYUNG/SAK
+32145      2 x    224.500         449.000
+INDOCAFE COFFEMIX (CTN)
+06093      1 x    598.500         598.500
+SASA 5000/CTN "80"
+10073      1 x    361.000         361.000
+SASA 500 (CTN) "18"
+10211      1 x    243.500         243.500
+SUNCO REF 1LTR/CTN
+10200      1 x    233.500         233.500
+MAX TEA LEMON/PAK
+06195      1 x     34.000          34.000
+MAMALIME 115ML/CTN
+23033      2 x     37.300          74.600
+MARIMAS/CTN
+06141      1 x    211.500         211.500
+BENG BENG BARU/CTN
+02257      1 x    223.500         223.500
+ROMA KELAPA/CREAM "28"/CTN
+02297      1 x    216.500         216.500
+ROMA MALKIST CRACKERS 135G/BJ
+02279     12 x      4.650          55.800
+------------------------------------------
+Subtotal       :                 2.701.400
+Bayar Tunai    :                 2.701.400
+Tot. Item      : 11 
+
+     ----- 19/01/2023 10:44:08 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

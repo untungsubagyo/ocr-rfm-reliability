@@ -1,0 +1,43 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000003
+Kasir    : KASIR
+Customer : C0041
+------------------------------------------
+TERIGU PAYUNG/SAK
+32145      3 x    225.000         675.000
+TERIGU SEGITIGA (SAK)
+32082      2 x    247.000         494.000
+TEPUNG PADI/PAK
+32175      2 x     57.000         114.000
+INDOCAFE COFFEMIX (CTN)
+06093      1 x    598.500         598.500
+FLORIDINA/CTN ISI 12
+03119      2 x     28.500          57.000
+TIGA SAPI/CTN
+04121      1 x    556.500         556.500
+TEH DANDANG MERAH/BAL
+06092      1 x    287.000         287.000
+LUWAK WHITE COFFIE/CTN
+03165      1 x    215.000         215.000
+TOP KOPI WHITE/CTN
+10298      1 x    102.500         102.500
+LUWAK KOPI DUO RTG/CTN
+04015      1 x    114.500         114.500
+MINYAK KITA 1 LTR/CTN
+10141      3 x    164.000         492.000
+MAMALIME 115ML/CTN
+23033      2 x     36.000          72.000
+PUCUK HARUM JASMINE 24/CTN
+03179      3 x     59.500         178.500
+KAPAS SELECTION/DZ
+21050      3 x     55.500         166.500
+------------------------------------------
+Subtotal       :                 4.123.000
+Bayar Tunai    :                 4.123.000
+Tot. Item      : 14 
+
+     ----- 06/01/2023 10:24:25 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

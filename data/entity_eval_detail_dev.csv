@@ -1,0 +1,1305 @@
+configuration,format,filename,pred_customer_id,gt_customer_id,customer_id_correct,pred_transaction_date,gt_transaction_date,transaction_date_correct,pred_total_amount,gt_total_amount,total_amount_correct,complete_record_correct,usable
+Tesseract eng raw PSM 3,F1,F1_20230105_007,X0150,X0150,True,,2023-01-05,False,100000,9100000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230105_007,X0150,X0150,True,,2023-01-05,False,100000,9100000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230105_007,X0150,X0150,True,2023-01-06,2023-01-05,False,100000,9100000,False,False,True
+Tesseract eng raw PSM 3,F1,F1_20230107_020,,X0126,False,,2023-01-07,False,1342000,1342000,True,False,False
+Tesseract eng raw PSM 4,F1,F1_20230107_020,,X0126,False,,2023-01-07,False,1342000,1342000,True,False,False
+Tesseract eng raw PSM 6,F1,F1_20230107_020,X0126,X0126,True,2023-01-07,2023-01-07,True,1342000,1342000,True,True,True
+Tesseract eng raw PSM 3,F1,F1_20230111_008,X0104,X0104,True,,2023-01-11,False,,814000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230111_008,X0104,X0104,True,,2023-01-11,False,,814000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230111_008,X0104,X0104,True,2023-01-11,2023-01-11,True,814000,814000,True,True,True
+Tesseract eng raw PSM 3,F1,F1_20230113_012,,C0111,False,,2023-01-13,False,,4568000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230113_012,,C0111,False,,2023-01-13,False,4468000,4568000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230113_012,C0111,C0111,True,2023-01-13,2023-01-13,True,,4568000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230114_026,C0052,C0052,True,,2023-01-14,False,0,128365000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230114_026,C0052,C0052,True,,2023-01-14,False,0,128365000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230114_026,C0052,C0052,True,2023-01-14,2023-01-14,True,0,128365000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230116_009,,X0041,False,,2023-01-16,False,,109262000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230116_009,X0041,X0041,True,,2023-01-16,False,0,109262000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230116_009,X0182,X0041,False,2023-01-16,2023-01-16,True,0,109262000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230116_013,C0096,C0096,True,,2023-01-16,False,5271000,5271000,True,False,False
+Tesseract eng raw PSM 4,F1,F1_20230116_013,C0096,C0096,True,,2023-01-16,False,5271000,5271000,True,False,False
+Tesseract eng raw PSM 6,F1,F1_20230116_013,C0096,C0096,True,,2023-01-16,False,,5271000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230119_010,C0119,C0119,True,,2023-01-19,False,200,1612200,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230119_010,C0119,C0119,True,,2023-01-19,False,200,1612200,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230119_010,C0119,C0119,True,2023-01-19,2023-01-19,True,1612200,1612200,True,True,True
+Tesseract eng raw PSM 3,F1,F1_20230123_010,C0072,C0072,True,2023-01-23,2023-01-23,True,,7948000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230123_010,C0072,C0072,True,2023-01-23,2023-01-23,True,,7948000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230123_010,C0072,C0072,True,2023-01-23,2023-01-23,True,7948000,7948000,True,True,True
+Tesseract eng raw PSM 3,F1,F1_20230125_010,X0104,X0104,True,,2023-01-25,False,411000,411000,True,False,False
+Tesseract eng raw PSM 4,F1,F1_20230125_010,X0104,X0104,True,,2023-01-25,False,411000,411000,True,False,False
+Tesseract eng raw PSM 6,F1,F1_20230125_010,X0104,X0104,True,2023-01-25,2023-01-25,True,411000,411000,True,True,True
+Tesseract eng raw PSM 3,F1,F1_20230126_008,X0069,X0095,False,,2023-01-26,False,0,14320000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230126_008,X0095,X0095,True,,2023-01-26,False,0,14320000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230126_008,X0095,X0095,True,,2023-01-26,False,0,14320000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230129_008,C0048,C0048,True,,2023-01-29,False,750,27494750,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230129_008,C0048,C0048,True,,2023-01-29,False,750,27494750,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230129_008,,C0048,False,2023-01-29,2023-01-29,True,750,27494750,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230131_024,C0133,C0133,True,,2023-01-31,False,0,107772000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230131_024,C0133,C0133,True,,2023-01-31,False,772000,107772000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230131_024,C0133,C0133,True,2023-01-31,2023-01-31,True,0,107772000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230202_013,,C0140,False,,2023-02-02,False,,1309800,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230202_013,,C0140,False,,2023-02-02,False,,1309800,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230202_013,C0140,C0140,True,2023-02-02,2023-02-02,True,800,1309800,False,False,True
+Tesseract eng raw PSM 3,F1,F1_20230206_004,,C0045,False,,2023-02-06,False,,5385000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230206_004,C0045,C0045,True,,2023-02-06,False,,5385000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230206_004,C0045,C0045,True,2028-02-06,2023-02-06,False,0,5385000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230208_018,C0064,C0060,False,,2023-02-08,False,,1865900,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230208_018,C0064,C0060,False,,2023-02-08,False,,1865900,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230208_018,,C0060,False,2023-02-18,2023-02-08,False,900,1865900,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230210_008,C0127,C0127,True,2008-02-10,2023-02-10,False,,25736000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230210_008,C0127,C0127,True,2008-02-10,2023-02-10,False,,25736000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230210_008,C0127,C0127,True,2023-02-10,2023-02-10,True,0,25736000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230213_022,C0147,C0147,True,,2023-02-13,False,,909600,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230213_022,C0147,C0147,True,,2023-02-13,False,,909600,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230213_022,,C0147,False,2023-02-13,2023-02-13,True,600,909600,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230215_001,,C0106,False,,2023-02-15,False,,61660000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230215_001,,C0106,False,,2023-02-15,False,,61660000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230215_001,C0106,C0106,True,2008-02-01,2023-02-15,False,0,61660000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230216_006,C0120,C0120,True,,2023-02-16,False,,837500,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230216_006,C0120,C0120,True,,2023-02-16,False,,837500,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230216_006,C0120,C0120,True,2028-02-16,2023-02-16,False,,837500,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230216_009,C0122,C0122,True,,2023-02-16,False,634000,634000,True,False,False
+Tesseract eng raw PSM 4,F1,F1_20230216_009,,C0122,False,,2023-02-16,False,,634000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230216_009,C0122,C0122,True,2008-02-16,2023-02-16,False,634000,634000,True,False,True
+Tesseract eng raw PSM 3,F1,F1_20230220_016,X0157,X0157,True,,2023-02-20,False,,25290000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230220_016,X0157,X0157,True,,2023-02-20,False,,25290000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230220_016,X0157,X0157,True,,2023-02-20,False,290000,25290000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230223_005,,C0123,False,,2023-02-23,False,,35052000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230223_005,,C0123,False,,2023-02-23,False,,35052000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230223_005,,C0123,False,2028-02-23,2023-02-23,False,52000,35052000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230225_009,C0057,C0057,True,,2023-02-25,False,500,43631500,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230225_009,C0057,C0057,True,,2023-02-25,False,500,43631500,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230225_009,C0057,C0057,True,2023-02-25,2023-02-25,True,631500,43631500,False,False,True
+Tesseract eng raw PSM 3,F1,F1_20230226_002,,C0046,False,,2023-02-26,False,,4624000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230226_002,,C0046,False,,2023-02-26,False,,4624000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230226_002,C0046,C0046,True,,2023-02-26,False,4624000,4624000,True,False,False
+Tesseract eng raw PSM 3,F1,F1_20230301_006,C0074,C0074,True,2023-03-01,2023-03-01,True,13000,55013000,False,False,True
+Tesseract eng raw PSM 4,F1,F1_20230301_006,C0074,C0074,True,2023-03-01,2023-03-01,True,13000,55013000,False,False,True
+Tesseract eng raw PSM 6,F1,F1_20230301_006,,C0074,False,2028-03-01,2023-03-01,False,13000,55013000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230306_022,,C0074,False,2023-03-06,2023-03-06,True,,5895000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230306_022,,C0074,False,2023-03-06,2023-03-06,True,,5895000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230306_022,C0074,C0074,True,2023-03-06,2023-03-06,True,,5895000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230308_012,C0083,C0083,True,,2023-03-08,False,0,19445000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230308_012,C0083,C0083,True,,2023-03-08,False,0,19445000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230308_012,,C0083,False,2023-03-08,2023-03-08,True,445000,19445000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230310_011,,C0063,False,,2023-03-10,False,,2599000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230310_011,,C0063,False,,2023-03-10,False,,2599000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230310_011,C0063,C0063,True,2023-03-10,2023-03-10,True,2599000,2599000,True,True,True
+Tesseract eng raw PSM 3,F1,F1_20230312_017,C0136,C0136,True,,2023-03-12,False,,6334000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230312_017,C0136,C0136,True,,2023-03-12,False,,6334000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230312_017,C0136,C0136,True,2023-03-12,2023-03-12,True,6334000,6334000,True,True,True
+Tesseract eng raw PSM 3,F1,F1_20230313_031,X0099,X0099,True,,2023-03-13,False,767600,3767600,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230313_031,X0099,X0099,True,,2023-03-13,False,767600,3767600,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230313_031,,X0099,False,,2023-03-13,False,600,3767600,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230315_004,X0084,X0084,True,,2023-03-15,False,,6079000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230315_004,X0084,X0084,True,,2023-03-15,False,,6079000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230315_004,,X0084,False,2023-03-15,2023-03-15,True,,6079000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230315_007,C0114,C0114,True,,2023-03-15,False,,730000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230315_007,,C0114,False,,2023-03-15,False,,730000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230315_007,C0114,C0114,True,2023-03-15,2023-03-15,True,,730000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230317_014,C0108,C0108,True,,2023-03-17,False,,795000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230317_014,C0108,C0108,True,,2023-03-17,False,,795000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230317_014,C0108,C0108,True,2023-03-17,2023-03-17,True,795000,795000,True,True,True
+Tesseract eng raw PSM 3,F1,F1_20230322_026,X0120,X0120,True,,2023-03-22,False,,5890000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230322_026,X0120,X0120,True,,2023-03-22,False,,5890000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230322_026,X0120,X0120,True,2023-03-22,2023-03-22,True,0,5890000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230323_006,C0120,C0120,True,,2023-03-23,False,1325500,1325500,True,False,False
+Tesseract eng raw PSM 4,F1,F1_20230323_006,C0120,C0120,True,,2023-03-23,False,1325500,1325500,True,False,False
+Tesseract eng raw PSM 6,F1,F1_20230323_006,C0120,C0120,True,,2023-03-23,False,1325500,1325500,True,False,False
+Tesseract eng raw PSM 3,F1,F1_20230324_019,X0119,X0179,False,,2023-03-24,False,,1046000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230324_019,,X0179,False,,2023-03-24,False,,1046000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230324_019,X0149,X0179,False,2023-08-04,2023-03-24,False,,1046000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230325_013,,X0056,False,,2023-03-25,False,,24497500,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230325_013,,X0056,False,,2023-03-25,False,,24497500,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230325_013,X0056,X0056,True,2023-03-25,2023-03-25,True,,24497500,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230329_002,C0106,C0106,True,,2023-03-29,False,,75955000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230329_002,C0106,C0106,True,,2023-03-29,False,,75955000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230329_002,,C0106,False,,2023-03-29,False,,75955000,False,False,False
+Tesseract eng raw PSM 3,F1,F1_20230331_024,,C0094,False,,2023-03-31,False,,1322000,False,False,False
+Tesseract eng raw PSM 4,F1,F1_20230331_024,,C0094,False,,2023-03-31,False,,1322000,False,False,False
+Tesseract eng raw PSM 6,F1,F1_20230331_024,,C0094,False,,2023-03-31,False,1322000,1322000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230102_012,,C0149,False,2023-01-09,2023-01-02,False,,13696500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230102_012,,C0149,False,2023-01-09,2023-01-02,False,,13696500,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230102_012,,C0149,False,2028-01-07,2023-01-02,False,560,13696500,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230103_012,,C0105,False,2023-01-04,2023-01-03,False,,4286500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230103_012,,C0105,False,2028-01-04,2023-01-03,False,,4286500,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230103_012,,C0105,False,,2023-01-03,False,286500,4286500,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230105_012,X0129,C0085,False,2023-01-06,2023-01-05,False,,450000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230105_012,,C0085,False,2023-01-05,2023-01-05,True,0,450000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230105_012,,C0085,False,,2023-01-05,False,450000,450000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230107_013,,X0084,False,,2023-01-07,False,,24704000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230107_013,,X0084,False,,2023-01-07,False,,24704000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230107_013,,X0084,False,,2023-01-07,False,,24704000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230109_012,C0072,C0072,True,2028-01-09,2023-01-09,False,,9057000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230109_012,C0072,C0072,True,2028-01-09,2023-01-09,False,9057000,9057000,True,False,True
+Tesseract eng raw PSM 6,F2,F2_20230109_012,C0072,C0072,True,2023-01-09,2023-01-09,True,9057000,9057000,True,True,True
+Tesseract eng raw PSM 3,F2,F2_20230111_015,,C0114,False,2023-01-11,2023-01-11,True,374600,374600,True,False,False
+Tesseract eng raw PSM 4,F2,F2_20230111_015,,C0114,False,2023-01-11,2023-01-11,True,374600,374600,True,False,False
+Tesseract eng raw PSM 6,F2,F2_20230111_015,X0035,C0114,False,2028-01-11,2023-01-11,False,374600,374600,True,False,True
+Tesseract eng raw PSM 3,F2,F2_20230112_012,,C0120,False,,2023-01-12,False,,1079000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230112_012,,C0120,False,,2023-01-12,False,,1079000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230112_012,,C0120,False,2024-01-02,2023-01-12,False,1079000,1079000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230113_011,,C0066,False,2023-01-18,2023-01-13,False,0,24759000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230113_011,,C0066,False,2029-01-19,2023-01-13,False,24769000,24759000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230113_011,,C0066,False,2023-01-19,2023-01-13,False,24769000,24759000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230113_012,,C0111,False,2023-01-13,2023-01-13,True,0,4568000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230113_012,,C0111,False,,2023-01-13,False,4568000,4568000,True,False,False
+Tesseract eng raw PSM 6,F2,F2_20230113_012,,C0111,False,2023-01-19,2023-01-13,False,4568000,4568000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230114_031,,X0084,False,2023-01-14,2023-01-14,True,,9862000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230114_031,,X0084,False,2023-01-14,2023-01-14,True,862000,9862000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230114_031,,X0084,False,2023-01-14,2023-01-14,True,4862000,9862000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230116_012,,C0052,False,,2023-01-16,False,,10075500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230116_012,,C0052,False,,2023-01-16,False,,10075500,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230116_012,,C0052,False,,2023-01-16,False,,10075500,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230117_011,X0052,C0054,False,,2023-01-17,False,750,20054750,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230117_011,X0052,C0054,False,2023-01-17,2023-01-17,True,750,20054750,False,False,True
+Tesseract eng raw PSM 6,F2,F2_20230117_011,,C0054,False,2023-01-17,2023-01-17,True,20054750,20054750,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230118_012,X0142,X0008,False,2023-01-08,2023-01-18,False,,1701000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230118_012,,X0008,False,2023-01-16,2023-01-18,False,0,1701000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230118_012,,X0008,False,2023-01-08,2023-01-18,False,1701000,1701000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230120_011,,C0063,False,2023-01-20,2023-01-20,True,,2459500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230120_011,,C0063,False,2023-01-20,2023-01-20,True,,2459500,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230120_011,,C0063,False,,2023-01-20,False,2459500,2459500,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230121_012,,X0018,False,,2023-01-21,False,,14490500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230121_012,,X0018,False,,2023-01-21,False,,14490500,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230121_012,,X0018,False,,2023-01-21,False,,14490500,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230121_014,,X0084,False,,2023-01-21,False,,21034500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230121_014,,X0084,False,,2023-01-21,False,,21034500,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230121_014,,X0084,False,2028-01-21,2023-01-21,False,21034500,21034500,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230122_011,X0116,C0047,False,2023-01-20,2023-01-22,False,,2492000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230122_011,,C0047,False,2023-01-20,2023-01-22,False,0,2492000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230122_011,,C0047,False,2023-01-29,2023-01-22,False,2492000,2492000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230122_012,,C0048,False,2023-01-29,2023-01-22,False,8906000,8906000,True,False,False
+Tesseract eng raw PSM 4,F2,F2_20230122_012,,C0048,False,2023-01-29,2023-01-22,False,8906000,8906000,True,False,False
+Tesseract eng raw PSM 6,F2,F2_20230122_012,,C0048,False,2028-01-22,2023-01-22,False,0,8906000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230123_013,,C0141,False,2028-01-23,2023-01-23,False,,12013000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230123_013,,C0141,False,2028-01-23,2023-01-23,False,,12013000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230123_013,,C0141,False,2023-01-29,2023-01-23,False,12013000,12013000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230124_011,,X0077,False,,2023-01-24,False,,38638000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230124_011,,X0077,False,,2023-01-24,False,,38638000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230124_011,X0077,X0077,True,2023-01-24,2023-01-24,True,,38638000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230125_012,C0078,C0114,False,,2023-01-25,False,,1099700,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230125_012,,C0114,False,,2023-01-25,False,,1099700,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230125_012,C0114,C0114,True,,2023-01-25,False,1099700,1099700,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230126_012,,C0120,False,,2023-01-26,False,,696000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230126_012,,C0120,False,,2023-01-26,False,,696000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230126_012,C0120,C0120,True,2023-01-26,2023-01-26,True,696000,696000,True,True,True
+Tesseract eng raw PSM 3,F2,F2_20230128_011,,C0089,False,2023-01-28,2023-01-28,True,248,72043248,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230128_011,,C0089,False,2023-01-28,2023-01-28,True,19,72043248,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230128_011,,C0089,False,,2023-01-28,False,,72043248,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230128_012,,X0062,False,2023-01-28,2023-01-28,True,,6175000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230128_012,,X0062,False,2023-01-28,2023-01-28,True,,6175000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230128_012,,X0062,False,,2023-01-28,False,6175000,6175000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230131_012,,C0053,False,,2023-01-31,False,0,2457000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230131_012,,C0053,False,,2023-01-31,False,0,2457000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230131_012,,C0053,False,,2023-01-31,False,0,2457000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230201_011,,C0060,False,2028-02-01,2023-02-01,False,,2573500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230201_011,,C0060,False,2028-02-01,2023-02-01,False,2573500,2573500,True,False,False
+Tesseract eng raw PSM 6,F2,F2_20230201_011,,C0060,False,2023-02-11,2023-02-01,False,2573500,2573500,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230201_012,X0025,C0060,False,2023-02-01,2023-02-01,True,35722500,35722500,True,False,True
+Tesseract eng raw PSM 4,F2,F2_20230201_012,X0025,C0060,False,2023-02-01,2023-02-01,True,38722600,35722500,False,False,True
+Tesseract eng raw PSM 6,F2,F2_20230201_012,X0025,C0060,False,2028-02-01,2023-02-01,False,35722500,35722500,True,False,True
+Tesseract eng raw PSM 3,F2,F2_20230202_011,,C0118,False,2003-02-02,2023-02-02,False,500,57761500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230202_011,,C0118,False,2003-02-02,2023-02-02,False,,57761500,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230202_011,X0083,C0118,False,2023-02-12,2023-02-02,False,87761500,57761500,False,False,True
+Tesseract eng raw PSM 3,F2,F2_20230204_012,,X0051,False,2028-02-04,2023-02-04,False,,4020400,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230204_012,,X0051,False,2028-02-04,2023-02-04,False,400,4020400,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230204_012,,X0051,False,2028-02-04,2023-02-04,False,,4020400,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230206_011,,C0147,False,2023-02-06,2023-02-06,True,,1337100,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230206_011,,C0147,False,2023-02-06,2023-02-06,True,100,1337100,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230206_011,,C0147,False,2023-02-08,2023-02-06,False,100,1337100,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230208_011,,X0062,False,,2023-02-08,False,,1690000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230208_011,,X0062,False,,2023-02-08,False,,1690000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230208_011,,X0062,False,2023-02-08,2023-02-08,True,7,1690000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230210_011,,C0063,False,2023-02-10,2023-02-10,True,0,1603000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230210_011,,C0063,False,2023-02-10,2023-02-10,True,0,1603000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230210_011,,C0063,False,2023-02-10,2023-02-10,True,1603000,1603000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230211_011,,X0126,False,,2023-02-11,False,10649000,10649000,True,False,False
+Tesseract eng raw PSM 4,F2,F2_20230211_011,,X0126,False,,2023-02-11,False,,10649000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230211_011,,X0126,False,,2023-02-11,False,,10649000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230211_012,,C0057,False,,2023-02-11,False,,48986000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230211_012,,C0057,False,,2023-02-11,False,,48986000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230211_012,,C0057,False,2028-02-11,2023-02-11,False,,48986000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230212_011,,C0098,False,,2023-02-12,False,,11340000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230212_011,,C0098,False,,2023-02-12,False,,11340000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230212_011,,C0098,False,,2023-02-12,False,,11340000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230213_011,,C0076,False,2025-02-13,2023-02-13,False,,11735000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230213_011,,C0076,False,2025-02-13,2023-02-13,False,0,11735000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230213_011,,C0076,False,2028-02-13,2023-02-13,False,11736000,11735000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230215_012,,X0057,False,,2023-02-15,False,,21135000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230215_012,,X0057,False,,2023-02-15,False,,21135000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230215_012,,X0057,False,,2023-02-15,False,21195000,21135000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230216_011,C0140,C0140,True,2023-02-16,2023-02-16,True,,743000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230216_011,C0140,C0140,True,2023-02-16,2023-02-16,True,,743000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230216_011,,C0140,False,2023-02-16,2023-02-16,True,7,743000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230219_011,,C0047,False,2023-02-19,2023-02-19,True,,1466000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230219_011,,C0047,False,2023-02-19,2023-02-19,True,,1466000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230219_011,,C0047,False,2023-02-19,2023-02-19,True,1466000,1466000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230219_012,,C0048,False,2023-02-19,2023-02-19,True,,19607500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230219_012,,C0048,False,2023-02-19,2023-02-19,True,,19607500,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230219_012,,C0048,False,2028-02-19,2023-02-19,False,19607500,19607500,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230220_012,,C0116,False,,2023-02-20,False,562000,6562000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230220_012,,C0116,False,,2023-02-20,False,562000,6562000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230220_012,,C0116,False,2028-02-20,2023-02-20,False,562000,6562000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230221_011,,C0103,False,,2023-02-21,False,2211000,2211000,True,False,False
+Tesseract eng raw PSM 4,F2,F2_20230221_011,,C0103,False,,2023-02-21,False,2211000,2211000,True,False,False
+Tesseract eng raw PSM 6,F2,F2_20230221_011,X0035,C0103,False,,2023-02-21,False,2211000,2211000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230221_012,,C0138,False,,2023-02-21,False,,483000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230221_012,,C0138,False,2023-02-21,2023-02-21,True,433000,483000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230221_012,,C0138,False,,2023-02-21,False,483000,483000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230222_012,C0062,C0059,False,,2023-02-22,False,600,469600,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230222_012,C0062,C0059,False,,2023-02-22,False,600,469600,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230222_012,C0059,C0059,True,2028-02-22,2023-02-22,False,,469600,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230223_012,,C0080,False,2028-02-23,2023-02-23,False,,1404400,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230223_012,,C0080,False,2028-02-23,2023-02-23,False,,1404400,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230223_012,,C0080,False,2028-02-29,2023-02-23,False,9,1404400,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230225_012,,C0129,False,,2023-02-25,False,,6240000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230225_012,,C0129,False,,2023-02-25,False,,6240000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230225_012,,C0129,False,,2023-02-25,False,6240000,6240000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230226_012,,C0048,False,,2023-02-26,False,,17780000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230226_012,,C0048,False,,2023-02-26,False,,17780000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230226_012,,C0048,False,2028-02-20,2023-02-26,False,17780000,17780000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230227_011,C0147,C0147,True,2023-02-21,2023-02-27,False,,1163000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230227_011,C0147,C0147,True,2023-02-21,2023-02-27,False,,1163000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230227_011,,C0147,False,2023-02-21,2023-02-27,False,1163000,1163000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230228_012,,C0105,False,2023-02-28,2023-02-28,True,50,17570750,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230228_012,,C0105,False,2023-02-28,2023-02-28,True,750,17570750,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230228_012,,C0105,False,2023-02-28,2023-02-28,True,17570750,17570750,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230301_012,,C0095,False,2023-03-01,2023-03-01,True,,382200,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230301_012,,C0095,False,2023-03-01,2023-03-01,True,,382200,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230301_012,C0095,C0095,True,2023-03-01,2023-03-01,True,2200,382200,False,False,True
+Tesseract eng raw PSM 3,F2,F2_20230302_011,,C0080,False,2023-08-02,2023-03-02,False,4214000,4214000,True,False,False
+Tesseract eng raw PSM 4,F2,F2_20230302_011,,C0080,False,2023-08-02,2023-03-02,False,4214000,4214000,True,False,False
+Tesseract eng raw PSM 6,F2,F2_20230302_011,,C0080,False,2028-04-02,2023-03-02,False,4214000,4214000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230304_057,,C0135,False,2023-03-04,2023-03-04,True,17785600,17785500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230304_057,C0135,C0135,True,2023-03-04,2023-03-04,True,11185500,17785500,False,False,True
+Tesseract eng raw PSM 6,F2,F2_20230304_057,,C0135,False,2028-03-04,2023-03-04,False,11785500,17785500,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230306_011,C0077,C0077,True,2023-03-16,2023-03-06,False,,4705000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230306_011,C0077,C0077,True,2023-03-08,2023-03-06,False,,4705000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230306_011,C0077,C0077,True,,2023-03-06,False,4705000,4705000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230306_012,,C0141,False,,2023-03-06,False,,21557750,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230306_012,,C0141,False,,2023-03-06,False,,21557750,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230306_012,,C0141,False,,2023-03-06,False,,21557750,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230308_011,,X0131,False,2023-09-10,2023-03-08,False,,17575000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230308_011,,X0131,False,2023-09-10,2023-03-08,False,,17575000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230308_011,,X0131,False,,2023-03-08,False,9,17575000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230310_011,,C0063,False,,2023-03-10,False,,2599000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230310_011,,C0063,False,2023-03-10,2023-03-10,True,,2599000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230310_011,,C0063,False,2023-03-10,2023-03-10,True,2599000,2599000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230311_011,C0129,C0129,True,2023-03-11,2023-03-11,True,,28020000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230311_011,C0129,C0129,True,2023-03-11,2023-03-11,True,,28020000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230311_011,,C0129,False,2023-09-11,2023-03-11,False,28020000,28020000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230311_012,,C0129,False,,2023-03-11,False,0,17500000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230311_012,,C0129,False,,2023-03-11,False,0,17500000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230311_012,,C0129,False,2023-03-11,2023-03-11,True,17800000,17500000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230312_011,C0134,C0134,True,,2023-03-12,False,,3125000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230312_011,C0134,C0134,True,,2023-03-12,False,,3125000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230312_011,C0134,C0134,True,2023-08-12,2023-03-12,False,3125000,3125000,True,False,True
+Tesseract eng raw PSM 3,F2,F2_20230312_012,,C0098,False,2023-08-12,2023-03-12,False,,6115000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230312_012,,C0098,False,2023-08-12,2023-03-12,False,,6115000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230312_012,C0098,C0098,True,2023-09-12,2023-03-12,False,6115000,6115000,True,False,True
+Tesseract eng raw PSM 3,F2,F2_20230315_011,,X0113,False,2023-08-16,2023-03-15,False,,12572000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230315_011,,X0113,False,2023-08-16,2023-03-15,False,,12572000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230315_011,,X0113,False,,2023-03-15,False,12572000,12572000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230315_012,X0057,X0057,True,2023-03-16,2023-03-15,False,,21440000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230315_012,X0055,X0057,False,2023-03-16,2023-03-15,False,,21440000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230315_012,X0055,X0057,False,2023-03-16,2023-03-15,False,,21440000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230317_011,,C0051,False,2023-03-17,2023-03-17,True,,4813500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230317_011,,C0051,False,2023-03-17,2023-03-17,True,4813500,4813500,True,False,False
+Tesseract eng raw PSM 6,F2,F2_20230317_011,C0051,C0051,True,2020-02-17,2023-03-17,False,4813500,4813500,True,False,True
+Tesseract eng raw PSM 3,F2,F2_20230318_013,,X0084,False,,2023-03-18,False,,24905000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230318_013,,X0084,False,,2023-03-18,False,,24905000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230318_013,,X0084,False,,2023-03-18,False,,24905000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230319_012,,C0049,False,,2023-03-19,False,6276500,6276500,True,False,False
+Tesseract eng raw PSM 4,F2,F2_20230319_012,,C0049,False,,2023-03-19,False,6276500,6276500,True,False,False
+Tesseract eng raw PSM 6,F2,F2_20230319_012,,C0049,False,2023-03-19,2023-03-19,True,6276500,6276500,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230320_011,,C0074,False,2023-03-20,2023-03-20,True,0,13185000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230320_011,,C0074,False,2023-03-20,2023-03-20,True,0,13185000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230320_011,,C0074,False,2023-03-20,2023-03-20,True,13185000,13185000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230320_012,X0162,C0074,False,,2023-03-20,False,1,46807000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230320_012,,C0074,False,,2023-03-20,False,1,46807000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230320_012,,C0074,False,,2023-03-20,False,,46807000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230322_012,,C0118,False,,2023-03-22,False,0,87427000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230322_012,,C0118,False,,2023-03-22,False,0,87427000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230322_012,,C0118,False,,2023-03-22,False,87427000,87427000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230322_013,,C0117,False,,2023-03-22,False,,115845000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230322_013,,C0117,False,,2023-03-22,False,,115845000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230322_013,,C0117,False,,2023-03-22,False,,115845000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230323_011,,X0003,False,,2023-03-23,False,,2766600,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230323_011,,X0003,False,,2023-03-23,False,,2766600,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230323_011,,X0003,False,2028-03-20,2023-03-23,False,600,2766600,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230324_011,,C0099,False,,2023-03-24,False,,2701000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230324_011,,C0099,False,,2023-03-24,False,,2701000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230324_011,,C0099,False,2023-03-24,2023-03-24,True,2701000,2701000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230325_013,X0116,X0056,False,2020-03-25,2023-03-25,False,,24497500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230325_013,X0116,X0056,False,,2023-03-25,False,,24497500,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230325_013,,X0056,False,2023-03-26,2023-03-25,False,24497500,24497500,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230326_012,,C0048,False,,2023-03-26,False,,941000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230326_012,,C0048,False,,2023-03-26,False,941000,941000,True,False,False
+Tesseract eng raw PSM 6,F2,F2_20230326_012,,C0048,False,,2023-03-26,False,99,941000,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230328_013,C0056,C0056,True,2023-03-28,2023-03-28,True,,1016000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230328_013,C0056,C0056,True,2023-03-28,2023-03-28,True,,1016000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230328_013,,C0056,False,,2023-03-28,False,1016000,1016000,True,False,False
+Tesseract eng raw PSM 3,F2,F2_20230331_011,,C0063,False,2023-03-31,2023-03-31,True,,1208500,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230331_011,,C0063,False,2023-03-31,2023-03-31,True,,1208500,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230331_011,,C0063,False,,2023-03-31,False,500,1208500,False,False,False
+Tesseract eng raw PSM 3,F2,F2_20230331_012,X0035,C0064,False,2023-03-31,2023-03-31,True,,1853000,False,False,False
+Tesseract eng raw PSM 4,F2,F2_20230331_012,X0035,C0064,False,2023-03-31,2023-03-31,True,,1853000,False,False,False
+Tesseract eng raw PSM 6,F2,F2_20230331_012,X0035,C0064,False,2023-03-31,2023-03-31,True,,1853000,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230102_001,C0036,C0036,True,,2023-01-02,False,,659000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230102_001,C0036,C0036,True,,2023-01-02,False,,659000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230102_001,,C0036,False,2028-01-02,2023-01-02,False,0,659000,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230105_001,C0008,C0008,True,,2023-01-05,False,,806000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230105_001,C0008,C0008,True,,2023-01-05,False,,806000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230105_001,,C0008,False,,2023-01-05,False,806000,806000,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230107_002,,X0146,False,,2023-01-07,False,,13565500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230107_002,,X0146,False,,2023-01-07,False,,13565500,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230107_002,,X0146,False,2023-01-07,2023-01-07,True,19565500,13565500,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230109_002,,C0014,False,2023-01-09,2023-01-09,True,,639500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230109_002,,C0014,False,2028-01-08,2023-01-09,False,,639500,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230109_002,,C0014,False,2028-01-08,2023-01-09,False,639500,639500,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230112_004,X0146,X0146,True,2023-01-12,2023-01-12,True,,11740000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230112_004,X0146,X0146,True,2023-01-12,2023-01-12,True,,11740000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230112_004,X0146,X0146,True,2008-01-12,2023-01-12,False,,11740000,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230114_001,C0014,C0014,True,2023-01-14,2023-01-14,True,,499500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230114_001,C0014,C0014,True,2023-01-14,2023-01-14,True,,499500,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230114_001,C0014,C0014,True,2023-01-14,2023-01-14,True,500,499500,False,False,True
+Tesseract eng raw PSM 3,F3,F3_20230115_001,,C0032,False,,2023-01-15,False,1411,1411500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230115_001,,C0032,False,2008-01-19,2023-01-15,False,1411500,1411500,True,False,False
+Tesseract eng raw PSM 6,F3,F3_20230115_001,,C0032,False,,2023-01-15,False,1411600,1411500,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230115_003,C0022,C0022,True,,2023-01-15,False,,831000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230115_003,C0022,C0022,True,,2023-01-15,False,,831000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230115_003,C0022,C0022,True,2008-01-16,2023-01-15,False,831000,831000,True,False,True
+Tesseract eng raw PSM 3,F3,F3_20230116_002,C0004,C0004,True,2023-01-16,2023-01-16,True,,892500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230116_002,C0004,C0004,True,2023-01-16,2023-01-16,True,,892500,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230116_002,C0004,C0004,True,2023-01-16,2023-01-16,True,999500,892500,False,False,True
+Tesseract eng raw PSM 3,F3,F3_20230118_002,C0002,C0002,True,2008-01-18,2023-01-18,False,,448500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230118_002,C0002,C0002,True,2008-01-18,2023-01-18,False,,448500,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230118_002,,C0002,False,2023-01-19,2023-01-18,False,448500,448500,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230123_002,,C0009,False,,2023-01-23,False,,1092250,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230123_002,,C0009,False,,2023-01-23,False,,1092250,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230123_002,,C0009,False,,2023-01-23,False,269,1092250,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230124_002,X0111,X0111,True,2023-01-24,2023-01-24,True,,3214000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230124_002,X0111,X0111,True,2023-01-24,2023-01-24,True,,3214000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230124_002,X0111,X0111,True,,2023-01-24,False,,3214000,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230125_001,,X0076,False,,2023-01-25,False,,2261000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230125_001,,X0076,False,,2023-01-25,False,,2261000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230125_001,,X0076,False,2008-01-06,2023-01-25,False,,2261000,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230129_003,,C0038,False,,2023-01-29,False,,3130000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230129_003,,C0038,False,,2023-01-29,False,,3130000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230129_003,,C0038,False,2028-01-29,2023-01-29,False,130000,3130000,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230131_001,,C0024,False,,2023-01-31,False,,2231500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230131_001,,C0024,False,2028-01-01,2023-01-31,False,,2231500,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230131_001,,C0024,False,2008-01-01,2023-01-31,False,2281600,2231500,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230201_004,C0005,C0005,True,2023-02-01,2023-02-01,True,,655000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230201_004,C0005,C0005,True,2023-02-01,2023-02-01,True,,655000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230201_004,,C0005,False,2028-02-11,2023-02-01,False,0,655000,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230202_001,C0002,C0002,True,2008-02-02,2023-02-02,False,0,748500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230202_001,C0002,C0002,True,2008-02-02,2023-02-02,False,500,748500,False,False,True
+Tesseract eng raw PSM 6,F3,F3_20230202_001,,C0002,False,2023-02-12,2023-02-02,False,0,748500,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230205_001,C0036,C0036,True,2028-02-05,2023-02-05,False,750,510750,False,False,True
+Tesseract eng raw PSM 4,F3,F3_20230205_001,C0036,C0036,True,2028-02-05,2023-02-05,False,750,510750,False,False,True
+Tesseract eng raw PSM 6,F3,F3_20230205_001,,C0036,False,2028-02-06,2023-02-05,False,510750,510750,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230206_007,,X0042,False,2008-02-06,2023-02-06,False,,4598500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230206_007,,X0042,False,2028-02-06,2023-02-06,False,,4598500,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230206_007,,X0042,False,2008-02-06,2023-02-06,False,4698600,4598500,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230208_006,,X0148,False,,2023-02-08,False,,832500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230208_006,,X0148,False,,2023-02-08,False,,832500,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230208_006,,X0148,False,2023-02-08,2023-02-08,True,832500,832500,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230211_002,,C0014,False,2023-02-11,2023-02-11,True,897000,897000,True,False,False
+Tesseract eng raw PSM 4,F3,F3_20230211_002,,C0014,False,2023-02-11,2023-02-11,True,897000,897000,True,False,False
+Tesseract eng raw PSM 6,F3,F3_20230211_002,X0031,C0014,False,,2023-02-11,False,897000,897000,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230212_003,C0002,C0002,True,,2023-02-12,False,250,261250,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230212_003,C0002,C0002,True,,2023-02-12,False,250,261250,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230212_003,,C0002,False,2023-02-12,2023-02-12,True,3,261250,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230213_003,,C0014,False,,2023-02-13,False,,721100,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230213_003,,C0014,False,,2023-02-13,False,,721100,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230213_003,X0031,C0014,False,,2023-02-13,False,721100,721100,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230213_005,C0026,C0026,True,,2023-02-13,False,,238500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230213_005,C0026,C0026,True,,2023-02-13,False,,238500,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230213_005,,C0026,False,2023-02-13,2023-02-13,True,,238500,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230214_001,,C0030,False,,2023-02-14,False,,2360000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230214_001,,C0030,False,,2023-02-14,False,,2360000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230214_001,,C0030,False,,2023-02-14,False,2360000,2360000,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230216_002,X0019,C0015,False,,2023-02-16,False,,569000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230216_002,,C0015,False,,2023-02-16,False,,569000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230216_002,X0019,C0015,False,2028-02-16,2023-02-16,False,569000,569000,True,False,True
+Tesseract eng raw PSM 3,F3,F3_20230220_003,,C0002,False,,2023-02-20,False,,320250,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230220_003,C0002,C0002,True,,2023-02-20,False,,320250,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230220_003,C0002,C0002,True,2008-02-20,2023-02-20,False,,320250,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230222_001,C0014,C0014,True,2023-02-22,2023-02-22,True,,313500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230222_001,,C0014,False,2023-02-22,2023-02-22,True,,313500,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230222_001,,C0014,False,,2023-02-22,False,313600,313500,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230223_001,,C0030,False,,2023-02-23,False,663,1663000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230223_001,,C0030,False,,2023-02-23,False,,1663000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230223_001,,C0030,False,,2023-02-23,False,,1663000,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230224_007,X0163,X0163,True,,2023-02-24,False,372500,372500,True,False,False
+Tesseract eng raw PSM 4,F3,F3_20230224_007,,X0163,False,,2023-02-24,False,372500,372500,True,False,False
+Tesseract eng raw PSM 6,F3,F3_20230224_007,,X0163,False,2008-02-24,2023-02-24,False,372500,372500,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230227_003,,C0041,False,2023-02-27,2023-02-27,True,2677000,2677000,True,False,False
+Tesseract eng raw PSM 4,F3,F3_20230227_003,,C0041,False,2023-02-27,2023-02-27,True,2677000,2677000,True,False,False
+Tesseract eng raw PSM 6,F3,F3_20230227_003,,C0041,False,2008-02-27,2023-02-27,False,,2677000,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230228_008,C0011,C0011,True,2023-02-28,2023-02-28,True,,1042600,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230228_008,C0011,C0011,True,,2023-02-28,False,,1042600,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230228_008,,C0011,False,2023-02-28,2023-02-28,True,1042600,1042600,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230302_003,,C0014,False,,2023-03-02,False,,500200,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230302_003,,C0014,False,,2023-03-02,False,,500200,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230302_003,,C0014,False,2023-03-02,2023-03-02,True,200,500200,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230305_036,X0097,X0097,True,2023-03-05,2023-03-05,True,,343000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230305_036,X0097,X0097,True,2023-03-05,2023-03-05,True,,343000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230305_036,,X0097,False,,2023-03-05,False,343,343000,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230307_003,,C0030,False,,2023-03-07,False,1748000,1748000,True,False,False
+Tesseract eng raw PSM 4,F3,F3_20230307_003,,C0030,False,,2023-03-07,False,1748000,1748000,True,False,False
+Tesseract eng raw PSM 6,F3,F3_20230307_003,,C0030,False,2023-03-07,2023-03-07,True,1748000,1748000,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230309_011,,C0014,False,2028-03-09,2023-03-09,False,,765350,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230309_011,,C0014,False,2028-03-09,2023-03-09,False,,765350,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230309_011,,C0014,False,,2023-03-09,False,765950,765350,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230312_005,C0042,C0042,True,,2023-03-12,False,,1054700,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230312_005,C0042,C0042,True,,2023-03-12,False,,1054700,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230312_005,C0042,C0042,True,2023-03-19,2023-03-12,False,700,1054700,False,False,True
+Tesseract eng raw PSM 3,F3,F3_20230313_006,C0008,C0008,True,2023-09-19,2023-03-13,False,,1050000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230313_006,C0008,C0008,True,2023-09-19,2023-03-13,False,,1050000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230313_006,C0008,C0008,True,,2023-03-13,False,0,1050000,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230314_001,C0044,C0044,True,2023-03-14,2023-03-14,True,,3225000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230314_001,C0044,C0044,True,2023-03-14,2023-03-14,True,,3225000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230314_001,C0044,C0044,True,2023-03-14,2023-03-14,True,,3225000,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230314_004,,C0024,False,,2023-03-14,False,,5752750,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230314_004,C0024,C0024,True,,2023-03-14,False,,5752750,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230314_004,,C0024,False,2028-03-14,2023-03-14,False,70,5752750,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230317_002,,C0010,False,,2023-03-17,False,,4573000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230317_002,,C0010,False,,2023-03-17,False,,4573000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230317_002,C0010,C0010,True,,2023-03-17,False,4573000,4573000,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230321_003,C0013,C0013,True,,2023-03-21,False,165700,4165700,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230321_003,C0013,C0013,True,,2023-03-21,False,165700,4165700,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230321_003,,C0013,False,2023-08-24,2023-03-21,False,4165700,4165700,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230322_003,,X0004,False,,2023-03-22,False,4674250,4674250,True,False,False
+Tesseract eng raw PSM 4,F3,F3_20230322_003,,X0004,False,,2023-03-22,False,4674250,4674250,True,False,False
+Tesseract eng raw PSM 6,F3,F3_20230322_003,,X0004,False,2023-03-20,2023-03-22,False,4674250,4674250,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230322_007,C0014,C0014,True,,2023-03-22,False,,634250,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230322_007,C0014,C0014,True,,2023-03-22,False,,634250,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230322_007,X0031,C0014,False,,2023-03-22,False,634250,634250,True,False,False
+Tesseract eng raw PSM 3,F3,F3_20230323_006,C0001,C0001,True,,2023-03-23,False,,8112000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230323_006,C0001,C0001,True,,2023-03-23,False,,8112000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230323_006,C0001,C0001,True,2028-08-28,2023-03-23,False,8112000,8112000,True,False,True
+Tesseract eng raw PSM 3,F3,F3_20230327_001,,C0024,False,,2023-03-27,False,,4275500,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230327_001,,C0024,False,,2023-03-27,False,,4275500,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230327_001,,C0024,False,,2023-03-27,False,4276600,4275500,False,False,False
+Tesseract eng raw PSM 3,F3,F3_20230331_002,C0002,C0002,True,,2023-03-31,False,,974000,False,False,False
+Tesseract eng raw PSM 4,F3,F3_20230331_002,C0002,C0002,True,2023-03-01,2023-03-31,False,,974000,False,False,False
+Tesseract eng raw PSM 6,F3,F3_20230331_002,C0002,C0002,True,2023-03-01,2023-03-31,False,0,974000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230105_007,X0150,X0150,True,,2023-01-05,False,100000,9100000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230105_007,X0150,X0150,True,,2023-01-05,False,100000,9100000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230105_007,X0150,X0150,True,2023-01-09,2023-01-05,False,100000,9100000,False,False,True
+Tesseract ind raw PSM 3,F1,F1_20230107_020,,X0126,False,,2023-01-07,False,0,1342000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230107_020,,X0126,False,,2023-01-07,False,0,1342000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230107_020,X0126,X0126,True,2023-01-07,2023-01-07,True,0,1342000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230111_008,X0104,X0104,True,,2023-01-11,False,,814000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230111_008,X0104,X0104,True,,2023-01-11,False,,814000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230111_008,X0104,X0104,True,,2023-01-11,False,0,814000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230113_012,,C0111,False,,2023-01-13,False,,4568000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230113_012,,C0111,False,,2023-01-13,False,4568000,4568000,True,False,False
+Tesseract ind raw PSM 6,F1,F1_20230113_012,C0111,C0111,True,2023-01-19,2023-01-13,False,,4568000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230114_026,C0052,C0052,True,,2023-01-14,False,0,128365000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230114_026,C0052,C0052,True,,2023-01-14,False,0,128365000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230114_026,C0052,C0052,True,2023-01-14,2023-01-14,True,0,128365000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230116_009,,X0041,False,,2023-01-16,False,,109262000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230116_009,X0041,X0041,True,,2023-01-16,False,0,109262000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230116_009,,X0041,False,2023-01-16,2023-01-16,True,0,109262000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230116_013,C0096,C0096,True,,2023-01-16,False,5271000,5271000,True,False,False
+Tesseract ind raw PSM 4,F1,F1_20230116_013,C0096,C0096,True,,2023-01-16,False,5201000,5271000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230116_013,,C0096,False,,2023-01-16,False,,5271000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230119_010,C0119,C0119,True,,2023-01-19,False,1612200,1612200,True,False,False
+Tesseract ind raw PSM 4,F1,F1_20230119_010,C0119,C0119,True,,2023-01-19,False,1612200,1612200,True,False,False
+Tesseract ind raw PSM 6,F1,F1_20230119_010,C0119,C0119,True,2023-01-19,2023-01-19,True,1612200,1612200,True,True,True
+Tesseract ind raw PSM 3,F1,F1_20230123_010,C0072,C0072,True,2023-01-23,2023-01-23,True,,7948000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230123_010,C0072,C0072,True,2023-01-23,2023-01-23,True,,7948000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230123_010,C0072,C0072,True,2023-01-28,2023-01-23,False,0,7948000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230125_010,X0104,X0104,True,,2023-01-25,False,0,411000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230125_010,X0104,X0104,True,,2023-01-25,False,0,411000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230125_010,X0104,X0104,True,2023-01-25,2023-01-25,True,411000,411000,True,True,True
+Tesseract ind raw PSM 3,F1,F1_20230126_008,X0069,X0095,False,,2023-01-26,False,0,14320000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230126_008,X0095,X0095,True,,2023-01-26,False,0,14320000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230126_008,X0095,X0095,True,2023-01-26,2023-01-26,True,14390000,14320000,False,False,True
+Tesseract ind raw PSM 3,F1,F1_20230129_008,C0048,C0048,True,,2023-01-29,False,750,27494750,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230129_008,C0048,C0048,True,,2023-01-29,False,750,27494750,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230129_008,,C0048,False,2023-01-29,2023-01-29,True,750,27494750,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230131_024,C0133,C0133,True,,2023-01-31,False,772000,107772000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230131_024,C0133,C0133,True,,2023-01-31,False,772000,107772000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230131_024,C0133,C0133,True,2023-01-31,2023-01-31,True,772000,107772000,False,False,True
+Tesseract ind raw PSM 3,F1,F1_20230202_013,,C0140,False,,2023-02-02,False,,1309800,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230202_013,,C0140,False,,2023-02-02,False,,1309800,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230202_013,C0140,C0140,True,2023-02-09,2023-02-02,False,1308800,1309800,False,False,True
+Tesseract ind raw PSM 3,F1,F1_20230206_004,,C0045,False,,2023-02-06,False,,5385000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230206_004,C0045,C0045,True,,2023-02-06,False,,5385000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230206_004,C0045,C0045,True,2028-02-06,2023-02-06,False,5385000,5385000,True,False,True
+Tesseract ind raw PSM 3,F1,F1_20230208_018,C0060,C0060,True,,2023-02-08,False,,1865900,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230208_018,C0060,C0060,True,,2023-02-08,False,,1865900,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230208_018,C0060,C0060,True,2023-02-08,2023-02-08,True,900,1865900,False,False,True
+Tesseract ind raw PSM 3,F1,F1_20230210_008,C0127,C0127,True,2023-02-10,2023-02-10,True,,25736000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230210_008,C0127,C0127,True,2023-02-10,2023-02-10,True,,25736000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230210_008,C0127,C0127,True,2023-02-10,2023-02-10,True,136000,25736000,False,False,True
+Tesseract ind raw PSM 3,F1,F1_20230213_022,C0147,C0147,True,,2023-02-13,False,,909600,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230213_022,C0147,C0147,True,,2023-02-13,False,,909600,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230213_022,,C0147,False,2023-02-13,2023-02-13,True,,909600,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230215_001,,C0106,False,,2023-02-15,False,,61660000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230215_001,,C0106,False,,2023-02-15,False,,61660000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230215_001,C0106,C0106,True,,2023-02-15,False,61660000,61660000,True,False,False
+Tesseract ind raw PSM 3,F1,F1_20230216_006,C0120,C0120,True,,2023-02-16,False,,837500,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230216_006,,C0120,False,,2023-02-16,False,,837500,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230216_006,,C0120,False,2023-02-16,2023-02-16,True,,837500,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230216_009,,C0122,False,,2023-02-16,False,,634000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230216_009,X0180,C0122,False,,2023-02-16,False,,634000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230216_009,,C0122,False,,2023-02-16,False,634000,634000,True,False,False
+Tesseract ind raw PSM 3,F1,F1_20230220_016,X0157,X0157,True,,2023-02-20,False,,25290000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230220_016,X0157,X0157,True,,2023-02-20,False,,25290000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230220_016,X0157,X0157,True,2023-02-20,2023-02-20,True,290000,25290000,False,False,True
+Tesseract ind raw PSM 3,F1,F1_20230223_005,,C0123,False,,2023-02-23,False,,35052000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230223_005,C0123,C0123,True,,2023-02-23,False,,35052000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230223_005,C0123,C0123,True,,2023-02-23,False,0,35052000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230225_009,C0057,C0057,True,,2023-02-25,False,500,43631500,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230225_009,C0057,C0057,True,,2023-02-25,False,500,43631500,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230225_009,C0057,C0057,True,2023-02-25,2023-02-25,True,500,43631500,False,False,True
+Tesseract ind raw PSM 3,F1,F1_20230226_002,,C0046,False,,2023-02-26,False,,4624000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230226_002,,C0046,False,,2023-02-26,False,,4624000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230226_002,C0046,C0046,True,2023-02-26,2023-02-26,True,0,4624000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230301_006,C0074,C0074,True,2028-03-01,2023-03-01,False,55013000,55013000,True,False,True
+Tesseract ind raw PSM 4,F1,F1_20230301_006,C0074,C0074,True,2028-03-01,2023-03-01,False,55013000,55013000,True,False,True
+Tesseract ind raw PSM 6,F1,F1_20230301_006,,C0074,False,,2023-03-01,False,55013000,55013000,True,False,False
+Tesseract ind raw PSM 3,F1,F1_20230306_022,C0074,C0074,True,2023-03-06,2023-03-06,True,,5895000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230306_022,C0074,C0074,True,2023-03-06,2023-03-06,True,,5895000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230306_022,,C0074,False,2023-08-06,2023-03-06,False,,5895000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230308_012,C0095,C0083,False,,2023-03-08,False,0,19445000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230308_012,C0095,C0083,False,,2023-03-08,False,0,19445000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230308_012,,C0083,False,2023-08-08,2023-03-08,False,0,19445000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230310_011,,C0063,False,,2023-03-10,False,,2599000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230310_011,,C0063,False,,2023-03-10,False,,2599000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230310_011,C0063,C0063,True,2023-03-10,2023-03-10,True,0,2599000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230312_017,X0060,C0136,False,,2023-03-12,False,,6334000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230312_017,X0060,C0136,False,,2023-03-12,False,,6334000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230312_017,,C0136,False,2023-08-10,2023-03-12,False,0,6334000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230313_031,X0099,X0099,True,,2023-03-13,False,3767600,3767600,True,False,False
+Tesseract ind raw PSM 4,F1,F1_20230313_031,X0099,X0099,True,,2023-03-13,False,3767600,3767600,True,False,False
+Tesseract ind raw PSM 6,F1,F1_20230313_031,,X0099,False,,2023-03-13,False,,3767600,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230315_004,X0084,X0084,True,,2023-03-15,False,,6079000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230315_004,X0084,X0084,True,,2023-03-15,False,,6079000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230315_004,,X0084,False,2023-03-15,2023-03-15,True,,6079000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230315_007,C0114,C0114,True,,2023-03-15,False,,730000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230315_007,C0114,C0114,True,,2023-03-15,False,,730000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230315_007,C0114,C0114,True,2023-03-15,2023-03-15,True,,730000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230317_014,C0108,C0108,True,,2023-03-17,False,,795000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230317_014,C0108,C0108,True,,2023-03-17,False,,795000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230317_014,C0108,C0108,True,2023-08-11,2023-03-17,False,195000,795000,False,False,True
+Tesseract ind raw PSM 3,F1,F1_20230322_026,X0120,X0120,True,,2023-03-22,False,,5890000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230322_026,X0120,X0120,True,,2023-03-22,False,,5890000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230322_026,X0120,X0120,True,2023-03-20,2023-03-22,False,5890000,5890000,True,False,True
+Tesseract ind raw PSM 3,F1,F1_20230323_006,C0120,C0120,True,,2023-03-23,False,500,1325500,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230323_006,C0120,C0120,True,,2023-03-23,False,500,1325500,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230323_006,C0120,C0120,True,2023-03-29,2023-03-23,False,500,1325500,False,False,True
+Tesseract ind raw PSM 3,F1,F1_20230324_019,X0073,X0179,False,,2023-03-24,False,,1046000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230324_019,X0180,X0179,False,,2023-03-24,False,,1046000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230324_019,X0045,X0179,False,,2023-03-24,False,,1046000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230325_013,,X0056,False,,2023-03-25,False,,24497500,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230325_013,,X0056,False,,2023-03-25,False,,24497500,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230325_013,,X0056,False,2023-08-25,2023-03-25,False,,24497500,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230329_002,X0053,C0106,False,,2023-03-29,False,,75955000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230329_002,X0053,C0106,False,,2023-03-29,False,,75955000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230329_002,,C0106,False,2023-03-29,2023-03-29,True,,75955000,False,False,False
+Tesseract ind raw PSM 3,F1,F1_20230331_024,C0094,C0094,True,,2023-03-31,False,,1322000,False,False,False
+Tesseract ind raw PSM 4,F1,F1_20230331_024,,C0094,False,,2023-03-31,False,,1322000,False,False,False
+Tesseract ind raw PSM 6,F1,F1_20230331_024,C0094,C0094,True,,2023-03-31,False,0,1322000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230102_012,X0035,C0149,False,,2023-01-02,False,,13696500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230102_012,X0035,C0149,False,,2023-01-02,False,,13696500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230102_012,X0035,C0149,False,2003-01-02,2023-01-02,False,2,13696500,False,False,True
+Tesseract ind raw PSM 3,F2,F2_20230103_012,X0035,C0105,False,,2023-01-03,False,,4286500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230103_012,X0035,C0105,False,,2023-01-03,False,,4286500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230103_012,X0035,C0105,False,,2023-01-03,False,4285500,4286500,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230105_012,,C0085,False,2023-01-05,2023-01-05,True,,450000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230105_012,,C0085,False,2028-01-09,2023-01-05,False,450000,450000,True,False,False
+Tesseract ind raw PSM 6,F2,F2_20230105_012,,C0085,False,,2023-01-05,False,,450000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230107_013,,X0084,False,,2023-01-07,False,,24704000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230107_013,,X0084,False,,2023-01-07,False,,24704000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230107_013,X0022,X0084,False,,2023-01-07,False,,24704000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230109_012,X0035,C0072,False,2028-01-09,2023-01-09,False,,9057000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230109_012,X0035,C0072,False,2028-01-09,2023-01-09,False,,9057000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230109_012,X0035,C0072,False,2023-01-09,2023-01-09,True,9057000,9057000,True,False,True
+Tesseract ind raw PSM 3,F2,F2_20230111_015,,C0114,False,,2023-01-11,False,,374600,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230111_015,,C0114,False,,2023-01-11,False,,374600,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230111_015,X0156,C0114,False,2023-01-11,2023-01-11,True,,374600,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230112_012,X0035,C0120,False,,2023-01-12,False,,1079000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230112_012,X0035,C0120,False,,2023-01-12,False,,1079000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230112_012,X0035,C0120,False,,2023-01-12,False,1079000,1079000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230113_011,X0035,C0066,False,2024-01-13,2023-01-13,False,0,24759000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230113_011,X0035,C0066,False,2023-01-19,2023-01-13,False,159000,24759000,False,False,True
+Tesseract ind raw PSM 6,F2,F2_20230113_011,X0035,C0066,False,2025-01-19,2023-01-13,False,24158000,24759000,False,False,True
+Tesseract ind raw PSM 3,F2,F2_20230113_012,X0130,C0111,False,2023-01-19,2023-01-13,False,,4568000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230113_012,X0130,C0111,False,,2023-01-13,False,,4568000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230113_012,X0035,C0111,False,,2023-01-13,False,4558000,4568000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230114_031,X0116,X0084,False,2023-01-14,2023-01-14,True,,9862000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230114_031,X0116,X0084,False,2023-01-14,2023-01-14,True,4862000,9862000,False,False,True
+Tesseract ind raw PSM 6,F2,F2_20230114_031,,X0084,False,2023-01-11,2023-01-14,False,9862000,9862000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230116_012,,C0052,False,,2023-01-16,False,,10075500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230116_012,,C0052,False,,2023-01-16,False,,10075500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230116_012,,C0052,False,,2023-01-16,False,,10075500,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230117_011,X0035,C0054,False,,2023-01-17,False,750,20054750,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230117_011,X0035,C0054,False,2028-01-11,2023-01-17,False,,20054750,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230117_011,X0035,C0054,False,,2023-01-17,False,20054750,20054750,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230118_012,X0094,X0008,False,2023-01-18,2023-01-18,True,,1701000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230118_012,X0092,X0008,False,,2023-01-18,False,1101000,1701000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230118_012,X0092,X0008,False,2023-01-18,2023-01-18,True,1101000,1701000,False,False,True
+Tesseract ind raw PSM 3,F2,F2_20230120_011,C0063,C0063,True,2023-01-20,2023-01-20,True,,2459500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230120_011,C0063,C0063,True,2023-01-20,2023-01-20,True,,2459500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230120_011,X0035,C0063,False,2023-01-20,2023-01-20,True,,2459500,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230121_012,,X0018,False,,2023-01-21,False,,14490500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230121_012,,X0018,False,,2023-01-21,False,,14490500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230121_012,,X0018,False,,2023-01-21,False,,14490500,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230121_014,,X0084,False,,2023-01-21,False,,21034500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230121_014,,X0084,False,,2023-01-21,False,,21034500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230121_014,,X0084,False,2023-01-21,2023-01-21,True,500,21034500,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230122_011,X0116,C0047,False,2028-01-20,2023-01-22,False,,2492000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230122_011,X0035,C0047,False,2028-01-20,2023-01-22,False,0,2492000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230122_011,X0035,C0047,False,,2023-01-22,False,2492000,2492000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230122_012,X0116,C0048,False,2029-01-22,2023-01-22,False,8906000,8906000,True,False,True
+Tesseract ind raw PSM 4,F2,F2_20230122_012,X0116,C0048,False,2029-01-22,2023-01-22,False,8906000,8906000,True,False,True
+Tesseract ind raw PSM 6,F2,F2_20230122_012,X0087,C0048,False,,2023-01-22,False,0,8906000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230123_013,X0154,C0141,False,2023-01-28,2023-01-23,False,,12013000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230123_013,X0154,C0141,False,2023-01-28,2023-01-23,False,,12013000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230123_013,,C0141,False,2023-01-28,2023-01-23,False,,12013000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230124_011,,X0077,False,,2023-01-24,False,,38638000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230124_011,X0035,X0077,False,,2023-01-24,False,,38638000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230124_011,X0035,X0077,False,2023-01-24,2023-01-24,True,,38638000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230125_012,,C0114,False,,2023-01-25,False,,1099700,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230125_012,,C0114,False,,2023-01-25,False,,1099700,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230125_012,C0114,C0114,True,2023-01-25,2023-01-25,True,1099700,1099700,True,True,True
+Tesseract ind raw PSM 3,F2,F2_20230126_012,,C0120,False,,2023-01-26,False,,696000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230126_012,,C0120,False,,2023-01-26,False,,696000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230126_012,,C0120,False,2023-01-25,2023-01-26,False,695000,696000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230128_011,X0035,C0089,False,2023-01-28,2023-01-28,True,248,72043248,False,False,True
+Tesseract ind raw PSM 4,F2,F2_20230128_011,X0035,C0089,False,2023-01-28,2023-01-28,True,19,72043248,False,False,True
+Tesseract ind raw PSM 6,F2,F2_20230128_011,X0035,C0089,False,,2023-01-28,False,248,72043248,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230128_012,,X0062,False,2023-01-28,2023-01-28,True,,6175000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230128_012,,X0062,False,2023-01-28,2023-01-28,True,,6175000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230128_012,X0007,X0062,False,2023-01-28,2023-01-28,True,6175000,6175000,True,False,True
+Tesseract ind raw PSM 3,F2,F2_20230131_012,,C0053,False,,2023-01-31,False,,2457000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230131_012,,C0053,False,,2023-01-31,False,451000,2457000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230131_012,X0035,C0053,False,2083-01-31,2023-01-31,False,2451000,2457000,False,False,True
+Tesseract ind raw PSM 3,F2,F2_20230201_011,X0035,C0060,False,2022-02-01,2023-02-01,False,,2573500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230201_011,X0035,C0060,False,2023-02-01,2023-02-01,True,2513500,2573500,False,False,True
+Tesseract ind raw PSM 6,F2,F2_20230201_011,X0035,C0060,False,2023-02-01,2023-02-01,True,2513500,2573500,False,False,True
+Tesseract ind raw PSM 3,F2,F2_20230201_012,,C0060,False,2028-02-01,2023-02-01,False,35722500,35722500,True,False,False
+Tesseract ind raw PSM 4,F2,F2_20230201_012,,C0060,False,2028-02-01,2023-02-01,False,122500,35722500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230201_012,,C0060,False,2023-02-01,2023-02-01,True,35122500,35722500,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230202_011,X0035,C0118,False,,2023-02-02,False,,57761500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230202_011,X0035,C0118,False,,2023-02-02,False,,57761500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230202_011,X0035,C0118,False,2023-02-10,2023-02-02,False,57161500,57761500,False,False,True
+Tesseract ind raw PSM 3,F2,F2_20230204_012,X0176,X0051,False,2028-02-04,2023-02-04,False,,4020400,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230204_012,X0035,X0051,False,2023-02-04,2023-02-04,True,400,4020400,False,False,True
+Tesseract ind raw PSM 6,F2,F2_20230204_012,X0035,X0051,False,2028-02-04,2023-02-04,False,,4020400,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230206_011,X0159,C0147,False,,2023-02-06,False,,1337100,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230206_011,X0159,C0147,False,,2023-02-06,False,100,1337100,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230206_011,,C0147,False,2023-02-08,2023-02-06,False,100,1337100,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230208_011,,X0062,False,,2023-02-08,False,,1690000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230208_011,,X0062,False,,2023-02-08,False,,1690000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230208_011,X0166,X0062,False,2028-02-08,2023-02-08,False,1,1690000,False,False,True
+Tesseract ind raw PSM 3,F2,F2_20230210_011,X0035,C0063,False,2023-02-10,2023-02-10,True,,1603000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230210_011,X0035,C0063,False,2023-02-10,2023-02-10,True,,1603000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230210_011,X0035,C0063,False,2023-02-10,2023-02-10,True,,1603000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230211_011,,X0126,False,,2023-02-11,False,10049000,10649000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230211_011,,X0126,False,,2023-02-11,False,,10649000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230211_011,,X0126,False,,2023-02-11,False,,10649000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230211_012,,C0057,False,,2023-02-11,False,,48986000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230211_012,,C0057,False,,2023-02-11,False,,48986000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230211_012,X0035,C0057,False,2028-02-11,2023-02-11,False,48986000,48986000,True,False,True
+Tesseract ind raw PSM 3,F2,F2_20230212_011,,C0098,False,,2023-02-12,False,,11340000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230212_011,,C0098,False,,2023-02-12,False,,11340000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230212_011,,C0098,False,,2023-02-12,False,11340000,11340000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230213_011,,C0076,False,2025-02-13,2023-02-13,False,,11735000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230213_011,X0035,C0076,False,2025-02-18,2023-02-13,False,11735000,11735000,True,False,True
+Tesseract ind raw PSM 6,F2,F2_20230213_011,X0035,C0076,False,2025-02-19,2023-02-13,False,11735000,11735000,True,False,True
+Tesseract ind raw PSM 3,F2,F2_20230215_012,,X0057,False,,2023-02-15,False,,21135000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230215_012,,X0057,False,,2023-02-15,False,,21135000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230215_012,X0035,X0057,False,,2023-02-15,False,,21135000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230216_011,X0035,C0140,False,2023-02-16,2023-02-16,True,,743000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230216_011,X0035,C0140,False,2023-02-16,2023-02-16,True,,743000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230216_011,X0035,C0140,False,2023-02-16,2023-02-16,True,148000,743000,False,False,True
+Tesseract ind raw PSM 3,F2,F2_20230219_011,,C0047,False,2023-02-19,2023-02-19,True,,1466000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230219_011,X0173,C0047,False,2023-02-19,2023-02-19,True,,1466000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230219_011,C0047,C0047,True,2023-02-19,2023-02-19,True,1466000,1466000,True,True,True
+Tesseract ind raw PSM 3,F2,F2_20230219_012,,C0048,False,2023-02-19,2023-02-19,True,,19607500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230219_012,,C0048,False,2023-02-19,2023-02-19,True,,19607500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230219_012,X0015,C0048,False,2028-02-19,2023-02-19,False,,19607500,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230220_012,,C0116,False,,2023-02-20,False,8562000,6562000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230220_012,,C0116,False,,2023-02-20,False,8562000,6562000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230220_012,,C0116,False,2023-02-20,2023-02-20,True,6562100,6562000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230221_011,X0020,C0103,False,2022-02-21,2023-02-21,False,2211000,2211000,True,False,True
+Tesseract ind raw PSM 4,F2,F2_20230221_011,X0020,C0103,False,2022-02-21,2023-02-21,False,2211000,2211000,True,False,True
+Tesseract ind raw PSM 6,F2,F2_20230221_011,X0020,C0103,False,,2023-02-21,False,2211000,2211000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230221_012,X0035,C0138,False,,2023-02-21,False,,483000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230221_012,X0035,C0138,False,2023-02-21,2023-02-21,True,483000,483000,True,False,True
+Tesseract ind raw PSM 6,F2,F2_20230221_012,X0035,C0138,False,,2023-02-21,False,483000,483000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230222_012,X0035,C0059,False,,2023-02-22,False,,469600,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230222_012,X0035,C0059,False,,2023-02-22,False,,469600,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230222_012,X0080,C0059,False,2028-02-20,2023-02-22,False,,469600,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230223_012,,C0080,False,,2023-02-23,False,,1404400,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230223_012,,C0080,False,,2023-02-23,False,,1404400,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230223_012,X0167,C0080,False,2028-02-28,2023-02-23,False,1404400,1404400,True,False,True
+Tesseract ind raw PSM 3,F2,F2_20230225_012,,C0129,False,,2023-02-25,False,240,6240000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230225_012,,C0129,False,,2023-02-25,False,240,6240000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230225_012,X0181,C0129,False,,2023-02-25,False,6240000,6240000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230226_012,X0035,C0048,False,,2023-02-26,False,,17780000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230226_012,X0035,C0048,False,,2023-02-26,False,180000,17780000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230226_012,X0035,C0048,False,,2023-02-26,False,,17780000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230227_011,X0035,C0147,False,2023-02-21,2023-02-27,False,,1163000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230227_011,X0035,C0147,False,2023-02-21,2023-02-27,False,,1163000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230227_011,X0035,C0147,False,,2023-02-27,False,,1163000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230228_012,,C0105,False,2023-02-28,2023-02-28,True,,17570750,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230228_012,,C0105,False,2023-02-28,2023-02-28,True,,17570750,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230228_012,,C0105,False,2023-02-28,2023-02-28,True,17570150,17570750,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230301_012,X0035,C0095,False,,2023-03-01,False,,382200,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230301_012,X0035,C0095,False,2023-03-01,2023-03-01,True,,382200,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230301_012,X0035,C0095,False,2023-08-01,2023-03-01,False,,382200,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230302_011,X0035,C0080,False,,2023-03-02,False,4214000,4214000,True,False,False
+Tesseract ind raw PSM 4,F2,F2_20230302_011,X0035,C0080,False,,2023-03-02,False,4214000,4214000,True,False,False
+Tesseract ind raw PSM 6,F2,F2_20230302_011,,C0080,False,2025-03-02,2023-03-02,False,4214000,4214000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230304_057,,C0135,False,2023-03-04,2023-03-04,True,11185500,17785500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230304_057,X0050,C0135,False,2028-03-04,2023-03-04,False,0,17785500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230304_057,,C0135,False,2028-03-04,2023-03-04,False,,17785500,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230306_011,C0077,C0077,True,2023-08-08,2023-03-06,False,,4705000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230306_011,C0077,C0077,True,2023-08-08,2023-03-06,False,,4705000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230306_011,X0116,C0077,False,,2023-03-06,False,4705000,4705000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230306_012,X0035,C0141,False,,2023-03-06,False,,21557750,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230306_012,,C0141,False,,2023-03-06,False,,21557750,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230306_012,X0035,C0141,False,,2023-03-06,False,,21557750,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230308_011,X0162,X0131,False,2022-03-08,2023-03-08,False,,17575000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230308_011,X0162,X0131,False,2022-03-08,2023-03-08,False,,17575000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230308_011,X0035,X0131,False,2022-03-08,2023-03-08,False,17575000,17575000,True,False,True
+Tesseract ind raw PSM 3,F2,F2_20230310_011,,C0063,False,,2023-03-10,False,2599000,2599000,True,False,False
+Tesseract ind raw PSM 4,F2,F2_20230310_011,X0086,C0063,False,2023-03-10,2023-03-10,True,,2599000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230310_011,,C0063,False,2023-03-10,2023-03-10,True,,2599000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230311_011,X0035,C0129,False,2023-08-11,2023-03-11,False,,28020000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230311_011,X0035,C0129,False,2023-08-11,2023-03-11,False,,28020000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230311_011,X0125,C0129,False,2023-03-11,2023-03-11,True,28020000,28020000,True,False,True
+Tesseract ind raw PSM 3,F2,F2_20230311_012,X0125,C0129,False,,2023-03-11,False,,17500000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230311_012,X0125,C0129,False,,2023-03-11,False,,17500000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230311_012,X0035,C0129,False,,2023-03-11,False,17500000,17500000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230312_011,X0116,C0134,False,,2023-03-12,False,,3125000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230312_011,X0035,C0134,False,,2023-03-12,False,8,3125000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230312_011,,C0134,False,2028-08-12,2023-03-12,False,3125000,3125000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230312_012,,C0098,False,2023-03-12,2023-03-12,True,,6115000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230312_012,,C0098,False,2023-03-12,2023-03-12,True,,6115000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230312_012,X0021,C0098,False,2023-03-09,2023-03-12,False,6115000,6115000,True,False,True
+Tesseract ind raw PSM 3,F2,F2_20230315_011,,X0113,False,2023-08-15,2023-03-15,False,,12572000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230315_011,,X0113,False,2023-08-15,2023-03-15,False,,12572000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230315_011,,X0113,False,,2023-03-15,False,12572000,12572000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230315_012,X0035,X0057,False,2023-08-16,2023-03-15,False,,21440000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230315_012,X0035,X0057,False,2023-08-16,2023-03-15,False,,21440000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230315_012,X0035,X0057,False,2028-08-15,2023-03-15,False,,21440000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230317_011,X0035,C0051,False,2023-03-11,2023-03-17,False,,4813500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230317_011,X0035,C0051,False,2023-03-11,2023-03-17,False,,4813500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230317_011,C0051,C0051,True,,2023-03-17,False,,4813500,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230318_013,,X0084,False,,2023-03-18,False,,24905000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230318_013,,X0084,False,,2023-03-18,False,,24905000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230318_013,,X0084,False,,2023-03-18,False,,24905000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230319_012,,C0049,False,,2023-03-19,False,,6276500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230319_012,,C0049,False,,2023-03-19,False,,6276500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230319_012,,C0049,False,2029-08-19,2023-03-19,False,6216500,6276500,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230320_011,X0049,C0074,False,2023-03-20,2023-03-20,True,,13185000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230320_011,X0049,C0074,False,2023-03-20,2023-03-20,True,,13185000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230320_011,X0066,C0074,False,2023-08-20,2023-03-20,False,13185000,13185000,True,False,True
+Tesseract ind raw PSM 3,F2,F2_20230320_012,X0162,C0074,False,,2023-03-20,False,,46807000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230320_012,,C0074,False,,2023-03-20,False,,46807000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230320_012,,C0074,False,,2023-03-20,False,,46807000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230322_012,,C0118,False,,2023-03-22,False,1,87427000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230322_012,,C0118,False,,2023-03-22,False,1,87427000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230322_012,,C0118,False,,2023-03-22,False,87427000,87427000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230322_013,,C0117,False,,2023-03-22,False,,115845000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230322_013,X0035,C0117,False,,2023-03-22,False,,115845000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230322_013,X0035,C0117,False,,2023-03-22,False,,115845000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230323_011,X0035,X0003,False,,2023-03-23,False,,2766600,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230323_011,X0035,X0003,False,,2023-03-23,False,,2766600,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230323_011,,X0003,False,,2023-03-23,False,2165600,2766600,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230324_011,,C0099,False,,2023-03-24,False,,2701000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230324_011,,C0099,False,,2023-03-24,False,,2701000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230324_011,X0035,C0099,False,2023-08-24,2023-03-24,False,,2701000,False,False,False
+Tesseract ind raw PSM 3,F2,F2_20230325_013,X0161,X0056,False,,2023-03-25,False,,24497500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230325_013,X0161,X0056,False,,2023-03-25,False,,24497500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230325_013,,X0056,False,2028-08-28,2023-03-25,False,24497500,24497500,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230326_012,C0048,C0048,True,,2023-03-26,False,,941000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230326_012,C0048,C0048,True,,2023-03-26,False,941000,941000,True,False,False
+Tesseract ind raw PSM 6,F2,F2_20230326_012,C0048,C0048,True,,2023-03-26,False,941000,941000,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230328_013,C0056,C0056,True,2023-03-28,2023-03-28,True,,1016000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230328_013,C0056,C0056,True,2023-03-28,2023-03-28,True,,1016000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230328_013,X0155,C0056,False,2023-08-28,2023-03-28,False,16,1016000,False,False,True
+Tesseract ind raw PSM 3,F2,F2_20230331_011,,C0063,False,,2023-03-31,False,,1208500,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230331_011,X0035,C0063,False,,2023-03-31,False,,1208500,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230331_011,X0035,C0063,False,,2023-03-31,False,1208500,1208500,True,False,False
+Tesseract ind raw PSM 3,F2,F2_20230331_012,X0005,C0064,False,,2023-03-31,False,,1853000,False,False,False
+Tesseract ind raw PSM 4,F2,F2_20230331_012,X0005,C0064,False,,2023-03-31,False,1653000,1853000,False,False,False
+Tesseract ind raw PSM 6,F2,F2_20230331_012,X0035,C0064,False,,2023-03-31,False,1853000,1853000,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230102_001,,C0036,False,,2023-01-02,False,,659000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230102_001,,C0036,False,,2023-01-02,False,,659000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230102_001,,C0036,False,,2023-01-02,False,659000,659000,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230105_001,C0008,C0008,True,,2023-01-05,False,,806000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230105_001,C0008,C0008,True,,2023-01-05,False,,806000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230105_001,C0008,C0008,True,,2023-01-05,False,806000,806000,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230107_002,X0146,X0146,True,,2023-01-07,False,,13565500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230107_002,X0146,X0146,True,,2023-01-07,False,,13565500,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230107_002,X0146,X0146,True,,2023-01-07,False,13865500,13565500,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230109_002,C0014,C0014,True,2023-01-09,2023-01-09,True,,639500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230109_002,X0031,C0014,False,2073-01-28,2023-01-09,False,,639500,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230109_002,,C0014,False,2023-01-09,2023-01-09,True,639500,639500,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230112_004,X0133,X0146,False,2023-01-12,2023-01-12,True,,11740000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230112_004,X0133,X0146,False,2023-01-12,2023-01-12,True,,11740000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230112_004,X0146,X0146,True,,2023-01-12,False,,11740000,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230114_001,C0014,C0014,True,2023-01-14,2023-01-14,True,,499500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230114_001,C0014,C0014,True,2023-01-14,2023-01-14,True,,499500,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230114_001,,C0014,False,2023-01-14,2023-01-14,True,500,499500,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230115_001,C0032,C0032,True,,2023-01-15,False,141,1411500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230115_001,C0032,C0032,True,,2023-01-15,False,1411500,1411500,True,False,False
+Tesseract ind raw PSM 6,F3,F3_20230115_001,,C0032,False,,2023-01-15,False,1411500,1411500,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230115_003,C0022,C0022,True,,2023-01-15,False,,831000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230115_003,C0022,C0022,True,,2023-01-15,False,,831000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230115_003,C0022,C0022,True,,2023-01-15,False,831000,831000,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230116_002,C0004,C0004,True,2023-01-16,2023-01-16,True,,892500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230116_002,C0004,C0004,True,2023-01-16,2023-01-16,True,,892500,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230116_002,C0004,C0004,True,2023-01-16,2023-01-16,True,892500,892500,True,True,True
+Tesseract ind raw PSM 3,F3,F3_20230118_002,C0002,C0002,True,2023-01-18,2023-01-18,True,,448500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230118_002,C0002,C0002,True,2023-01-18,2023-01-18,True,,448500,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230118_002,,C0002,False,2023-01-18,2023-01-18,True,,448500,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230123_002,C0009,C0009,True,,2023-01-23,False,,1092250,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230123_002,C0009,C0009,True,,2023-01-23,False,,1092250,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230123_002,,C0009,False,,2023-01-23,False,1092250,1092250,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230124_002,X0111,X0111,True,2023-01-24,2023-01-24,True,,3214000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230124_002,X0111,X0111,True,2023-01-24,2023-01-24,True,,3214000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230124_002,X0111,X0111,True,2023-01-14,2023-01-24,False,,3214000,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230125_001,,X0076,False,,2023-01-25,False,,2261000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230125_001,,X0076,False,,2023-01-25,False,,2261000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230125_001,,X0076,False,,2023-01-25,False,,2261000,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230129_003,C0038,C0038,True,,2023-01-29,False,,3130000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230129_003,C0038,C0038,True,,2023-01-29,False,,3130000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230129_003,C0038,C0038,True,2023-01-09,2023-01-29,False,3130000,3130000,True,False,True
+Tesseract ind raw PSM 3,F3,F3_20230131_001,,C0024,False,,2023-01-31,False,,2231500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230131_001,,C0024,False,2023-01-31,2023-01-31,True,,2231500,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230131_001,,C0024,False,,2023-01-31,False,2281600,2231500,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230201_004,C0005,C0005,True,2023-02-01,2023-02-01,True,,655000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230201_004,C0005,C0005,True,2023-02-01,2023-02-01,True,,655000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230201_004,C0008,C0005,False,,2023-02-01,False,0,655000,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230202_001,C0002,C0002,True,,2023-02-02,False,,748500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230202_001,C0002,C0002,True,,2023-02-02,False,500,748500,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230202_001,,C0002,False,,2023-02-02,False,,748500,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230205_001,C0036,C0036,True,2003-02-05,2023-02-05,False,750,510750,False,False,True
+Tesseract ind raw PSM 4,F3,F3_20230205_001,C0036,C0036,True,2003-02-05,2023-02-05,False,750,510750,False,False,True
+Tesseract ind raw PSM 6,F3,F3_20230205_001,,C0036,False,2029-02-05,2023-02-05,False,1,510750,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230206_007,X0042,X0042,True,,2023-02-06,False,,4598500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230206_007,X0042,X0042,True,2028-02-06,2023-02-06,False,,4598500,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230206_007,,X0042,False,,2023-02-06,False,4598500,4598500,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230208_006,,X0148,False,,2023-02-08,False,,832500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230208_006,X0148,X0148,True,,2023-02-08,False,,832500,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230208_006,X0001,X0148,False,,2023-02-08,False,832500,832500,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230211_002,,C0014,False,2023-02-11,2023-02-11,True,897000,897000,True,False,False
+Tesseract ind raw PSM 4,F3,F3_20230211_002,,C0014,False,2023-02-11,2023-02-11,True,897000,897000,True,False,False
+Tesseract ind raw PSM 6,F3,F3_20230211_002,X0031,C0014,False,,2023-02-11,False,0,897000,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230212_003,C0002,C0002,True,,2023-02-12,False,261250,261250,True,False,False
+Tesseract ind raw PSM 4,F3,F3_20230212_003,C0002,C0002,True,,2023-02-12,False,261250,261250,True,False,False
+Tesseract ind raw PSM 6,F3,F3_20230212_003,,C0002,False,,2023-02-12,False,261250,261250,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230213_003,,C0014,False,,2023-02-13,False,,721100,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230213_003,,C0014,False,,2023-02-13,False,,721100,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230213_003,,C0014,False,,2023-02-13,False,,721100,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230213_005,C0026,C0026,True,,2023-02-13,False,,238500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230213_005,C0026,C0026,True,,2023-02-13,False,,238500,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230213_005,,C0026,False,2023-02-19,2023-02-13,False,,238500,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230214_001,,C0030,False,,2023-02-14,False,,2360000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230214_001,,C0030,False,,2023-02-14,False,,2360000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230214_001,,C0030,False,,2023-02-14,False,2360000,2360000,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230216_002,X0019,C0015,False,,2023-02-16,False,,569000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230216_002,,C0015,False,,2023-02-16,False,,569000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230216_002,X0019,C0015,False,,2023-02-16,False,569000,569000,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230220_003,,C0002,False,,2023-02-20,False,,320250,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230220_003,C0002,C0002,True,,2023-02-20,False,,320250,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230220_003,,C0002,False,,2023-02-20,False,,320250,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230222_001,C0014,C0014,True,2023-02-22,2023-02-22,True,,313500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230222_001,,C0014,False,2023-02-22,2023-02-22,True,,313500,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230222_001,,C0014,False,,2023-02-22,False,3,313500,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230223_001,C0030,C0030,True,,2023-02-23,False,663,1663000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230223_001,C0030,C0030,True,,2023-02-23,False,,1663000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230223_001,,C0030,False,,2023-02-23,False,,1663000,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230224_007,X0163,X0163,True,,2023-02-24,False,372500,372500,True,False,False
+Tesseract ind raw PSM 4,F3,F3_20230224_007,,X0163,False,,2023-02-24,False,372500,372500,True,False,False
+Tesseract ind raw PSM 6,F3,F3_20230224_007,,X0163,False,,2023-02-24,False,372500,372500,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230227_003,C0041,C0041,True,2023-02-11,2023-02-27,False,2679000,2677000,False,False,True
+Tesseract ind raw PSM 4,F3,F3_20230227_003,C0041,C0041,True,2023-02-11,2023-02-27,False,2679000,2677000,False,False,True
+Tesseract ind raw PSM 6,F3,F3_20230227_003,C0041,C0041,True,,2023-02-27,False,,2677000,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230228_008,C0011,C0011,True,2023-02-08,2023-02-28,False,,1042600,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230228_008,C0011,C0011,True,,2023-02-28,False,,1042600,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230228_008,C0011,C0011,True,,2023-02-28,False,1042600,1042600,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230302_003,X0031,C0014,False,,2023-03-02,False,,500200,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230302_003,X0031,C0014,False,,2023-03-02,False,,500200,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230302_003,,C0014,False,2023-03-02,2023-03-02,True,200,500200,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230305_036,X0097,X0097,True,2023-03-05,2023-03-05,True,,343000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230305_036,X0097,X0097,True,2023-03-05,2023-03-05,True,,343000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230305_036,,X0097,False,,2023-03-05,False,,343000,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230307_003,C0030,C0030,True,,2023-03-07,False,0,1748000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230307_003,C0030,C0030,True,,2023-03-07,False,0,1748000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230307_003,,C0030,False,,2023-03-07,False,,1748000,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230309_011,,C0014,False,2023-08-09,2023-03-09,False,,765350,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230309_011,,C0014,False,2023-08-09,2023-03-09,False,,765350,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230309_011,C0014,C0014,True,,2023-03-09,False,165350,765350,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230312_005,C0042,C0042,True,,2023-03-12,False,,1054700,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230312_005,C0042,C0042,True,,2023-03-12,False,,1054700,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230312_005,C0042,C0042,True,2023-08-12,2023-03-12,False,1054700,1054700,True,False,True
+Tesseract ind raw PSM 3,F3,F3_20230313_006,,C0008,False,,2023-03-13,False,,1050000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230313_006,,C0008,False,,2023-03-13,False,,1050000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230313_006,,C0008,False,,2023-03-13,False,1050000,1050000,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230314_001,C0044,C0044,True,2023-08-14,2023-03-14,False,,3225000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230314_001,C0044,C0044,True,2023-08-14,2023-03-14,False,,3225000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230314_001,C0044,C0044,True,2023-08-14,2023-03-14,False,,3225000,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230314_004,,C0024,False,,2023-03-14,False,,5752750,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230314_004,C0024,C0024,True,,2023-03-14,False,,5752750,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230314_004,,C0024,False,2023-09-01,2023-03-14,False,50,5752750,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230317_002,,C0010,False,,2023-03-17,False,,4573000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230317_002,,C0010,False,,2023-03-17,False,,4573000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230317_002,X0014,C0010,False,,2023-03-17,False,4573000,4573000,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230321_003,C0013,C0013,True,,2023-03-21,False,700,4165700,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230321_003,C0013,C0013,True,,2023-03-21,False,700,4165700,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230321_003,,C0013,False,2028-08-21,2023-03-21,False,4165700,4165700,True,False,False
+Tesseract ind raw PSM 3,F3,F3_20230322_003,,X0004,False,,2023-03-22,False,4674250,4674250,True,False,False
+Tesseract ind raw PSM 4,F3,F3_20230322_003,,X0004,False,,2023-03-22,False,4674250,4674250,True,False,False
+Tesseract ind raw PSM 6,F3,F3_20230322_003,,X0004,False,2023-08-21,2023-03-22,False,,4674250,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230322_007,C0036,C0014,False,,2023-03-22,False,,634250,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230322_007,,C0014,False,,2023-03-22,False,,634250,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230322_007,,C0014,False,,2023-03-22,False,634259,634250,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230323_006,C0001,C0001,True,,2023-03-23,False,,8112000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230323_006,C0001,C0001,True,,2023-03-23,False,,8112000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230323_006,C0001,C0001,True,2028-08-28,2023-03-23,False,112000,8112000,False,False,True
+Tesseract ind raw PSM 3,F3,F3_20230327_001,,C0024,False,,2023-03-27,False,,4275500,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230327_001,,C0024,False,,2023-03-27,False,,4275500,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230327_001,,C0024,False,,2023-03-27,False,,4275500,False,False,False
+Tesseract ind raw PSM 3,F3,F3_20230331_002,C0002,C0002,True,,2023-03-31,False,,974000,False,False,False
+Tesseract ind raw PSM 4,F3,F3_20230331_002,C0002,C0002,True,,2023-03-31,False,,974000,False,False,False
+Tesseract ind raw PSM 6,F3,F3_20230331_002,,C0002,False,,2023-03-31,False,0,974000,False,False,False
+PaddleOCR,F1,F1_20230105_007,X0150,X0150,True,2023-01-05,2023-01-05,True,9100000,9100000,True,True,True
+PaddleOCR,F1,F1_20230107_020,X0126,X0126,True,2023-01-07,2023-01-07,True,1342000,1342000,True,True,True
+PaddleOCR,F1,F1_20230111_008,X0094,X0104,False,2023-01-11,2023-01-11,True,814000,814000,True,False,True
+PaddleOCR,F1,F1_20230113_012,X0012,C0111,False,2023-01-13,2023-01-13,True,4568000,4568000,True,False,True
+PaddleOCR,F1,F1_20230114_026,X0069,C0052,False,2023-01-14,2023-01-14,True,128365000,128365000,True,False,True
+PaddleOCR,F1,F1_20230116_009,X0041,X0041,True,2023-01-16,2023-01-16,True,109262000,109262000,True,True,True
+PaddleOCR,F1,F1_20230116_013,C0096,C0096,True,2023-01-16,2023-01-16,True,5271000,5271000,True,True,True
+PaddleOCR,F1,F1_20230119_010,C0119,C0119,True,2023-01-19,2023-01-19,True,1612200,1612200,True,True,True
+PaddleOCR,F1,F1_20230123_010,C0072,C0072,True,2023-01-23,2023-01-23,True,7948000,7948000,True,True,True
+PaddleOCR,F1,F1_20230125_010,X0104,X0104,True,2023-01-25,2023-01-25,True,411000,411000,True,True,True
+PaddleOCR,F1,F1_20230126_008,X0095,X0095,True,2023-01-26,2023-01-26,True,14320000,14320000,True,True,True
+PaddleOCR,F1,F1_20230129_008,C0048,C0048,True,2023-01-29,2023-01-29,True,27494750,27494750,True,True,True
+PaddleOCR,F1,F1_20230131_024,C0133,C0133,True,2023-01-31,2023-01-31,True,107772000,107772000,True,True,True
+PaddleOCR,F1,F1_20230202_013,C0140,C0140,True,2023-02-02,2023-02-02,True,1309800,1309800,True,True,True
+PaddleOCR,F1,F1_20230206_004,C0045,C0045,True,2023-02-06,2023-02-06,True,5385000,5385000,True,True,True
+PaddleOCR,F1,F1_20230208_018,C0060,C0060,True,2023-02-08,2023-02-08,True,1865900,1865900,True,True,True
+PaddleOCR,F1,F1_20230210_008,C0127,C0127,True,2023-02-10,2023-02-10,True,25736000,25736000,True,True,True
+PaddleOCR,F1,F1_20230213_022,C0147,C0147,True,2023-02-13,2023-02-13,True,909600,909600,True,True,True
+PaddleOCR,F1,F1_20230215_001,X0009,C0106,False,2023-02-15,2023-02-15,True,61660000,61660000,True,False,True
+PaddleOCR,F1,F1_20230216_006,X0106,C0120,False,2023-02-16,2023-02-16,True,837500,837500,True,False,True
+PaddleOCR,F1,F1_20230216_009,X0106,C0122,False,2023-02-16,2023-02-16,True,634000,634000,True,False,True
+PaddleOCR,F1,F1_20230220_016,X0157,X0157,True,2023-02-20,2023-02-20,True,25290000,25290000,True,True,True
+PaddleOCR,F1,F1_20230223_005,C0123,C0123,True,2023-02-23,2023-02-23,True,35052000,35052000,True,True,True
+PaddleOCR,F1,F1_20230225_009,C0057,C0057,True,2023-02-25,2023-02-25,True,43631500,43631500,True,True,True
+PaddleOCR,F1,F1_20230226_002,C0046,C0046,True,2023-02-26,2023-02-26,True,4624000,4624000,True,True,True
+PaddleOCR,F1,F1_20230301_006,C0074,C0074,True,2023-03-01,2023-03-01,True,55013000,55013000,True,True,True
+PaddleOCR,F1,F1_20230306_022,C0074,C0074,True,2023-03-06,2023-03-06,True,5895000,5895000,True,True,True
+PaddleOCR,F1,F1_20230308_012,C0083,C0083,True,2023-03-08,2023-03-08,True,19445000,19445000,True,True,True
+PaddleOCR,F1,F1_20230310_011,C0063,C0063,True,2023-03-10,2023-03-10,True,2599000,2599000,True,True,True
+PaddleOCR,F1,F1_20230312_017,C0136,C0136,True,2023-03-12,2023-03-12,True,6334000,6334000,True,True,True
+PaddleOCR,F1,F1_20230313_031,X0099,X0099,True,2023-03-13,2023-03-13,True,3767600,3767600,True,True,True
+PaddleOCR,F1,F1_20230315_004,X0009,X0084,False,2023-03-15,2023-03-15,True,6079000,6079000,True,False,True
+PaddleOCR,F1,F1_20230315_007,C0114,C0114,True,2023-03-15,2023-03-15,True,730000,730000,True,True,True
+PaddleOCR,F1,F1_20230317_014,X0108,C0108,False,2023-03-17,2023-03-17,True,795000,795000,True,False,True
+PaddleOCR,F1,F1_20230322_026,X0120,X0120,True,2023-03-22,2023-03-22,True,5890000,5890000,True,True,True
+PaddleOCR,F1,F1_20230323_006,C0120,C0120,True,2023-03-23,2023-03-23,True,1325500,1325500,True,True,True
+PaddleOCR,F1,F1_20230324_019,X0135,X0179,False,2023-03-24,2023-03-24,True,1046000,1046000,True,False,True
+PaddleOCR,F1,F1_20230325_013,X0056,X0056,True,2023-03-25,2023-03-25,True,24497500,24497500,True,True,True
+PaddleOCR,F1,F1_20230329_002,X0010,C0106,False,2023-03-29,2023-03-29,True,75955000,75955000,True,False,True
+PaddleOCR,F1,F1_20230331_024,C0094,C0094,True,2023-03-31,2023-03-31,True,1322000,1322000,True,True,True
+PaddleOCR,F2,F2_20230102_012,C0149,C0149,True,2023-01-02,2023-01-02,True,13696500,13696500,True,True,True
+PaddleOCR,F2,F2_20230103_012,C0105,C0105,True,2023-01-03,2023-01-03,True,4286500,4286500,True,True,True
+PaddleOCR,F2,F2_20230105_012,C0085,C0085,True,2023-01-05,2023-01-05,True,450000,450000,True,True,True
+PaddleOCR,F2,F2_20230107_013,X0084,X0084,True,2023-01-07,2023-01-07,True,24704000,24704000,True,True,True
+PaddleOCR,F2,F2_20230109_012,C0072,C0072,True,2023-01-09,2023-01-09,True,9057000,9057000,True,True,True
+PaddleOCR,F2,F2_20230111_015,C0114,C0114,True,2023-01-11,2023-01-11,True,374600,374600,True,True,True
+PaddleOCR,F2,F2_20230112_012,C0120,C0120,True,2023-01-12,2023-01-12,True,1079000,1079000,True,True,True
+PaddleOCR,F2,F2_20230113_011,C0066,C0066,True,2023-01-13,2023-01-13,True,,24759000,False,False,False
+PaddleOCR,F2,F2_20230113_012,C0111,C0111,True,2023-01-13,2023-01-13,True,4568000,4568000,True,True,True
+PaddleOCR,F2,F2_20230114_031,X0084,X0084,True,2023-01-14,2023-01-14,True,9862000,9862000,True,True,True
+PaddleOCR,F2,F2_20230116_012,C0052,C0052,True,2023-01-16,2023-01-16,True,10075500,10075500,True,True,True
+PaddleOCR,F2,F2_20230117_011,C0054,C0054,True,2023-01-17,2023-01-17,True,20054750,20054750,True,True,True
+PaddleOCR,F2,F2_20230118_012,X0008,X0008,True,2023-01-18,2023-01-18,True,1701000,1701000,True,True,True
+PaddleOCR,F2,F2_20230120_011,C0063,C0063,True,2023-01-20,2023-01-20,True,2459500,2459500,True,True,True
+PaddleOCR,F2,F2_20230121_012,X0018,X0018,True,2023-01-21,2023-01-21,True,14490500,14490500,True,True,True
+PaddleOCR,F2,F2_20230121_014,X0084,X0084,True,2023-01-21,2023-01-21,True,21034500,21034500,True,True,True
+PaddleOCR,F2,F2_20230122_011,C0047,C0047,True,2023-01-22,2023-01-22,True,2492000,2492000,True,True,True
+PaddleOCR,F2,F2_20230122_012,C0048,C0048,True,2023-01-22,2023-01-22,True,8906000,8906000,True,True,True
+PaddleOCR,F2,F2_20230123_013,C0141,C0141,True,2023-01-23,2023-01-23,True,12013000,12013000,True,True,True
+PaddleOCR,F2,F2_20230124_011,X0077,X0077,True,2023-01-24,2023-01-24,True,38638000,38638000,True,True,True
+PaddleOCR,F2,F2_20230125_012,C0114,C0114,True,2023-01-25,2023-01-25,True,1099700,1099700,True,True,True
+PaddleOCR,F2,F2_20230126_012,C0120,C0120,True,2023-01-26,2023-01-26,True,696000,696000,True,True,True
+PaddleOCR,F2,F2_20230128_011,C0089,C0089,True,2023-01-28,2023-01-28,True,72043248,72043248,True,True,True
+PaddleOCR,F2,F2_20230128_012,X0062,X0062,True,2023-01-28,2023-01-28,True,6175000,6175000,True,True,True
+PaddleOCR,F2,F2_20230131_012,C0053,C0053,True,2023-01-31,2023-01-31,True,2457000,2457000,True,True,True
+PaddleOCR,F2,F2_20230201_011,C0060,C0060,True,2023-02-01,2023-02-01,True,2573500,2573500,True,True,True
+PaddleOCR,F2,F2_20230201_012,C0060,C0060,True,2023-02-01,2023-02-01,True,35722500,35722500,True,True,True
+PaddleOCR,F2,F2_20230202_011,C0118,C0118,True,2023-02-02,2023-02-02,True,57761500,57761500,True,True,True
+PaddleOCR,F2,F2_20230204_012,X0051,X0051,True,2023-02-04,2023-02-04,True,4020400,4020400,True,True,True
+PaddleOCR,F2,F2_20230206_011,C0147,C0147,True,2023-02-06,2023-02-06,True,1337100,1337100,True,True,True
+PaddleOCR,F2,F2_20230208_011,X0062,X0062,True,2023-02-08,2023-02-08,True,1690000,1690000,True,True,True
+PaddleOCR,F2,F2_20230210_011,C0063,C0063,True,2023-02-10,2023-02-10,True,1603000,1603000,True,True,True
+PaddleOCR,F2,F2_20230211_011,X0126,X0126,True,2023-02-11,2023-02-11,True,10649000,10649000,True,True,True
+PaddleOCR,F2,F2_20230211_012,C0057,C0057,True,2023-02-11,2023-02-11,True,48986000,48986000,True,True,True
+PaddleOCR,F2,F2_20230212_011,C0098,C0098,True,2023-02-12,2023-02-12,True,11340000,11340000,True,True,True
+PaddleOCR,F2,F2_20230213_011,C0076,C0076,True,2023-02-13,2023-02-13,True,11735000,11735000,True,True,True
+PaddleOCR,F2,F2_20230215_012,X0057,X0057,True,2023-02-15,2023-02-15,True,21135000,21135000,True,True,True
+PaddleOCR,F2,F2_20230216_011,C0140,C0140,True,2023-02-16,2023-02-16,True,743000,743000,True,True,True
+PaddleOCR,F2,F2_20230219_011,C0047,C0047,True,2023-02-19,2023-02-19,True,1466000,1466000,True,True,True
+PaddleOCR,F2,F2_20230219_012,C0048,C0048,True,2023-02-19,2023-02-19,True,19607500,19607500,True,True,True
+PaddleOCR,F2,F2_20230220_012,C0116,C0116,True,2023-02-20,2023-02-20,True,6562000,6562000,True,True,True
+PaddleOCR,F2,F2_20230221_011,C0103,C0103,True,2023-02-21,2023-02-21,True,2211000,2211000,True,True,True
+PaddleOCR,F2,F2_20230221_012,C0138,C0138,True,2023-02-21,2023-02-21,True,483000,483000,True,True,True
+PaddleOCR,F2,F2_20230222_012,C0059,C0059,True,2023-02-22,2023-02-22,True,469600,469600,True,True,True
+PaddleOCR,F2,F2_20230223_012,C0080,C0080,True,2023-02-23,2023-02-23,True,1404400,1404400,True,True,True
+PaddleOCR,F2,F2_20230225_012,C0129,C0129,True,2023-02-25,2023-02-25,True,6240000,6240000,True,True,True
+PaddleOCR,F2,F2_20230226_012,C0048,C0048,True,2023-02-26,2023-02-26,True,17780000,17780000,True,True,True
+PaddleOCR,F2,F2_20230227_011,C0147,C0147,True,2023-02-27,2023-02-27,True,1163000,1163000,True,True,True
+PaddleOCR,F2,F2_20230228_012,C0105,C0105,True,2023-02-28,2023-02-28,True,,17570750,False,False,False
+PaddleOCR,F2,F2_20230301_012,C0095,C0095,True,2023-03-01,2023-03-01,True,382200,382200,True,True,True
+PaddleOCR,F2,F2_20230302_011,C0080,C0080,True,2023-03-02,2023-03-02,True,,4214000,False,False,False
+PaddleOCR,F2,F2_20230304_057,C0135,C0135,True,2023-03-04,2023-03-04,True,17785500,17785500,True,True,True
+PaddleOCR,F2,F2_20230306_011,C0077,C0077,True,2023-03-06,2023-03-06,True,4705000,4705000,True,True,True
+PaddleOCR,F2,F2_20230306_012,,C0141,False,2023-03-06,2023-03-06,True,21557750,21557750,True,False,False
+PaddleOCR,F2,F2_20230308_011,X0131,X0131,True,2023-03-08,2023-03-08,True,17575000,17575000,True,True,True
+PaddleOCR,F2,F2_20230310_011,C0063,C0063,True,2023-03-10,2023-03-10,True,2599000,2599000,True,True,True
+PaddleOCR,F2,F2_20230311_011,C0129,C0129,True,2023-03-11,2023-03-11,True,28020000,28020000,True,True,True
+PaddleOCR,F2,F2_20230311_012,C0129,C0129,True,2023-03-11,2023-03-11,True,17500000,17500000,True,True,True
+PaddleOCR,F2,F2_20230312_011,C0134,C0134,True,2023-03-12,2023-03-12,True,3125000,3125000,True,True,True
+PaddleOCR,F2,F2_20230312_012,C0098,C0098,True,2023-03-12,2023-03-12,True,6115000,6115000,True,True,True
+PaddleOCR,F2,F2_20230315_011,X0113,X0113,True,2023-03-15,2023-03-15,True,12572000,12572000,True,True,True
+PaddleOCR,F2,F2_20230315_012,X0057,X0057,True,2023-03-15,2023-03-15,True,21440000,21440000,True,True,True
+PaddleOCR,F2,F2_20230317_011,C0051,C0051,True,2023-03-17,2023-03-17,True,4813500,4813500,True,True,True
+PaddleOCR,F2,F2_20230318_013,X0084,X0084,True,2023-03-18,2023-03-18,True,24905000,24905000,True,True,True
+PaddleOCR,F2,F2_20230319_012,C0049,C0049,True,2023-03-19,2023-03-19,True,6276500,6276500,True,True,True
+PaddleOCR,F2,F2_20230320_011,C0074,C0074,True,2023-03-20,2023-03-20,True,13185000,13185000,True,True,True
+PaddleOCR,F2,F2_20230320_012,C0074,C0074,True,2023-03-20,2023-03-20,True,46807000,46807000,True,True,True
+PaddleOCR,F2,F2_20230322_012,C0118,C0118,True,2023-03-22,2023-03-22,True,87427000,87427000,True,True,True
+PaddleOCR,F2,F2_20230322_013,C0117,C0117,True,2023-03-22,2023-03-22,True,115845000,115845000,True,True,True
+PaddleOCR,F2,F2_20230323_011,X0003,X0003,True,2023-03-23,2023-03-23,True,2766600,2766600,True,True,True
+PaddleOCR,F2,F2_20230324_011,C0099,C0099,True,2023-03-24,2023-03-24,True,2701000,2701000,True,True,True
+PaddleOCR,F2,F2_20230325_013,X0056,X0056,True,2023-03-25,2023-03-25,True,24497500,24497500,True,True,True
+PaddleOCR,F2,F2_20230326_012,C0048,C0048,True,2023-03-26,2023-03-26,True,941000,941000,True,True,True
+PaddleOCR,F2,F2_20230328_013,C0056,C0056,True,2023-03-28,2023-03-28,True,1016000,1016000,True,True,True
+PaddleOCR,F2,F2_20230331_011,C0063,C0063,True,2023-03-31,2023-03-31,True,1208500,1208500,True,True,True
+PaddleOCR,F2,F2_20230331_012,C0064,C0064,True,2023-03-31,2023-03-31,True,1853000,1853000,True,True,True
+PaddleOCR,F3,F3_20230102_001,,C0036,False,2023-01-02,2023-01-02,True,659000,659000,True,False,False
+PaddleOCR,F3,F3_20230105_001,,C0008,False,2023-01-05,2023-01-05,True,806000,806000,True,False,False
+PaddleOCR,F3,F3_20230107_002,X0146,X0146,True,2023-01-07,2023-01-07,True,13565500,13565500,True,True,True
+PaddleOCR,F3,F3_20230109_002,C0014,C0014,True,2023-01-09,2023-01-09,True,639500,639500,True,True,True
+PaddleOCR,F3,F3_20230112_004,X0146,X0146,True,2023-01-12,2023-01-12,True,11740000,11740000,True,True,True
+PaddleOCR,F3,F3_20230114_001,C0014,C0014,True,2023-01-14,2023-01-14,True,499500,499500,True,True,True
+PaddleOCR,F3,F3_20230115_001,C0032,C0032,True,2023-01-15,2023-01-15,True,1411500,1411500,True,True,True
+PaddleOCR,F3,F3_20230115_003,,C0022,False,2023-01-15,2023-01-15,True,831000,831000,True,False,False
+PaddleOCR,F3,F3_20230116_002,,C0004,False,2023-01-16,2023-01-16,True,892500,892500,True,False,False
+PaddleOCR,F3,F3_20230118_002,C0002,C0002,True,2023-01-18,2023-01-18,True,448500,448500,True,True,True
+PaddleOCR,F3,F3_20230123_002,C0009,C0009,True,2023-01-23,2023-01-23,True,1092250,1092250,True,True,True
+PaddleOCR,F3,F3_20230124_002,X0111,X0111,True,2023-01-24,2023-01-24,True,3214000,3214000,True,True,True
+PaddleOCR,F3,F3_20230125_001,X0076,X0076,True,2023-01-25,2023-01-25,True,2261000,2261000,True,True,True
+PaddleOCR,F3,F3_20230129_003,C0038,C0038,True,2023-01-29,2023-01-29,True,3130000,3130000,True,True,True
+PaddleOCR,F3,F3_20230131_001,C0024,C0024,True,2023-01-31,2023-01-31,True,2231500,2231500,True,True,True
+PaddleOCR,F3,F3_20230201_004,C0005,C0005,True,2023-02-01,2023-02-01,True,655000,655000,True,True,True
+PaddleOCR,F3,F3_20230202_001,C0002,C0002,True,2023-02-02,2023-02-02,True,748500,748500,True,True,True
+PaddleOCR,F3,F3_20230205_001,C0036,C0036,True,2023-02-05,2023-02-05,True,510750,510750,True,True,True
+PaddleOCR,F3,F3_20230206_007,X0042,X0042,True,2023-02-06,2023-02-06,True,4598500,4598500,True,True,True
+PaddleOCR,F3,F3_20230208_006,X0148,X0148,True,2023-02-08,2023-02-08,True,832500,832500,True,True,True
+PaddleOCR,F3,F3_20230211_002,C0014,C0014,True,2023-02-11,2023-02-11,True,897000,897000,True,True,True
+PaddleOCR,F3,F3_20230212_003,C0002,C0002,True,2023-02-12,2023-02-12,True,261250,261250,True,True,True
+PaddleOCR,F3,F3_20230213_003,C0014,C0014,True,2023-02-13,2023-02-13,True,721100,721100,True,True,True
+PaddleOCR,F3,F3_20230213_005,,C0026,False,2023-02-13,2023-02-13,True,238500,238500,True,False,False
+PaddleOCR,F3,F3_20230214_001,C0030,C0030,True,2023-02-14,2023-02-14,True,2360000,2360000,True,True,True
+PaddleOCR,F3,F3_20230216_002,C0015,C0015,True,2023-02-16,2023-02-16,True,,569000,False,False,False
+PaddleOCR,F3,F3_20230220_003,C0002,C0002,True,2023-02-20,2023-02-20,True,320250,320250,True,True,True
+PaddleOCR,F3,F3_20230222_001,C0014,C0014,True,2023-02-22,2023-02-22,True,313500,313500,True,True,True
+PaddleOCR,F3,F3_20230223_001,C0030,C0030,True,2023-02-23,2023-02-23,True,1663000,1663000,True,True,True
+PaddleOCR,F3,F3_20230224_007,,X0163,False,2023-02-24,2023-02-24,True,372500,372500,True,False,False
+PaddleOCR,F3,F3_20230227_003,C0041,C0041,True,2023-02-27,2023-02-27,True,2677000,2677000,True,True,True
+PaddleOCR,F3,F3_20230228_008,C0011,C0011,True,2023-02-28,2023-02-28,True,1042600,1042600,True,True,True
+PaddleOCR,F3,F3_20230302_003,C0014,C0014,True,2023-03-02,2023-03-02,True,500200,500200,True,True,True
+PaddleOCR,F3,F3_20230305_036,X0097,X0097,True,2023-03-05,2023-03-05,True,343000,343000,True,True,True
+PaddleOCR,F3,F3_20230307_003,C0030,C0030,True,2023-03-07,2023-03-07,True,1748000,1748000,True,True,True
+PaddleOCR,F3,F3_20230309_011,C0014,C0014,True,2023-03-09,2023-03-09,True,765350,765350,True,True,True
+PaddleOCR,F3,F3_20230312_005,C0042,C0042,True,2023-03-12,2023-03-12,True,1054700,1054700,True,True,True
+PaddleOCR,F3,F3_20230313_006,C0008,C0008,True,2023-03-13,2023-03-13,True,1050000,1050000,True,True,True
+PaddleOCR,F3,F3_20230314_001,C0044,C0044,True,2023-03-14,2023-03-14,True,3225000,3225000,True,True,True
+PaddleOCR,F3,F3_20230314_004,C0024,C0024,True,2023-03-14,2023-03-14,True,5752750,5752750,True,True,True
+PaddleOCR,F3,F3_20230317_002,C0010,C0010,True,2023-03-17,2023-03-17,True,4573000,4573000,True,True,True
+PaddleOCR,F3,F3_20230321_003,C0013,C0013,True,2023-03-21,2023-03-21,True,4165700,4165700,True,True,True
+PaddleOCR,F3,F3_20230322_003,,X0004,False,2023-03-22,2023-03-22,True,4674250,4674250,True,False,False
+PaddleOCR,F3,F3_20230322_007,C0014,C0014,True,2023-03-22,2023-03-22,True,634250,634250,True,True,True
+PaddleOCR,F3,F3_20230323_006,C0001,C0001,True,2023-03-23,2023-03-23,True,8112000,8112000,True,True,True
+PaddleOCR,F3,F3_20230327_001,,C0024,False,2023-03-27,2023-03-27,True,4275500,4275500,True,False,False
+PaddleOCR,F3,F3_20230331_002,C0002,C0002,True,2023-03-31,2023-03-31,True,974000,974000,True,True,True
+Parser on reference text (oracle),F1,F1_20230105_007,X0150,X0150,True,2023-01-05,2023-01-05,True,9100000,9100000,True,True,True
+Parser on reference text (oracle),F1,F1_20230107_020,X0126,X0126,True,2023-01-07,2023-01-07,True,1342000,1342000,True,True,True
+Parser on reference text (oracle),F1,F1_20230111_008,X0104,X0104,True,2023-01-11,2023-01-11,True,814000,814000,True,True,True
+Parser on reference text (oracle),F1,F1_20230113_012,C0111,C0111,True,2023-01-13,2023-01-13,True,4568000,4568000,True,True,True
+Parser on reference text (oracle),F1,F1_20230114_026,C0052,C0052,True,2023-01-14,2023-01-14,True,128365000,128365000,True,True,True
+Parser on reference text (oracle),F1,F1_20230116_009,X0041,X0041,True,2023-01-16,2023-01-16,True,109262000,109262000,True,True,True
+Parser on reference text (oracle),F1,F1_20230116_013,C0096,C0096,True,2023-01-16,2023-01-16,True,5271000,5271000,True,True,True
+Parser on reference text (oracle),F1,F1_20230119_010,C0119,C0119,True,2023-01-19,2023-01-19,True,1612200,1612200,True,True,True
+Parser on reference text (oracle),F1,F1_20230123_010,C0072,C0072,True,2023-01-23,2023-01-23,True,7948000,7948000,True,True,True
+Parser on reference text (oracle),F1,F1_20230125_010,X0104,X0104,True,2023-01-25,2023-01-25,True,411000,411000,True,True,True
+Parser on reference text (oracle),F1,F1_20230126_008,X0095,X0095,True,2023-01-26,2023-01-26,True,14320000,14320000,True,True,True
+Parser on reference text (oracle),F1,F1_20230129_008,C0048,C0048,True,2023-01-29,2023-01-29,True,27494750,27494750,True,True,True
+Parser on reference text (oracle),F1,F1_20230131_024,C0133,C0133,True,2023-01-31,2023-01-31,True,107772000,107772000,True,True,True
+Parser on reference text (oracle),F1,F1_20230202_013,C0140,C0140,True,2023-02-02,2023-02-02,True,1309800,1309800,True,True,True
+Parser on reference text (oracle),F1,F1_20230206_004,C0045,C0045,True,2023-02-06,2023-02-06,True,5385000,5385000,True,True,True
+Parser on reference text (oracle),F1,F1_20230208_018,C0060,C0060,True,2023-02-08,2023-02-08,True,1865900,1865900,True,True,True
+Parser on reference text (oracle),F1,F1_20230210_008,C0127,C0127,True,2023-02-10,2023-02-10,True,25736000,25736000,True,True,True
+Parser on reference text (oracle),F1,F1_20230213_022,C0147,C0147,True,2023-02-13,2023-02-13,True,909600,909600,True,True,True
+Parser on reference text (oracle),F1,F1_20230215_001,C0106,C0106,True,2023-02-15,2023-02-15,True,61660000,61660000,True,True,True
+Parser on reference text (oracle),F1,F1_20230216_006,C0120,C0120,True,2023-02-16,2023-02-16,True,837500,837500,True,True,True
+Parser on reference text (oracle),F1,F1_20230216_009,C0122,C0122,True,2023-02-16,2023-02-16,True,634000,634000,True,True,True
+Parser on reference text (oracle),F1,F1_20230220_016,X0157,X0157,True,2023-02-20,2023-02-20,True,25290000,25290000,True,True,True
+Parser on reference text (oracle),F1,F1_20230223_005,C0123,C0123,True,2023-02-23,2023-02-23,True,35052000,35052000,True,True,True
+Parser on reference text (oracle),F1,F1_20230225_009,C0057,C0057,True,2023-02-25,2023-02-25,True,43631500,43631500,True,True,True
+Parser on reference text (oracle),F1,F1_20230226_002,C0046,C0046,True,2023-02-26,2023-02-26,True,4624000,4624000,True,True,True
+Parser on reference text (oracle),F1,F1_20230301_006,C0074,C0074,True,2023-03-01,2023-03-01,True,55013000,55013000,True,True,True
+Parser on reference text (oracle),F1,F1_20230306_022,C0074,C0074,True,2023-03-06,2023-03-06,True,5895000,5895000,True,True,True
+Parser on reference text (oracle),F1,F1_20230308_012,C0083,C0083,True,2023-03-08,2023-03-08,True,19445000,19445000,True,True,True
+Parser on reference text (oracle),F1,F1_20230310_011,C0063,C0063,True,2023-03-10,2023-03-10,True,2599000,2599000,True,True,True
+Parser on reference text (oracle),F1,F1_20230312_017,C0136,C0136,True,2023-03-12,2023-03-12,True,6334000,6334000,True,True,True
+Parser on reference text (oracle),F1,F1_20230313_031,X0099,X0099,True,2023-03-13,2023-03-13,True,3767600,3767600,True,True,True
+Parser on reference text (oracle),F1,F1_20230315_004,X0084,X0084,True,2023-03-15,2023-03-15,True,6079000,6079000,True,True,True
+Parser on reference text (oracle),F1,F1_20230315_007,C0114,C0114,True,2023-03-15,2023-03-15,True,730000,730000,True,True,True
+Parser on reference text (oracle),F1,F1_20230317_014,C0108,C0108,True,2023-03-17,2023-03-17,True,795000,795000,True,True,True
+Parser on reference text (oracle),F1,F1_20230322_026,X0120,X0120,True,2023-03-22,2023-03-22,True,5890000,5890000,True,True,True
+Parser on reference text (oracle),F1,F1_20230323_006,C0120,C0120,True,2023-03-23,2023-03-23,True,1325500,1325500,True,True,True
+Parser on reference text (oracle),F1,F1_20230324_019,X0179,X0179,True,2023-03-24,2023-03-24,True,1046000,1046000,True,True,True
+Parser on reference text (oracle),F1,F1_20230325_013,X0056,X0056,True,2023-03-25,2023-03-25,True,24497500,24497500,True,True,True
+Parser on reference text (oracle),F1,F1_20230329_002,C0106,C0106,True,2023-03-29,2023-03-29,True,75955000,75955000,True,True,True
+Parser on reference text (oracle),F1,F1_20230331_024,C0094,C0094,True,2023-03-31,2023-03-31,True,1322000,1322000,True,True,True
+Parser on reference text (oracle),F2,F2_20230102_012,C0149,C0149,True,2023-01-02,2023-01-02,True,13696500,13696500,True,True,True
+Parser on reference text (oracle),F2,F2_20230103_012,C0105,C0105,True,2023-01-03,2023-01-03,True,4286500,4286500,True,True,True
+Parser on reference text (oracle),F2,F2_20230105_012,C0085,C0085,True,2023-01-05,2023-01-05,True,450000,450000,True,True,True
+Parser on reference text (oracle),F2,F2_20230107_013,X0084,X0084,True,2023-01-07,2023-01-07,True,24704000,24704000,True,True,True
+Parser on reference text (oracle),F2,F2_20230109_012,C0072,C0072,True,2023-01-09,2023-01-09,True,9057000,9057000,True,True,True
+Parser on reference text (oracle),F2,F2_20230111_015,C0114,C0114,True,2023-01-11,2023-01-11,True,374600,374600,True,True,True
+Parser on reference text (oracle),F2,F2_20230112_012,C0120,C0120,True,2023-01-12,2023-01-12,True,1079000,1079000,True,True,True
+Parser on reference text (oracle),F2,F2_20230113_011,C0066,C0066,True,2023-01-13,2023-01-13,True,24759000,24759000,True,True,True
+Parser on reference text (oracle),F2,F2_20230113_012,C0111,C0111,True,2023-01-13,2023-01-13,True,4568000,4568000,True,True,True
+Parser on reference text (oracle),F2,F2_20230114_031,X0084,X0084,True,2023-01-14,2023-01-14,True,9862000,9862000,True,True,True
+Parser on reference text (oracle),F2,F2_20230116_012,C0052,C0052,True,2023-01-16,2023-01-16,True,10075500,10075500,True,True,True
+Parser on reference text (oracle),F2,F2_20230117_011,C0054,C0054,True,2023-01-17,2023-01-17,True,20054750,20054750,True,True,True
+Parser on reference text (oracle),F2,F2_20230118_012,X0008,X0008,True,2023-01-18,2023-01-18,True,1701000,1701000,True,True,True
+Parser on reference text (oracle),F2,F2_20230120_011,C0063,C0063,True,2023-01-20,2023-01-20,True,2459500,2459500,True,True,True
+Parser on reference text (oracle),F2,F2_20230121_012,X0018,X0018,True,2023-01-21,2023-01-21,True,14490500,14490500,True,True,True
+Parser on reference text (oracle),F2,F2_20230121_014,X0084,X0084,True,2023-01-21,2023-01-21,True,21034500,21034500,True,True,True
+Parser on reference text (oracle),F2,F2_20230122_011,C0047,C0047,True,2023-01-22,2023-01-22,True,2492000,2492000,True,True,True
+Parser on reference text (oracle),F2,F2_20230122_012,C0048,C0048,True,2023-01-22,2023-01-22,True,8906000,8906000,True,True,True
+Parser on reference text (oracle),F2,F2_20230123_013,C0141,C0141,True,2023-01-23,2023-01-23,True,12013000,12013000,True,True,True
+Parser on reference text (oracle),F2,F2_20230124_011,X0077,X0077,True,2023-01-24,2023-01-24,True,38638000,38638000,True,True,True
+Parser on reference text (oracle),F2,F2_20230125_012,C0114,C0114,True,2023-01-25,2023-01-25,True,1099700,1099700,True,True,True
+Parser on reference text (oracle),F2,F2_20230126_012,C0120,C0120,True,2023-01-26,2023-01-26,True,696000,696000,True,True,True
+Parser on reference text (oracle),F2,F2_20230128_011,C0089,C0089,True,2023-01-28,2023-01-28,True,72043248,72043248,True,True,True
+Parser on reference text (oracle),F2,F2_20230128_012,X0062,X0062,True,2023-01-28,2023-01-28,True,6175000,6175000,True,True,True
+Parser on reference text (oracle),F2,F2_20230131_012,C0053,C0053,True,2023-01-31,2023-01-31,True,2457000,2457000,True,True,True
+Parser on reference text (oracle),F2,F2_20230201_011,C0060,C0060,True,2023-02-01,2023-02-01,True,2573500,2573500,True,True,True
+Parser on reference text (oracle),F2,F2_20230201_012,C0060,C0060,True,2023-02-01,2023-02-01,True,35722500,35722500,True,True,True
+Parser on reference text (oracle),F2,F2_20230202_011,C0118,C0118,True,2023-02-02,2023-02-02,True,57761500,57761500,True,True,True
+Parser on reference text (oracle),F2,F2_20230204_012,X0051,X0051,True,2023-02-04,2023-02-04,True,4020400,4020400,True,True,True
+Parser on reference text (oracle),F2,F2_20230206_011,C0147,C0147,True,2023-02-06,2023-02-06,True,1337100,1337100,True,True,True
+Parser on reference text (oracle),F2,F2_20230208_011,X0062,X0062,True,2023-02-08,2023-02-08,True,1690000,1690000,True,True,True
+Parser on reference text (oracle),F2,F2_20230210_011,C0063,C0063,True,2023-02-10,2023-02-10,True,1603000,1603000,True,True,True
+Parser on reference text (oracle),F2,F2_20230211_011,X0126,X0126,True,2023-02-11,2023-02-11,True,10649000,10649000,True,True,True
+Parser on reference text (oracle),F2,F2_20230211_012,C0057,C0057,True,2023-02-11,2023-02-11,True,48986000,48986000,True,True,True
+Parser on reference text (oracle),F2,F2_20230212_011,C0098,C0098,True,2023-02-12,2023-02-12,True,11340000,11340000,True,True,True
+Parser on reference text (oracle),F2,F2_20230213_011,C0076,C0076,True,2023-02-13,2023-02-13,True,11735000,11735000,True,True,True
+Parser on reference text (oracle),F2,F2_20230215_012,X0057,X0057,True,2023-02-15,2023-02-15,True,21135000,21135000,True,True,True
+Parser on reference text (oracle),F2,F2_20230216_011,C0140,C0140,True,2023-02-16,2023-02-16,True,743000,743000,True,True,True
+Parser on reference text (oracle),F2,F2_20230219_011,C0047,C0047,True,2023-02-19,2023-02-19,True,1466000,1466000,True,True,True
+Parser on reference text (oracle),F2,F2_20230219_012,C0048,C0048,True,2023-02-19,2023-02-19,True,19607500,19607500,True,True,True
+Parser on reference text (oracle),F2,F2_20230220_012,C0116,C0116,True,2023-02-20,2023-02-20,True,6562000,6562000,True,True,True
+Parser on reference text (oracle),F2,F2_20230221_011,C0103,C0103,True,2023-02-21,2023-02-21,True,2211000,2211000,True,True,True
+Parser on reference text (oracle),F2,F2_20230221_012,C0138,C0138,True,2023-02-21,2023-02-21,True,483000,483000,True,True,True
+Parser on reference text (oracle),F2,F2_20230222_012,C0059,C0059,True,2023-02-22,2023-02-22,True,469600,469600,True,True,True
+Parser on reference text (oracle),F2,F2_20230223_012,C0080,C0080,True,2023-02-23,2023-02-23,True,1404400,1404400,True,True,True
+Parser on reference text (oracle),F2,F2_20230225_012,C0129,C0129,True,2023-02-25,2023-02-25,True,6240000,6240000,True,True,True
+Parser on reference text (oracle),F2,F2_20230226_012,C0048,C0048,True,2023-02-26,2023-02-26,True,17780000,17780000,True,True,True
+Parser on reference text (oracle),F2,F2_20230227_011,C0147,C0147,True,2023-02-27,2023-02-27,True,1163000,1163000,True,True,True
+Parser on reference text (oracle),F2,F2_20230228_012,C0105,C0105,True,2023-02-28,2023-02-28,True,17570750,17570750,True,True,True
+Parser on reference text (oracle),F2,F2_20230301_012,C0095,C0095,True,2023-03-01,2023-03-01,True,382200,382200,True,True,True
+Parser on reference text (oracle),F2,F2_20230302_011,C0080,C0080,True,2023-03-02,2023-03-02,True,4214000,4214000,True,True,True
+Parser on reference text (oracle),F2,F2_20230304_057,C0135,C0135,True,2023-03-04,2023-03-04,True,17785500,17785500,True,True,True
+Parser on reference text (oracle),F2,F2_20230306_011,C0077,C0077,True,2023-03-06,2023-03-06,True,4705000,4705000,True,True,True
+Parser on reference text (oracle),F2,F2_20230306_012,C0141,C0141,True,2023-03-06,2023-03-06,True,21557750,21557750,True,True,True
+Parser on reference text (oracle),F2,F2_20230308_011,X0131,X0131,True,2023-03-08,2023-03-08,True,17575000,17575000,True,True,True
+Parser on reference text (oracle),F2,F2_20230310_011,C0063,C0063,True,2023-03-10,2023-03-10,True,2599000,2599000,True,True,True
+Parser on reference text (oracle),F2,F2_20230311_011,C0129,C0129,True,2023-03-11,2023-03-11,True,28020000,28020000,True,True,True
+Parser on reference text (oracle),F2,F2_20230311_012,C0129,C0129,True,2023-03-11,2023-03-11,True,17500000,17500000,True,True,True
+Parser on reference text (oracle),F2,F2_20230312_011,C0134,C0134,True,2023-03-12,2023-03-12,True,3125000,3125000,True,True,True
+Parser on reference text (oracle),F2,F2_20230312_012,C0098,C0098,True,2023-03-12,2023-03-12,True,6115000,6115000,True,True,True
+Parser on reference text (oracle),F2,F2_20230315_011,X0113,X0113,True,2023-03-15,2023-03-15,True,12572000,12572000,True,True,True
+Parser on reference text (oracle),F2,F2_20230315_012,X0057,X0057,True,2023-03-15,2023-03-15,True,21440000,21440000,True,True,True
+Parser on reference text (oracle),F2,F2_20230317_011,C0051,C0051,True,2023-03-17,2023-03-17,True,4813500,4813500,True,True,True
+Parser on reference text (oracle),F2,F2_20230318_013,X0084,X0084,True,2023-03-18,2023-03-18,True,24905000,24905000,True,True,True
+Parser on reference text (oracle),F2,F2_20230319_012,C0049,C0049,True,2023-03-19,2023-03-19,True,6276500,6276500,True,True,True
+Parser on reference text (oracle),F2,F2_20230320_011,C0074,C0074,True,2023-03-20,2023-03-20,True,13185000,13185000,True,True,True
+Parser on reference text (oracle),F2,F2_20230320_012,C0074,C0074,True,2023-03-20,2023-03-20,True,46807000,46807000,True,True,True
+Parser on reference text (oracle),F2,F2_20230322_012,C0118,C0118,True,2023-03-22,2023-03-22,True,87427000,87427000,True,True,True
+Parser on reference text (oracle),F2,F2_20230322_013,C0117,C0117,True,2023-03-22,2023-03-22,True,115845000,115845000,True,True,True
+Parser on reference text (oracle),F2,F2_20230323_011,X0003,X0003,True,2023-03-23,2023-03-23,True,2766600,2766600,True,True,True
+Parser on reference text (oracle),F2,F2_20230324_011,C0099,C0099,True,2023-03-24,2023-03-24,True,2701000,2701000,True,True,True
+Parser on reference text (oracle),F2,F2_20230325_013,X0056,X0056,True,2023-03-25,2023-03-25,True,24497500,24497500,True,True,True
+Parser on reference text (oracle),F2,F2_20230326_012,C0048,C0048,True,2023-03-26,2023-03-26,True,941000,941000,True,True,True
+Parser on reference text (oracle),F2,F2_20230328_013,C0056,C0056,True,2023-03-28,2023-03-28,True,1016000,1016000,True,True,True
+Parser on reference text (oracle),F2,F2_20230331_011,C0063,C0063,True,2023-03-31,2023-03-31,True,1208500,1208500,True,True,True
+Parser on reference text (oracle),F2,F2_20230331_012,C0064,C0064,True,2023-03-31,2023-03-31,True,1853000,1853000,True,True,True
+Parser on reference text (oracle),F3,F3_20230102_001,C0036,C0036,True,2023-01-02,2023-01-02,True,659000,659000,True,True,True
+Parser on reference text (oracle),F3,F3_20230105_001,C0008,C0008,True,2023-01-05,2023-01-05,True,806000,806000,True,True,True
+Parser on reference text (oracle),F3,F3_20230107_002,X0146,X0146,True,2023-01-07,2023-01-07,True,13565500,13565500,True,True,True
+Parser on reference text (oracle),F3,F3_20230109_002,C0014,C0014,True,2023-01-09,2023-01-09,True,639500,639500,True,True,True
+Parser on reference text (oracle),F3,F3_20230112_004,X0146,X0146,True,2023-01-12,2023-01-12,True,11740000,11740000,True,True,True
+Parser on reference text (oracle),F3,F3_20230114_001,C0014,C0014,True,2023-01-14,2023-01-14,True,499500,499500,True,True,True
+Parser on reference text (oracle),F3,F3_20230115_001,C0032,C0032,True,2023-01-15,2023-01-15,True,1411500,1411500,True,True,True
+Parser on reference text (oracle),F3,F3_20230115_003,C0022,C0022,True,2023-01-15,2023-01-15,True,831000,831000,True,True,True
+Parser on reference text (oracle),F3,F3_20230116_002,C0004,C0004,True,2023-01-16,2023-01-16,True,892500,892500,True,True,True
+Parser on reference text (oracle),F3,F3_20230118_002,C0002,C0002,True,2023-01-18,2023-01-18,True,448500,448500,True,True,True
+Parser on reference text (oracle),F3,F3_20230123_002,C0009,C0009,True,2023-01-23,2023-01-23,True,1092250,1092250,True,True,True
+Parser on reference text (oracle),F3,F3_20230124_002,X0111,X0111,True,2023-01-24,2023-01-24,True,3214000,3214000,True,True,True
+Parser on reference text (oracle),F3,F3_20230125_001,X0076,X0076,True,2023-01-25,2023-01-25,True,2261000,2261000,True,True,True
+Parser on reference text (oracle),F3,F3_20230129_003,C0038,C0038,True,2023-01-29,2023-01-29,True,3130000,3130000,True,True,True
+Parser on reference text (oracle),F3,F3_20230131_001,C0024,C0024,True,2023-01-31,2023-01-31,True,2231500,2231500,True,True,True
+Parser on reference text (oracle),F3,F3_20230201_004,C0005,C0005,True,2023-02-01,2023-02-01,True,655000,655000,True,True,True
+Parser on reference text (oracle),F3,F3_20230202_001,C0002,C0002,True,2023-02-02,2023-02-02,True,748500,748500,True,True,True
+Parser on reference text (oracle),F3,F3_20230205_001,C0036,C0036,True,2023-02-05,2023-02-05,True,510750,510750,True,True,True
+Parser on reference text (oracle),F3,F3_20230206_007,X0042,X0042,True,2023-02-06,2023-02-06,True,4598500,4598500,True,True,True
+Parser on reference text (oracle),F3,F3_20230208_006,X0148,X0148,True,2023-02-08,2023-02-08,True,832500,832500,True,True,True
+Parser on reference text (oracle),F3,F3_20230211_002,C0014,C0014,True,2023-02-11,2023-02-11,True,897000,897000,True,True,True
+Parser on reference text (oracle),F3,F3_20230212_003,C0002,C0002,True,2023-02-12,2023-02-12,True,261250,261250,True,True,True
+Parser on reference text (oracle),F3,F3_20230213_003,C0014,C0014,True,2023-02-13,2023-02-13,True,721100,721100,True,True,True
+Parser on reference text (oracle),F3,F3_20230213_005,C0026,C0026,True,2023-02-13,2023-02-13,True,238500,238500,True,True,True
+Parser on reference text (oracle),F3,F3_20230214_001,C0030,C0030,True,2023-02-14,2023-02-14,True,2360000,2360000,True,True,True
+Parser on reference text (oracle),F3,F3_20230216_002,C0015,C0015,True,2023-02-16,2023-02-16,True,569000,569000,True,True,True
+Parser on reference text (oracle),F3,F3_20230220_003,C0002,C0002,True,2023-02-20,2023-02-20,True,320250,320250,True,True,True
+Parser on reference text (oracle),F3,F3_20230222_001,C0014,C0014,True,2023-02-22,2023-02-22,True,313500,313500,True,True,True
+Parser on reference text (oracle),F3,F3_20230223_001,C0030,C0030,True,2023-02-23,2023-02-23,True,1663000,1663000,True,True,True
+Parser on reference text (oracle),F3,F3_20230224_007,X0163,X0163,True,2023-02-24,2023-02-24,True,372500,372500,True,True,True
+Parser on reference text (oracle),F3,F3_20230227_003,C0041,C0041,True,2023-02-27,2023-02-27,True,2677000,2677000,True,True,True
+Parser on reference text (oracle),F3,F3_20230228_008,C0011,C0011,True,2023-02-28,2023-02-28,True,1042600,1042600,True,True,True
+Parser on reference text (oracle),F3,F3_20230302_003,C0014,C0014,True,2023-03-02,2023-03-02,True,500200,500200,True,True,True
+Parser on reference text (oracle),F3,F3_20230305_036,X0097,X0097,True,2023-03-05,2023-03-05,True,343000,343000,True,True,True
+Parser on reference text (oracle),F3,F3_20230307_003,C0030,C0030,True,2023-03-07,2023-03-07,True,1748000,1748000,True,True,True
+Parser on reference text (oracle),F3,F3_20230309_011,C0014,C0014,True,2023-03-09,2023-03-09,True,765350,765350,True,True,True
+Parser on reference text (oracle),F3,F3_20230312_005,C0042,C0042,True,2023-03-12,2023-03-12,True,1054700,1054700,True,True,True
+Parser on reference text (oracle),F3,F3_20230313_006,C0008,C0008,True,2023-03-13,2023-03-13,True,1050000,1050000,True,True,True
+Parser on reference text (oracle),F3,F3_20230314_001,C0044,C0044,True,2023-03-14,2023-03-14,True,3225000,3225000,True,True,True
+Parser on reference text (oracle),F3,F3_20230314_004,C0024,C0024,True,2023-03-14,2023-03-14,True,5752750,5752750,True,True,True
+Parser on reference text (oracle),F3,F3_20230317_002,C0010,C0010,True,2023-03-17,2023-03-17,True,4573000,4573000,True,True,True
+Parser on reference text (oracle),F3,F3_20230321_003,C0013,C0013,True,2023-03-21,2023-03-21,True,4165700,4165700,True,True,True
+Parser on reference text (oracle),F3,F3_20230322_003,X0004,X0004,True,2023-03-22,2023-03-22,True,4674250,4674250,True,True,True
+Parser on reference text (oracle),F3,F3_20230322_007,C0014,C0014,True,2023-03-22,2023-03-22,True,634250,634250,True,True,True
+Parser on reference text (oracle),F3,F3_20230323_006,C0001,C0001,True,2023-03-23,2023-03-23,True,8112000,8112000,True,True,True
+Parser on reference text (oracle),F3,F3_20230327_001,C0024,C0024,True,2023-03-27,2023-03-27,True,4275500,4275500,True,True,True
+Parser on reference text (oracle),F3,F3_20230331_002,C0002,C0002,True,2023-03-31,2023-03-31,True,974000,974000,True,True,True

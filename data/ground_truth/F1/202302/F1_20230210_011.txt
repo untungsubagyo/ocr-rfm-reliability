@@ -1,0 +1,22 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH           1 KARTON       149.000
+LP BOTOL BADAK 5    1 KARTON       141.000
+FAMILY 2L RVL       2 KARTON       380.000
+SUNKARA (36)        2 KARTON       184.000
+MINYAK KITA 1L R    2 KARTON       324.000
+LP KALENG BADAK     1 KARTON       120.000
+BDR COKLAT          1 KARTON       149.000
+PROMAG              2 PACK         156.000
+------------------------------------------
+Subtotal       :                 1.603.000
+Bayar Tunai    :                 1.603.000
+Tot. Item      : 8 
+Customer       : C0063
+
+     ----- 10/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

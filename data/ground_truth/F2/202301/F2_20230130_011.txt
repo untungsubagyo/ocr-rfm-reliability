@@ -1,0 +1,25 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+MIWON 50G
+    5 KARTON  x    660.000       3.300.000
+MIWON 250G
+    5 KARTON  x    850.000       4.250.000
+MIWON 5.000
+   10 KARTON  x    345.000       3.450.000
+------------------------------------------
+Subtotal       :                11.000.000
+Bayar Tunai    :                11.000.000
+Tot. Item      : 3 
+Customer       : C0076
+
+     ----- 30/01/2023 12.28.55 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

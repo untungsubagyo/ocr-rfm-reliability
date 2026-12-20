@@ -1,0 +1,49 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0024
+------------------------------------------
+GULA PASIR/SAK
+05026      1 x    610.000         610.000
+TERIGU CAKRA/SAK
+32143      1 x    256.000         256.000
+TERIGU LENCANA MRH (SAK)
+32081      2 x    227.000         454.000
+ABC SUSU/CTN
+06024      1 x    135.000         135.000
+TOP KOPI AREN/CTN
+06213      1 x    152.500         152.500
+SOKLIN 380GR/CTN ISI 24
+23181      1 x     97.500          97.500
+SABRINA 1 LTR/CTN NEW
+10230      1 x    175.500         175.500
+SUNCO REF 2 LTR/CTN
+10209      1 x    225.000         225.000
+TEPUNG BRS ROSEBRND 500/CTN
+05006      2 x    110.000         220.000
+TEPUNG KTN ROSEBRND 500/CTN
+05005      1 x    175.000         175.000
+INDOCAFE COFFEMIX/BAG
+06153      1 x    120.500         120.500
+GOODDAY MOCA/COCOCINO/BAG
+06190      1 x     56.000          56.000
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+PANDA CINCAU/CTN'24'
+03162      1 x    109.500         109.500
+MADURASA (SLOP)
+08086      1 x     10.000          10.000
+SASA KENTUCKY/RTG
+10253      1 x     22.250          22.250
+SASA TPG PISANG/BAKWAN/RTG
+10192      1 x     22.250          22.250
+------------------------------------------
+Subtotal       :                 3.074.000
+Bayar Tunai    :                 3.074.000
+Tot. Item      : 17 
+
+     ----- 03/01/2023 10:53:25 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

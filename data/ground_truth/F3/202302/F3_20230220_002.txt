@@ -1,0 +1,37 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0024
+------------------------------------------
+TERIGU LENCANA MRH (SAK)
+32081      3 x    221.500         664.500
+PUCUK HARUM JASMINE 24/CTN
+03179      1 x     59.500          59.500
+ROMA KELAPA/CREAM "28"/CTN
+02297      1 x    216.500         216.500
+TOP KOPI SUSU RTGAN/CTN
+10297      2 x    102.500         205.000
+ABC SUSU/CTN
+06024      1 x    134.000         134.000
+SOKLIN 380GR/CTN ISI 24
+23181      1 x     97.000          97.000
+KARA SANTAN KCL/CTN (36)
+10130      1 x     92.500          92.500
+KISS SAK 150G(CTN)
+09084      1 x    130.000         130.000
+GPU LANG 30/BJ
+08205      6 x      8.250          49.500
+MADURASA (SLOP)
+08086      2 x     10.000          20.000
+TELON LANG 30/BJ
+08150      6 x      9.000          54.000
+------------------------------------------
+Subtotal       :                 1.722.500
+Bayar Tunai    :                 1.722.500
+Tot. Item      : 11 
+
+     ----- 20/02/2023 10:39:32 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

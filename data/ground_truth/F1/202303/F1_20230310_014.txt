@@ -1,0 +1,22 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH           1 KARTON       148.000
+RAKYAT 900 RVL      7 KARTON     1.232.000
+Diskon           -286            1.230.000
+MAMAMIA  1/2 L      3 KARTON       585.000
+FAMILY 2L RVL       3 KARTON       555.000
+Diskon           -667              553.000
+MINYAK KITA 1L R   10 KARTON     1.620.000
+BDR COKLAT          1 KARTON       148.000
+------------------------------------------
+Subtotal       :                 4.268.000
+Bayar Tunai    :                 4.268.000
+Tot. Item      : 6 
+Customer       : C0110
+
+     ----- 10/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

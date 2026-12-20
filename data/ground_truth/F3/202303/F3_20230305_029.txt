@@ -1,0 +1,83 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000029
+Kasir    : KASIR
+Customer : C0006
+------------------------------------------
+MIE SEDAP GRG KOREA/CTN
+07020      2 x    106.300         212.600
+MIE SEDAP AB (CTN)
+07013      3 x    101.150         303.450
+MIE SEDAP ST (CTN)
+07014      3 x    101.150         303.450
+EKOMIE 2000"12RTG"/CTN
+07068      4 x     71.000         284.000
+MIE SEDAP GORENG/CTN
+07051      2 x    106.300         212.600
+SOKLIN 380GR/CTN ISI 24
+23181      2 x     97.000         194.000
+BABY HAPPY M/L RTG/CTN
+21078      2 x     75.000         150.000
+SOKLIN PK/CTN
+23148      2 x     57.000         114.000
+MAMALIME 115ML/CTN
+23033      2 x     37.000          74.000
+SARIMI GELAS RTG/CTN
+32176      4 x    107.500         430.000
+TEA JUS (CTN)
+06126      2 x    106.500         213.000
+KAPAL API SPC MIX (CTN)
+06133      3 x    138.000         414.000
+BENDERA SCT PTH (CTN)
+04002      1 x    146.500         146.500
+BENDERA SCT COKLAT (CTN)
+04003      1 x    146.500         146.500
+ABC SUSU/CTN
+06024      1 x    134.000         134.000
+KAPAL API 165 GR/CTN
+06223      1 x    238.500         238.500
+TOP KOPI SUSU RTGAN/CTN
+10297      2 x    102.500         205.000
+TOP KOPI KENTAL MANIS/CTN
+10265      1 x    102.500         102.500
+TOP PLUS/CTN
+10287      2 x     46.500          93.000
+ABC PLUS/CTN
+06036      2 x     45.500          91.000
+INDOMILK KID/CTN
+04082      2 x     90.000         180.000
+FRESCO SUSU/CTN
+08141      1 x     97.500          97.500
+LUWAK KOPI DUO RTG/CTN
+04015      1 x    115.000         115.000
+SOKLIN CAIR RTG 500/CTN
+23019      1 x     46.500          46.500
+TERIGU PAYUNG/SAK
+32145      1 x    219.000         219.000
+MINYAK KITA 1 LTR/CTN
+10141      2 x    175.000         350.000
+TEH JAVANA 350ML BOTOL/CTN
+03123      2 x     25.000          50.000
+PUCUK HARUM JASMINE 24/CTN
+03179      2 x     59.500         119.000
+LUWAK WHITE COFFIE/CTN
+03165      1 x    215.000         215.000
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+ROMA SARIGANDUM CKT BOX/CTN2RB ISI 8
+02381      1 x    161.000         161.000
+ROMA SUPERSTAR/CTN
+02248      1 x    123.000         123.000
+SASA 5000/BJ
+10276     10 x      4.600          46.000
+SASA 2000/PAK
+32136      2 x     36.300          72.600
+------------------------------------------
+Subtotal       :                 6.089.700
+Bayar Tunai    :                 6.089.700
+Tot. Item      : 34 
+
+     ----- 05/03/2023 13:47:12 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,26 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+AMP LEM MERAH       1 PACK          59.500
+BATU KECIL          6 PACK         285.000
+BDR PUTIH           5 KARTON       740.000
+SALONPAS            1 PACK          69.000
+INSTO               1 PACK         145.000
+GPU 30 ML           1 PACK          98.000
+AMP MERPATI KCL     1 PACK          36.000
+SUNKARA (36)        1 KARTON        92.000
+LUWAK WHITE         2 KARTON       428.000
+BDR COKLAT          3 KARTON       444.000
+JERIGEN 18 KG       6 PIECES       150.000
+MINYAK CURAH      108 KILOGRA    1.587.600
+------------------------------------------
+Subtotal       :                 4.134.100
+Bayar Tunai    :                 4.134.100
+Tot. Item      : 12 
+Customer       : C0060
+
+     ----- 18/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,25 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0007
+------------------------------------------
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+KAPAS SELECTION/DZ
+21050      1 x     55.500          55.500
+TEPUNG BRS ROSEBRND 500/CTN
+05006      1 x    113.000         113.000
+MINYAK KITA 1 LTR/CTN
+10141      2 x    180.000         360.000
+KAPAL API 65 G/RTG
+06220      2 x     51.500         103.000
+------------------------------------------
+Subtotal       :                   864.500
+Bayar Tunai    :                   864.500
+Tot. Item      : 5 
+
+     ----- 05/02/2023 10:28:24 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,23 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000005
+Kasir    : KASIR
+Customer : C0042
+------------------------------------------
+POPMIE BESAR/CTN
+07007      1 x     98.000          98.000
+TEPUNG BRS ROSEBRND 500/CTN
+05006      1 x    113.000         113.000
+NUTRISARI/PAK
+32021      2 x     43.500          87.000
+INDOFOOD SAUS RENCENG
+32115      5 x      9.000          45.000
+------------------------------------------
+Subtotal       :                   343.000
+Bayar Tunai    :                   343.000
+Tot. Item      : 4 
+
+     ----- 27/01/2023 11:54:10 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

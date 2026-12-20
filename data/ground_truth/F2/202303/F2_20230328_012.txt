@@ -1,0 +1,33 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+BODREXIN
+    1 PACK    x     44.000          44.000
+INZANA
+    1 PACK    x     23.000          23.000
+CAPLANG 30ML
+    1 PACK    x    117.000         117.000
+BETADINE 5ML
+    2 PACK    x     35.000          70.000
+JERIGEN 18 KG
+    3 PIECES  x     25.000          75.000
+LP KALENG K3
+    1 KARTON  x    116.000         116.000
+MINYAK CURAH
+   54 KILOGRA x     13.500         729.000
+------------------------------------------
+Subtotal       :                 1.174.000
+Bayar Tunai    :                 1.174.000
+Tot. Item      : 7 
+Customer       : C0128
+
+     ----- 28/03/2023 09.33.06 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

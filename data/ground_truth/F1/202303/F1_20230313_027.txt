@@ -1,0 +1,18 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+LUWAK WHITE         1 KARTON       216.000
+COFFE MIX           1 PACK         121.000
+JERIGEN 18 KG       5 PIECES       125.000
+MINYAK CURAH       90 KILOGRA    1.188.000
+------------------------------------------
+Subtotal       :                 1.650.000
+Bayar Tunai    :                 1.650.000
+Tot. Item      : 4 
+Customer       : C0145
+
+     ----- 13/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,23 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0002
+------------------------------------------
+BENDERA SCT PTH (CTN)
+04002      1 x    146.500         146.500
+BENDERA SCT COKLAT (CTN)
+04003      1 x    146.500         146.500
+INDOMILK KID/CTN
+04082      1 x     90.000          90.000
+ABC SARD CHILI 155
+32027     11 x      9.500         104.500
+------------------------------------------
+Subtotal       :                   487.500
+Bayar Tunai    :                   487.500
+Tot. Item      : 4 
+
+     ----- 20/03/2023 11:03:23 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

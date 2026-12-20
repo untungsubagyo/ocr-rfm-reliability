@@ -1,0 +1,18 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SURYA 12            2 PACK         437.000
+SENIOR              3 PACK         447.000
+DJARUM 12           3 PACK         655.500
+SURYA 16            2 PACK         580.000
+------------------------------------------
+Subtotal       :                 2.119.500
+Bayar Tunai    :                 2.119.500
+Tot. Item      : 4 
+Customer       : C0063
+
+     ----- 17/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

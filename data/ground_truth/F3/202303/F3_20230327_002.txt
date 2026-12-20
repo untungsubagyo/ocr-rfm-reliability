@@ -1,0 +1,29 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0002
+------------------------------------------
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+EKOMIE 2000"12RTG"/CTN
+07068      1 x     71.000          71.000
+ROMA KELAPA "28"/CTN
+02297      1 x    216.500         216.500
+ROMA BONBON CKT SANDWICH/CTN
+02194      1 x    247.500         247.500
+KAPAS SELECTION/DZ
+21050      1 x     55.500          55.500
+BENDERA SCT PTH (CTN)
+04002      1 x    146.500         146.500
+ROMA WAFELLO WAFER 2000/CTN
+02561      1 x     97.500          97.500
+------------------------------------------
+Subtotal       :                 1.067.500
+Bayar Tunai    :                 1.067.500
+Tot. Item      : 7 
+
+     ----- 27/03/2023 10:49:50 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

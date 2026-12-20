@@ -1,0 +1,29 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0026
+------------------------------------------
+TERIGU PAYUNG/SAK
+32145      1 x    224.500         224.500
+HATARI/CTN
+02441      1 x    103.500         103.500
+KAPAL API SPC MIX (CTN)
+06133      1 x    139.000         139.000
+MIE SEDAP ST (CTN)
+07014      3 x    101.500         304.500
+ABC SUSU/CTN
+06024      2 x    134.000         268.000
+KAPAL API 7 GR MINI MINI MINI/CTN
+06010      1 x     85.500          85.500
+KOMIX (SLOP)
+08043      3 x     40.000         120.000
+------------------------------------------
+Subtotal       :                 1.245.000
+Bayar Tunai    :                 1.245.000
+Tot. Item      : 7 
+
+     ----- 01/02/2023 10:23:22 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,51 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000003
+Kasir    : KASIR
+Customer : C0030
+------------------------------------------
+TERIGU LENCANA MRH (SAK)
+32081      3 x    218.000         654.000
+GULA PASIR/SAK
+05026      1 x    617.500         617.500
+SABRINA 2 LTR/CTN NEW
+10225      2 x    190.000         380.000
+PROTEX UNGU RTG/CTN 24 RTG
+21091      1 x    104.000         104.000
+EKOMIE 2000"12RTG"/CTN
+07068      2 x     71.000         142.000
+MIE SEDAP AB (CTN)
+07013      3 x    100.500         301.500
+MIE SEDAP ST (CTN)
+07014      3 x    100.500         301.500
+MIE SEDAP GORENG/CTN
+07051      4 x    105.300         421.200
+POCARI SWEAT 500ML (CTN)
+03015      1 x    144.500         144.500
+SOKLIN 380GR/CTN ISI 24
+23181      2 x     97.000         194.000
+SOKLIN 700GR/CTN
+23244      2 x     97.000         194.000
+TOP KOPI AREN/CTN
+06213      1 x    155.000         155.000
+ENERGEN  NEW ISI 16RTG (CTN)
+06081      1 x    262.000         262.000
+MAMALIME 230ML/CTN
+25093      1 x     78.000          78.000
+TIGA SAPI/CTN
+04121      1 x    577.500         577.500
+ADEM SARI CHINGKU KALENG/CTN
+08009      1 x    125.000         125.000
+NUTRIJELL BUAH/PAK
+32018      5 x     19.000          95.000
+SASA TPG PISANG/BAKWAN/RTG
+10192      2 x     22.500          45.000
+------------------------------------------
+Subtotal       :                 4.791.700
+Bayar Tunai    :                 4.791.700
+Tot. Item      : 18 
+
+     ----- 20/03/2023 11:27:25 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

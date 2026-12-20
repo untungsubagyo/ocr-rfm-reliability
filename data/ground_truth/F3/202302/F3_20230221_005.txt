@@ -1,0 +1,25 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000005
+Kasir    : KASIR
+Customer : C0011
+------------------------------------------
+HATARI/CTN
+02441      1 x    103.000         103.000
+ROMA KELAPA/CREAM "28"/CTN
+02297      1 x    216.500         216.500
+EKOMIE 2000"12RTG"/CTN
+07068      2 x     71.000         142.000
+MAMALIME 55ML/CTN 1000AN
+23096      1 x     56.000          56.000
+KOMIX (SLOP)
+08043      2 x     40.000          80.000
+------------------------------------------
+Subtotal       :                   597.500
+Bayar Tunai    :                   597.500
+Tot. Item      : 5 
+
+     ----- 21/02/2023 11:34:54 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

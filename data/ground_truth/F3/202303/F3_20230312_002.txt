@@ -1,0 +1,25 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0042
+------------------------------------------
+SASA SANTAN CAIR/CTN "36"
+10147      1 x     90.000          90.000
+MIE SEDAP GORENG/CTN
+07051      1 x    106.000         106.000
+MIE SEDAP AB (CTN)
+07013      1 x    101.000         101.000
+CHARM WING 10 (BJ)
+21025      6 x      7.850          47.100
+BENDERA SCT PTH
+04013     10 x      7.400          74.000
+------------------------------------------
+Subtotal       :                   418.100
+Bayar Tunai    :                   418.100
+Tot. Item      : 5 
+
+     ----- 12/03/2023 11:24:54 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

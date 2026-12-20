@@ -1,0 +1,25 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0028
+------------------------------------------
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+LUWAK KOPI DUO RTG/CTN
+04015      1 x    115.000         115.000
+ROMA BONBON CKT SANDWICH/CTN
+02194      1 x    247.500         247.500
+ABC SUSU/CTN
+06024      1 x    134.000         134.000
+INDOFOOD RACIK TUMIS/TEMPE
+10202      5 x     15.250          76.250
+------------------------------------------
+Subtotal       :                   805.750
+Bayar Tunai    :                   805.750
+Tot. Item      : 5 
+
+     ----- 03/02/2023 10:16:47 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

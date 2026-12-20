@@ -1,0 +1,19 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BATU KECIL          6 PACK         285.000
+OMELA (BESAR)       1 KARTON       593.000
+BOTOL POLOS         5 KARTON       780.000
+SUNKARA (36)        5 KARTON       460.000
+CAPLANG 30ML        2 PACK         234.000
+------------------------------------------
+Subtotal       :                 2.352.000
+Bayar Tunai    :                 2.352.000
+Tot. Item      : 5 
+Customer       : C0143
+
+     ----- 28/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

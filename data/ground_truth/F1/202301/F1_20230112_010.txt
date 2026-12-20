@@ -1,0 +1,26 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+PGL KOMPLIT         1 PACK          50.500
+KHAFI 1L            1 KARTON       185.000
+Diskon         -1.000              184.000
+MAMAMIA  1/2 L      2 KARTON       380.000
+Diskon           -500              379.000
+AUTAN               1 PACK          55.000
+LUWAK WHITE         1 KARTON       214.000
+MAMAMIA 2L          2 KARTON       370.000
+Diskon           -500              369.000
+MAMAMIA 1L          5 KARTON       925.000
+Diskon           -200              924.000
+PROMAG              1 PACK          78.000
+------------------------------------------
+Subtotal       :                 2.247.500
+Bayar Tunai    :                 2.247.500
+Tot. Item      : 8 
+Customer       : C0088
+
+     ----- 12/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

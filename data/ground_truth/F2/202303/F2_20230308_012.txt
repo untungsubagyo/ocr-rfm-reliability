@@ -1,0 +1,30 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+MAMAMIA  1/2 L
+   25 KARTON  x    195.000
+Diskon           -120            4.872.000
+MAMAMIA 2L
+   10 KARTON  x    190.000
+Diskon           -300            1.897.000
+MINYAK KITA 1L RVL
+   50 KARTON  x    162.000       8.100.000
+MAMAMIA 1L
+   25 KARTON  x    190.000
+Diskon           -120            4.747.000
+------------------------------------------
+Subtotal       :                19.445.000
+Bayar Tunai    :                19.445.000
+Tot. Item      : 4 
+Customer       : C0083
+
+     ----- 08/03/2023 09.18.39 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

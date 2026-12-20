@@ -1,0 +1,53 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000003
+Kasir    : KASIR
+Customer : C0006
+------------------------------------------
+SOKLIN PK/CTN
+23148      2 x     55.500         111.000
+SOKLIN 380GR/CTN ISI 24
+23181      3 x     97.500         292.500
+SARIMI GELAS RTG/CTN
+32176      3 x    107.500         322.500
+MIE SEDAP AB (CTN)
+07013      2 x    101.250         202.500
+MIE SEDAP ST (CTN)
+07014      2 x    101.250         202.500
+MIE SEDAP GORENG/CTN
+07051      2 x    106.250         212.500
+KAPAL API SPC MIX (CTN)
+06133      2 x    138.500         277.000
+FRESCO CAPUCINO/CTN
+06165      1 x    157.500         157.500
+ABC SUSU/CTN
+06024      1 x    136.000         136.000
+FRESCO SUSU/CTN
+06233      1 x     96.000          96.000
+TOP KOPI SUSU RTGAN/CTN
+10297      1 x    102.500         102.500
+ZINC RTG (CTN)
+24139      1 x     87.000          87.000
+TEA JUS (CTN)
+06126      2 x    106.500         213.000
+EKOMIE 2000"12RTG"/CTN
+07068      2 x     71.000         142.000
+MAMALIME 115ML/CTN
+23033      2 x     37.000          74.000
+ROYAL SOFT SCT 500/CTN 24 RTG
+23226      1 x    103.500         103.500
+ANTANGIN KOTAK ISI 12/PAK
+08414      2 x     32.000          64.000
+SASA 2000/PAK
+32136      2 x     36.000          72.000
+SASA 5000/BJ
+10276     20 x      4.600          92.000
+------------------------------------------
+Subtotal       :                 2.960.000
+Bayar Tunai    :                 2.960.000
+Tot. Item      : 19 
+
+     ----- 16/01/2023 10:41:42 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

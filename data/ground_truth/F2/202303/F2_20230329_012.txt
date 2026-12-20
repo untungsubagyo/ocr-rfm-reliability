@@ -1,0 +1,33 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+DII MAS 750 BTL
+    1 KARTON  x    152.000         152.000
+SUNKARA (36)
+    1 KARTON  x     92.000          92.000
+COFFE MIX
+    1 PACK    x    121.000         121.000
+MINYAK KITA 1L RVL
+    1 KARTON  x    162.000         162.000
+BDR COKLAT
+    1 KARTON  x    148.000         148.000
+JERIGEN 18 KG
+    1 PIECES  x     25.000          25.000
+MINYAK CURAH
+   18 KILOGRA x     13.500         243.000
+------------------------------------------
+Subtotal       :                   943.000
+Bayar Tunai    :                   943.000
+Tot. Item      : 7 
+Customer       : C0095
+
+     ----- 29/03/2023 09.01.51 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

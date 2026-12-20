@@ -1,0 +1,33 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0009
+------------------------------------------
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+SOSIS SO NICE/CTN
+02263      1 x    110.000         110.000
+MIE SEDAP GORENG/CTN
+07051      1 x    106.000         106.000
+EKOMIE 3.6/CTN
+10380000      1 x     59.500          59.500
+MINYAK KITA 1 LTR/CTN
+10141      1 x    174.000         174.000
+SAPI (CTN)
+22011      1 x    231.000         231.000
+ROYAL SOFT RTG 500/RTG
+23198      8 x      4.550          36.400
+TOP KOPI WHITE/RTG
+10285      3 x     10.750          32.250
+PROTEX MRH (BJ)
+21005      6 x      3.000          18.000
+------------------------------------------
+Subtotal       :                 1.000.150
+Bayar Tunai    :                 1.000.150
+Tot. Item      : 9 
+
+     ----- 11/01/2023 10:21:20 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,53 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0026
+------------------------------------------
+TERIGU PAYUNG/SAK
+32145      1 x    218.000         218.000
+MIE SEDAP GORENG/CTN
+07051      2 x    106.500         213.000
+KAPAS SELECTION/DZ
+21050      1 x     55.500          55.500
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+PASEO GO SMART "200"
+21062     12 x      8.000          96.000
+BENDERA SCT PTH (CTN)
+04002      2 x    146.500         293.000
+TEPUNG PADI/PAK
+32175      1 x     57.000          57.000
+TOP KOPI 165GR/CTN "24"
+10296      3 x    245.000         735.000
+TOP KOPI SUSU RTGAN/CTN
+10297      1 x    102.500         102.500
+ABC SUSU/CTN
+06024      2 x    134.000         268.000
+KAPAL API 7 GR MINI MINI MINI/CTN
+06010      1 x     84.500          84.500
+KAPAL API SPC MIX (CTN)
+06133      1 x    138.000         138.000
+KAPAL API 65 G/CTN
+06219      1 x    254.000         254.000
+ROMA KELAPA "28"/CTN
+02297      1 x    216.500         216.500
+POCARI SWEAT 500ML (CTN)
+03015      1 x    144.500         144.500
+MINYAK KITA 1 LTR/CTN
+10141      2 x    175.000         350.000
+NUTRISARI/PAK
+32021      2 x     45.500          91.000
+ANTANGIN KOTAK ISI 12/PAK
+08414      5 x     33.000         165.000
+ANTANGIN ANAK/PAK
+08126      5 x     10.000          50.000
+------------------------------------------
+Subtotal       :                 3.764.500
+Bayar Tunai    :                 3.764.500
+Tot. Item      : 19 
+
+     ----- 10/03/2023 10:48:16 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,19 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+DII MAS 900 BTL    50 KARTON     8.550.000
+FAMILY 2L RVL      50 KARTON     9.000.000
+MAMAMIA 1L        100 KARTON    18.500.000
+JERIGEN 18 KG     100 PIECES     2.500.000
+MINYAK CURAH    1.800 KILOGRA   23.580.000
+------------------------------------------
+Subtotal       :                62.130.000
+Bayar Tunai    :                62.130.000
+Tot. Item      : 5 
+Customer       : C0106
+
+     ----- 01/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

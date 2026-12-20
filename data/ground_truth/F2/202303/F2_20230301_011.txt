@@ -1,0 +1,35 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+DII MAS 750 BTL
+    4 KARTON  x    155.000         620.000
+SALONPAS
+    1 PACK    x     69.000          69.000
+COFFE MIX
+    1 PACK    x    121.000         121.000
+TOKAI
+    3 PACK    x     86.000         258.000
+ULTRAFLU
+    1 PACK    x     71.000          71.000
+HANSAPLAST
+    3 PACK    x     26.500          79.500
+JERIGEN 18 KG
+    3 PIECES  x     25.000          75.000
+MINYAK CURAH
+   54 KILOGRA x     13.400         723.600
+------------------------------------------
+Subtotal       :                 2.017.100
+Bayar Tunai    :                 2.017.100
+Tot. Item      : 8 
+Customer       : C0060
+
+     ----- 01/03/2023 09.33.34 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

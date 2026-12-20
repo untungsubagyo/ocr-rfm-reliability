@@ -1,0 +1,37 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+CLAUDIA
+    1 KARTON  x    248.000         248.000
+RAKYAT GELAS 180ML
+   20 KARTON  x    137.000       2.740.000
+AUTAN
+    1 KARTON  x    430.000         430.000
+SUNKARA (36)
+    5 KARTON  x     90.000         450.000
+HANSAPLAST
+   10 PACK    x     26.000         260.000
+JERIGEN 18 KG
+   15 PIECES  x     25.000         375.000
+PARAMEX
+    2 PACK    x     99.000         198.000
+PROMAG
+    5 PACK    x     77.000         385.000
+MINYAK CURAH
+  270 KILOGRA x     14.500       3.915.000
+------------------------------------------
+Subtotal       :                 9.001.000
+Bayar Tunai    :                 9.001.000
+Tot. Item      : 9 
+Customer       : C0149
+
+     ----- 06/02/2023 16.41.13 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

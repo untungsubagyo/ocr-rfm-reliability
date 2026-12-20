@@ -1,0 +1,31 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0011
+------------------------------------------
+TERIGU PAYUNG/SAK
+32145      1 x    225.000         225.000
+EKOMIE 2000"12RTG"/CTN
+07068      2 x     71.000         142.000
+MIE SUKSES 2 GORENG/CTN
+07076      2 x     81.500         163.000
+NUVO SBN/CTN
+24104      1 x    168.500         168.500
+SABRINA 1 LTR/CTN NEW
+10230      1 x    183.500         183.500
+TEPUNG BRS ROSEBRND 500/CTN
+05006      1 x    110.000         110.000
+SASA 100S /PAK
+10275      5 x      6.400          32.000
+SASA 50S/PAK
+10235      5 x      6.400          32.000
+------------------------------------------
+Subtotal       :                 1.056.000
+Bayar Tunai    :                 1.056.000
+Tot. Item      : 8 
+
+     ----- 10/01/2023 10:19:08 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

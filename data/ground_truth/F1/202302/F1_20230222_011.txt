@@ -1,0 +1,17 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH           1 KARTON       149.000
+MIE SEDAP           1 KARTON       108.500
+BDR COKLAT          1 KARTON       149.000
+------------------------------------------
+Subtotal       :                   406.500
+Bayar Tunai    :                   406.500
+Tot. Item      : 3 
+Customer       : C0114
+
+     ----- 22/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

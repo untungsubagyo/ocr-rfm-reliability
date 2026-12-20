@@ -1,0 +1,27 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+LP BOTOL BADAK 500ML
+    1 KARTON  x    141.000         141.000
+MINYAK KITA 1L RVL
+    1 KARTON  x    162.000         162.000
+MAMAMIA 1L
+    1 KARTON  x    190.000         190.000
+LP KALENG ANAK K3
+    2 KARTON  x    111.000         222.000
+------------------------------------------
+Subtotal       :                   715.000
+Bayar Tunai    :                   715.000
+Tot. Item      : 4 
+Customer       : C0138
+
+     ----- 21/03/2023 09.30.52 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

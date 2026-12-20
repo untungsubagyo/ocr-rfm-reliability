@@ -1,0 +1,17 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+RAKYAT 900 RVL     10 KARTON     1.760.000
+SUNKARA (36)        2 KARTON       184.000
+MINYAK KITA 1L B   10 KARTON     1.620.000
+------------------------------------------
+Subtotal       :                 3.564.000
+Bayar Tunai    :                 3.564.000
+Tot. Item      : 3 
+Customer       : C0079
+
+     ----- 09/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

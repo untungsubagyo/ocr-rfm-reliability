@@ -1,0 +1,18 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+ADEM SARI           1 KARTON2      965.000
+JERIGEN 18 KG      20 PIECES       500.000
+BE 40               1 KARTON       106.000
+MINYAK CURAH      360 KILOGRA    5.328.000
+------------------------------------------
+Subtotal       :                 6.899.000
+Bayar Tunai    :                 6.899.000
+Tot. Item      : 4 
+Customer       : C0046
+
+     ----- 22/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

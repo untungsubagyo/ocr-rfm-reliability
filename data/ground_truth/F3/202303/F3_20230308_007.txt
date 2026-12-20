@@ -1,0 +1,43 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000007
+Kasir    : KASIR
+Customer : C0011
+------------------------------------------
+SOKLIN 380GR/CTN ISI 24
+23181      2 x     97.000         194.000
+DAIA 325GR/CTN ISI 24
+23171      2 x     97.000         194.000
+DAIA PK (CTN)
+23115      2 x     55.000         110.000
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+ROMA KELAPA "28"/CTN
+02297      1 x    216.500         216.500
+ROMA MALKIS KELAPA KOPYOR/CTN
+02551      1 x    238.500         238.500
+MIE SEDAP GORENG/CTN
+07051      2 x    106.500         213.000
+PUCUK HARUM JASMINE 24/CTN
+03179      1 x     59.500          59.500
+PEWANGI SK 450ML/CTN
+23120      1 x    124.000         124.000
+MAMALIME 230ML/CTN
+25093      2 x     78.000         156.000
+MAMALIME 115ML/CTN
+23033      1 x     37.500          37.500
+MAMALIME 55ML/CTN 1000AN
+23096      2 x     56.500         113.000
+TEH DANDANG MERAH/SLOP
+06139      2 x     30.000          60.000
+SEGAR DINGIN (PAK)
+08186      5 x     16.500          82.500
+------------------------------------------
+Subtotal       :                 2.031.500
+Bayar Tunai    :                 2.031.500
+Tot. Item      : 14 
+
+     ----- 08/03/2023 11:27:32 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

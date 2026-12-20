@@ -1,0 +1,29 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000003
+Kasir    : KASIR
+Customer : C0034
+------------------------------------------
+MIE SEDAP GORENG/CTN
+07051      5 x    106.500         532.500
+MIE SEDAP AB (CTN)
+07013      5 x    101.500         507.500
+MIE SEDAP ST (CTN)
+07014      5 x    101.500         507.500
+MIE SEDAP KARE/CTN
+07045      2 x    101.500         203.000
+TEPUNG KTN ROSEBRND 500/CTN
+05005      1 x    176.000         176.000
+ENERGEN NEW ISI 16RTG (CTN)
+06081      1 x    262.000         262.000
+TIGA SAPI/KALENG
+04116     10 x     12.000         120.000
+------------------------------------------
+Subtotal       :                 2.308.500
+Bayar Tunai    :                 2.308.500
+Tot. Item      : 7 
+
+     ----- 24/01/2023 10:54:32 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,21 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH           1 KARTON       148.000
+KHAFI 1L            1 KARTON       185.000
+KUCING 3KG          3 KARTON       108.000
+LUWAK WHITE         1 KARTON       214.000
+MAMAMIA 1L          1 KARTON       185.000
+BDR COKLAT          1 KARTON       148.000
+PROMAG              1 PACK          78.000
+------------------------------------------
+Subtotal       :                 1.066.000
+Bayar Tunai    :                 1.066.000
+Tot. Item      : 7 
+Customer       : C0070
+
+     ----- 13/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

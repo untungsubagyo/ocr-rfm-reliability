@@ -1,0 +1,33 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000003
+Kasir    : KASIR
+Customer : C0027
+------------------------------------------
+ALE-ALE (CTN)
+03038      5 x     18.800          94.000
+TEH RIO/CTN
+03144      5 x     18.800          94.000
+PUCUK HARUM JASMINE 24/CTN
+03179      1 x     59.500          59.500
+MAMALIME 115ML/CTN
+23033      2 x     36.000          72.000
+MIE SEDAP GORENG/CTN
+07051      1 x    105.300         105.300
+SOKLIN PK/CTN
+23148      1 x     55.000          55.000
+PROTEX MRH (CTN)
+21014      1 x     69.000          69.000
+KAPAS SELECTION/DZ
+21050      1 x     55.500          55.500
+OKKY JELLY DRINK (CTN)
+03048      5 x     19.500          97.500
+------------------------------------------
+Subtotal       :                   701.800
+Bayar Tunai    :                   701.800
+Tot. Item      : 9 
+
+     ----- 30/03/2023 11:03:40 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

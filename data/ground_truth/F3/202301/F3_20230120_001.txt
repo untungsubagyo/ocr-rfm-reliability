@@ -1,0 +1,29 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0026
+------------------------------------------
+TEPUNG BRS ROSEBRND 500/CTN
+05006      1 x    113.000         113.000
+FRESCO SUSU/CTN
+06233      1 x     96.000          96.000
+KAPAL API 65 G/CTN
+06219      1 x    254.000         254.000
+SOSIS SO NICE/CTN
+02263      1 x    110.000         110.000
+TEPUNG PADI/PAK
+32175      1 x     57.000          57.000
+NABATI LOTTE CHOCOPIE/BOX
+02673      2 x     20.500          41.000
+MINYAK KITA 1 LTR/CTN
+10141      2 x    176.000         352.000
+------------------------------------------
+Subtotal       :                 1.023.000
+Bayar Tunai    :                 1.023.000
+Tot. Item      : 7 
+
+     ----- 20/01/2023 9:21:49 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

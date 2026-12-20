@@ -1,0 +1,27 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+MAMAMIA 2L
+   50 KARTON  x    185.000       9.250.000
+MAMAMIA 1L
+  550 KARTON  x    185.000     101.750.000
+JERIGEN 18 KG
+   50 PIECES  x     25.000       1.250.000
+MINYAK CURAH
+  900 KILOGRA x     15.000      13.500.000
+------------------------------------------
+Subtotal       :               125.750.000
+Bayar Tunai    :               125.750.000
+Tot. Item      : 4 
+Customer       : C0133
+
+     ----- 10/01/2023 09.47.29 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

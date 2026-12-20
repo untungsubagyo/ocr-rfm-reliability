@@ -1,0 +1,41 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0030
+------------------------------------------
+KAPAS SELECTION/DZ
+21050      1 x     55.500          55.500
+SOKLIN CAIR RTG 500/CTN
+23019      2 x     45.500          91.000
+SARIMI GELAS RTG/CTN
+32176      1 x    107.500         107.500
+MIE SUKSES 2 GORENG/CTN
+07076      1 x     82.000          82.000
+GOODAY CAPUCINO/CTN
+06228      1 x    193.000         193.000
+MAMALIME 115ML/CTN
+23033      2 x     37.000          74.000
+EKO/WING 500K/CTN
+23087      2 x     51.500         103.000
+TERIGU LENCANA MRH (SAK)
+32081      1 x    224.000         224.000
+LARUTAN KALENG/CTN
+03135      1 x    115.000         115.000
+SABRINA 2 LTR/CTN NEW
+10225      1 x    190.000         190.000
+MINYAK KITA 1 LTR/CTN
+10141      1 x    185.000         185.000
+INDOFOOD SAUS RENTENG/CTN
+32138      1 x    122.500         122.500
+NUTRISARI/PAK
+32021      3 x     43.500         130.500
+------------------------------------------
+Subtotal       :                 1.673.000
+Bayar Tunai    :                 1.673.000
+Tot. Item      : 13 
+
+     ----- 07/02/2023 10:32:16 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

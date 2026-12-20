@@ -1,0 +1,19 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BATU KECIL         30 KARTON    16.575.000
+HEMA JRENG         90 PACK       6.705.000
+ULTRAFLU          120 PACK       8.220.000
+OSKADON            40 PACK       3.020.000
+JOSS                3 KARTON     2.055.000
+------------------------------------------
+Subtotal       :                36.575.000
+Bayar Tunai    :                36.575.000
+Tot. Item      : 5 
+Customer       : C0132
+
+     ----- 09/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

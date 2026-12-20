@@ -1,0 +1,20 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BOTOL POLOS         5 KARTON       780.000
+DII MAS 400 BTL     5 KARTON       825.000
+Diskon           -400              823.000
+MINYAK KITA 1L R    5 KARTON       810.000
+MAMAMIA 1L          5 KARTON       950.000
+Diskon           -400              948.000
+------------------------------------------
+Subtotal       :                 3.345.000
+Bayar Tunai    :                 3.345.000
+Tot. Item      : 4 
+Customer       : C0104
+
+     ----- 22/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

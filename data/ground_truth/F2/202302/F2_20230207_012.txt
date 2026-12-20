@@ -1,0 +1,29 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+DII MAS 1L BTL
+  100 KARTON  x    193.000      19.300.000
+DII MAS 400 BTL
+   20 KARTON  x    165.000       3.300.000
+KITA BANTAL 1L
+  300 KARTON  x    168.000      50.400.000
+JERIGEN 18 KG
+   56 PIECES  x     25.000       1.400.000
+MINYAK CURAH
+1.008 KILOGRA x     14.500      14.616.000
+------------------------------------------
+Subtotal       :                89.016.000
+Bayar Tunai    :                89.016.000
+Tot. Item      : 5 
+Customer       : C0133
+
+     ----- 07/02/2023 13.55.15 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

@@ -1,0 +1,23 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH           3 KARTON       444.000
+MINYAK KITA 5L (    2 KARTON       540.000
+DII MAS 900 BTL     5 KARTON       880.000
+Diskon           -200              879.000
+MAMAMIA 1L          5 KARTON       950.000
+Diskon           -200              949.000
+BDR COKLAT          2 KARTON       296.000
+JERIGEN 18 KG      10 PIECES       250.000
+MINYAK CURAH      180 KILOGRA    2.412.000
+------------------------------------------
+Subtotal       :                 5.762.000
+Bayar Tunai    :                 5.762.000
+Tot. Item      : 7 
+Customer       : C0139
+
+     ----- 03/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

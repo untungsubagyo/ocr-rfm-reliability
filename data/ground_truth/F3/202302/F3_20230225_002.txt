@@ -1,0 +1,59 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0024
+------------------------------------------
+TERIGU LENCANA MRH (SAK)
+32081      5 x    221.500       1.107.500
+ENERGEN NEW ISI 16RTG (CTN)
+06081      1 x    262.000         262.000
+ROMA SARIGANDUM CKT BOX/CTN2RB ISI 8
+02381      1 x    161.000         161.000
+ROMA SARI GANDUM COKLT115G/CTN
+02154      1 x    142.000         142.000
+PUCUK HARUM JASMINE 24/CTN
+03179      1 x     59.500          59.500
+KARA SANTAN KCL/CTN (36)
+10130      1 x     92.500          92.500
+SOKLIN PK/CTN
+23148      1 x     56.000          56.000
+BENDERA SCT PTH (CTN)
+04002      1 x    146.500         146.500
+BENDERA SCT COKLAT (CTN)
+04003      1 x    146.500         146.500
+KAPAL API 65 G/CTN
+06219      1 x    254.000         254.000
+LUWAK WHITE COFFIE/CTN
+03165      1 x    215.000         215.000
+TOP KOPI SUSU RTGAN/CTN
+10297      1 x    102.500         102.500
+KAPAL API SPC MIX (CTN)
+06133      1 x    138.000         138.000
+ABC SUSU/CTN
+06024      1 x    134.000         134.000
+SUNCO REF 2 LTR/CTN
+10209      1 x    227.500         227.500
+GOODDAY MOCA/COCOCINO/BAG
+06190      1 x     56.000          56.000
+INDOCAFE COFFEMIX/BAG
+06153      1 x    120.500         120.500
+TEH DANDANG KOTAK BOX/PAK"4"
+03103      5 x     25.500         127.500
+SIMAS MARG 200GR/CTN "60"
+10026      1 x    335.000         335.000
+BON CABE/PAK
+10134      1 x     20.000          20.000
+CHARM NON WING 8
+21023     10 x      4.100          41.000
+CHARM WING 10 (BJ)
+21025     10 x      8.000          80.000
+------------------------------------------
+Subtotal       :                 4.024.500
+Bayar Tunai    :                 4.024.500
+Tot. Item      : 22 
+
+     ----- 25/02/2023 11:14:03 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

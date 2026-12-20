@@ -1,0 +1,45 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+PROCOLD
+   48 PACK    x     76.500       3.672.000
+BODREXIN
+   50 PACK    x     41.000       2.050.000
+HEMA JRENG
+   54 PACK    x     74.500       4.023.000
+INZANA
+   80 PACK    x     21.000       1.680.000
+HEMA ACTION
+   48 PACK    x     59.000       2.832.000
+KOYO CABE
+   50 PACK    x    188.000       9.400.000
+BODREX EXTRA
+   48 PACK    x     46.000       2.208.000
+RHEUMACYL
+   72 PACK    x    176.000      12.672.000
+HANSAPLAST
+  200 PACK    x     24.500       4.900.000
+OSKADON
+   80 PACK    x     75.500       6.040.000
+KOMIX
+  100 PACK    x     37.700       3.770.000
+BODREX
+  200 PACK    x     83.500      16.700.000
+PROMAG
+  180 PACK    x     76.000      13.680.000
+------------------------------------------
+Subtotal       :                83.627.000
+Bayar Tunai    :                83.627.000
+Tot. Item      : 13 
+Customer       : C0118
+
+     ----- 16/03/2023 09.25.07 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

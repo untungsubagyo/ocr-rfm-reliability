@@ -1,0 +1,31 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0014
+------------------------------------------
+MIE BAKSO SUPERIOR ISI 44
+32033      4 x     31.500         126.000
+MAMALIME 115ML/CTN
+23033      1 x     36.000          36.000
+TOP KOPI AREN/CTN
+06213      1 x    152.500         152.500
+ROMA MALKIS KELAPA KOPYOR/BJ
+02550      6 x      6.850          41.100
+ROMA MALKIST ABON PAK135/BJ
+02669      6 x      5.200          31.200
+ROMA MALKIST CRACKERS 135G/BJ
+02279      6 x      4.650          27.900
+SASA 1000S (PAK)
+10084      1 x     18.000          18.000
+BAKO MATAHARI/PAK
+01253      1 x     66.000          66.000
+------------------------------------------
+Subtotal       :                   498.700
+Bayar Tunai    :                   498.700
+Tot. Item      : 8 
+
+     ----- 04/01/2023 10:24:55 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

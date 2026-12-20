@@ -1,0 +1,49 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+ENTROSTOP
+   40 PACK    x     76.500       3.060.000
+PROCOLD
+   48 PACK    x     76.500       3.672.000
+MIXADIN
+   48 PACK    x     53.000       2.544.000
+ESEPULUH
+   60 PACK    x    119.000       7.140.000
+KOYO CABE
+   50 PACK    x    188.000       9.400.000
+PUYER 19
+  100 PACK    x     54.500       5.450.000
+BODREX EXTRA
+   48 PACK    x     46.000       2.208.000
+BODREX FLU
+   48 PACK    x     40.500       1.944.000
+RHEUMACYL
+   72 PACK    x    176.000      12.672.000
+HANSAPLAST
+  100 PACK    x     24.500       2.450.000
+OSKADON
+   40 PACK    x     75.500       3.020.000
+PARAMEX
+   80 PACK    x     96.500       7.720.000
+KOMIX
+  150 PACK    x     37.750       5.662.500
+BODREX
+  200 PACK    x     83.500      16.700.000
+PROMAG
+  135 PACK    x     76.000      10.260.000
+------------------------------------------
+Subtotal       :                93.902.496
+Bayar Tunai    :                93.902.496
+Tot. Item      : 15 
+Customer       : C0118
+
+     ----- 09/02/2023 09.44.53 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

@@ -1,0 +1,31 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+HUGO 2000
+    2 PACK    x     74.000         148.000
+KUDA TERBANG
+    1 KARTON  x    200.000         200.000
+MIXAGRIP
+    1 PACK    x     55.000          55.000
+LP KALENG BADAK
+    1 KARTON  x    120.000         120.000
+HANSAPLAST
+    5 PACK    x     26.500         132.500
+OSKADON
+    1 PACK    x     79.000          79.000
+------------------------------------------
+Subtotal       :                   734.500
+Bayar Tunai    :                   734.500
+Tot. Item      : 6 
+Customer       : C0068
+
+     ----- 17/02/2023 09.22.39 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

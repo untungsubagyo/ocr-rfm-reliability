@@ -1,0 +1,45 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH
+    3 KARTON  x    148.000         444.000
+LP BOTOL BADAK
+    1 KARTON  x    138.000         138.000
+SALONPAS
+    1 PACK    x     69.000          69.000
+HEMA JRENG
+    1 PACK    x     77.000          77.000
+LP BOTOL BADAK 500ML
+    1 KARTON  x    141.000         141.000
+SUNKARA (36)
+    2 KARTON  x     92.000         184.000
+LUWAK WHITE
+    1 KARTON  x    216.000         216.000
+MAMAMIA 1L
+    3 KARTON  x    190.000         570.000
+BALSEM LANG
+    1 PACK    x     95.000          95.000
+PARAMEX
+    1 PACK    x    100.000         100.000
+BE 40
+    1 KARTON  x    106.000         106.000
+PROMAG
+    2 PACK    x     78.000         156.000
+LP KALENG ANAK K3
+    1 KARTON  x    111.000         111.000
+------------------------------------------
+Subtotal       :                 2.407.000
+Bayar Tunai    :                 2.407.000
+Tot. Item      : 13 
+Customer       : C0053
+
+     ----- 07/03/2023 10.03.51 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

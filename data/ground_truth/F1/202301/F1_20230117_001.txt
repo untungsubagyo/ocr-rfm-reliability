@@ -1,0 +1,20 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+KHAFI 1L           70 KARTON    12.530.000
+MAMAMIA  1/2 L      8 KARTON     1.480.000
+DII MAS 800 BTL   180 KARTON    27.000.000
+MAMAMIA 1L         10 KARTON     1.800.000
+JERIGEN 18 KG      20 PIECES       500.000
+MINYAK CURAH      360 KILOGRA    5.184.000
+------------------------------------------
+Subtotal       :                48.494.000
+Bayar Tunai    :                48.494.000
+Tot. Item      : 6 
+Customer       : C0106
+
+     ----- 17/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

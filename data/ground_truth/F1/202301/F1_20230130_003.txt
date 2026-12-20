@@ -1,0 +1,20 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+TATRA               2 PACK          92.000
+DIVO                3 PACK         525.000
+SENIOR              5 PACK         745.000
+DJARUM 12          10 PACK       2.185.000
+DII MAS 400 BTL     2 KARTON       326.000
+LP KALENG BADAK     2 KARTON       240.000
+------------------------------------------
+Subtotal       :                 4.113.000
+Bayar Tunai    :                 4.113.000
+Tot. Item      : 6 
+Customer       : C0047
+
+     ----- 30/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,22 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BDR PUTIH          20 KARTON     2.940.000
+MAMAMIA  1/2 L     10 KARTON     1.950.000
+Diskon           -200            1.948.000
+COFFE MIX           2 PACK         242.000
+JERIGEN 18 KG      10 PIECES       250.000
+BODREX              2 PACK         176.000
+PROMAG              3 PACK         234.000
+MINYAK CURAH      180 KILOGRA    2.412.000
+------------------------------------------
+Subtotal       :                 8.184.000
+Bayar Tunai    :                 8.184.000
+Tot. Item      : 7 
+Customer       : C0045
+
+     ----- 20/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

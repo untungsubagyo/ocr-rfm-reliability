@@ -1,0 +1,21 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+CLAUDIA             2 KARTON       496.000
+MY BABY TELON 60    5 PACK         865.000
+KRATINGDENG         2 KARTON       458.000
+KUDA TERBANG        1 KARTON       200.000
+BDR KALENG PUTIH    2 KARTON     1.056.000
+MY BABY TELON 90    5 PACK       1.145.000
+BE 40               3 KARTON       315.000
+------------------------------------------
+Subtotal       :                 4.535.000
+Bayar Tunai    :                 4.535.000
+Tot. Item      : 7 
+Customer       : C0129
+
+     ----- 11/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

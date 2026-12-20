@@ -1,0 +1,37 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000013
+Kasir    : KASIR
+------------------------------------------
+SUKUN 2012
+    1 KARTON2 x  1.792.000       1.792.000
+DJARUM 12
+    5 PACK    x    211.000       1.055.000
+SURYA 16
+    1 KARTON1 x  2.750.000       2.750.000
+SAMPOERNA MILD16 
+    5 PACK    x    275.500       1.377.500
+SUKUN PUTIH 16
+   10 PACK    x    189.000       1.890.000
+234
+    5 PACK    x    171.750         858.750
+SUKUN PUTIH 12
+    1 KARTON2 x  2.920.000       2.920.000
+INTER 12
+    1 PACK    x    422.000         422.000
+SAMPOERNA KRETEK (EDISI)
+   10 PACK    x    135.500       1.355.000
+------------------------------------------
+Subtotal       :                14.420.250
+Bayar Tunai    :                14.420.250
+Tot. Item      : 9 
+Customer       : C0105
+
+     ----- 03/01/2023 11.26.44 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

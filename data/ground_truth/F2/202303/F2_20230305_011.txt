@@ -1,0 +1,27 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+PARAMEX NYERI OTOT
+    3 PACK    x     39.000         117.000
+HANSAPLAST
+  100 PACK    x     25.500       2.550.000
+PARAMEX
+    5 PACK    x     98.000         490.000
+BODREX
+   50 PACK    x     85.000       4.250.000
+------------------------------------------
+Subtotal       :                 7.407.000
+Bayar Tunai    :                 7.407.000
+Tot. Item      : 4 
+Customer       : C0136
+
+     ----- 05/03/2023 12.42.15 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

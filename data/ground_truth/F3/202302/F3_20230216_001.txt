@@ -1,0 +1,21 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0016
+------------------------------------------
+SOKLIN 380GR/CTN ISI 24
+23181      1 x     97.000          97.000
+DANGDUT BARU/CTN
+23009      1 x     32.000          32.000
+SASA 5000/BJ
+10276     11 x      4.600          50.600
+------------------------------------------
+Subtotal       :                   179.600
+Bayar Tunai    :                   179.600
+Tot. Item      : 3 
+
+     ----- 16/02/2023 10:41:11 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

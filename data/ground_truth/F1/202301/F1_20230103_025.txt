@@ -1,0 +1,19 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+LP BOTOL K3 200M    1 KARTON       137.000
+LP BOTOL BADAK 5    1 KARTON       140.000
+LUWAK WHITE         1 KARTON       213.000
+LP KALENG BADAK     2 KARTON       236.000
+LP KALENG K3        1 KARTON       115.000
+------------------------------------------
+Subtotal       :                   841.000
+Bayar Tunai    :                   841.000
+Tot. Item      : 5 
+Customer       : C0138
+
+     ----- 03/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

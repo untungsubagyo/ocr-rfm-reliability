@@ -1,0 +1,41 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000003
+Kasir    : KASIR
+Customer : C0041
+------------------------------------------
+TERIGU SEGITIGA (SAK)
+32082      2 x    244.000         488.000
+LARUTAN KAKI 3 BOTOL/CTN(4LSN)
+03074      1 x    137.000         137.000
+ABC SUSU/CTN
+06024      1 x    134.000         134.000
+TERIGU PAYUNG/SAK
+32145      2 x    219.000         438.000
+GOODAY CAPUCINO/CTN
+06228      1 x    193.000         193.000
+ABC MOCA/CTN
+06017      1 x    130.000         130.000
+TEPUNG BERAS NE/CTN
+05033      1 x    108.500         108.500
+KINGKONG (CTN)
+22013      3 x    233.000         699.000
+TEPUNG PADI/PAK
+32175      3 x     57.000         171.000
+BENDERA SCT PTH (CTN)
+04002      2 x    146.500         293.000
+MAMALIME 115ML/CTN
+23033      2 x     37.000          74.000
+TEA JUS/PAK
+06146      2 x     18.000          36.000
+SISRI GULA BATU/PAK
+06091      1 x     33.500          33.500
+------------------------------------------
+Subtotal       :                 2.935.000
+Bayar Tunai    :                 2.935.000
+Tot. Item      : 13 
+
+     ----- 03/03/2023 11:30:49 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

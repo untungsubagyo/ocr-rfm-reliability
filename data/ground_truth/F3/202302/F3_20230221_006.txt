@@ -1,0 +1,47 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000006
+Kasir    : KASIR
+Customer : C0030
+------------------------------------------
+TERIGU LENCANA MRH (SAK)
+32081      3 x    221.500         664.500
+MAMALIME 115ML/CTN
+23033      2 x     37.000          74.000
+MIE SEDAP AB (CTN)
+07013      2 x    101.500         203.000
+MIE SEDAP GORENG/CTN
+07051      2 x    106.500         213.000
+MIE SEDAP ST (CTN)
+07014      1 x    101.500         101.500
+POCARI SWEAT 500ML (CTN)
+03015      1 x    144.500         144.500
+LUWAK WHITE COFFIE/CTN
+03165      1 x    215.000         215.000
+KAPAL API SPC MIX (CTN)
+06133      1 x    138.000         138.000
+MAMALIME 230ML/CTN
+25093      1 x     78.000          78.000
+SOKLIN 900GR (CTN)
+23090      1 x    236.000         236.000
+EKOMIE 2000"12RTG"/CTN
+07068      2 x     71.000         142.000
+POPMIE BESAR/CTN
+07007      2 x     97.000         194.000
+KODOMO PASTA GIGI 45 G/BJ
+29046      5 x      5.250          26.250
+SASA 5000/BJ
+10276     10 x      4.600          46.000
+NUTRISARI/PAK
+32021      6 x     44.500         267.000
+SASA 500S (PAK)
+10081      3 x     13.650          40.950
+------------------------------------------
+Subtotal       :                 2.783.700
+Bayar Tunai    :                 2.783.700
+Tot. Item      : 16 
+
+     ----- 21/02/2023 11:52:48 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

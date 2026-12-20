@@ -1,0 +1,19 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SUKUN 2012          1 PACK          89.750
+SURYA 12            1 PACK         218.500
+DJARUM 12           1 PACK         218.500
+SUKUN PUTIH 16      2 PACK         388.000
+SUKUN PUTIH 12      1 PACK         150.000
+------------------------------------------
+Subtotal       :                 1.064.750
+Bayar Tunai    :                 1.064.750
+Tot. Item      : 5 
+Customer       : C0098
+
+     ----- 28/01/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

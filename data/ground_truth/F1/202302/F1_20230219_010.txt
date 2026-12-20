@@ -1,0 +1,22 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+DII MAS 750 BTL     5 KARTON       775.000
+Diskon           -400              773.000
+DII MAS 900 BTL    13 KARTON     2.288.000
+Diskon           -154            2.286.000
+DII MAS 400 BTL     2 KARTON       330.000
+Diskon         -1.000              328.000
+JERIGEN 18 KG      10 PIECES       250.000
+MINYAK CURAH      180 KILOGRA    2.430.000
+------------------------------------------
+Subtotal       :                 6.033.000
+Bayar Tunai    :                 6.033.000
+Tot. Item      : 5 
+Customer       : C0101
+
+     ----- 19/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

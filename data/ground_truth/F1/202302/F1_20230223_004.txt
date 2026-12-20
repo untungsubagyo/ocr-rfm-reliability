@@ -1,0 +1,23 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SHINZUI            25 KARTON    13.875.000
+KRATINGDENG        20 KARTON     4.500.000
+AUTAN              10 KARTON     4.200.000
+OSKADON SP         40 PACK       1.500.000
+HEMA ACTION        48 PACK       2.832.000
+MIXAGRIP           64 PACK       3.360.000
+OSKADON            80 PACK       6.040.000
+MIXAGRIP HIJAU    128 PACK       6.976.000
+BODREX            250 PACK      20.875.000
+------------------------------------------
+Subtotal       :                64.158.000
+Bayar Tunai    :                64.158.000
+Tot. Item      : 9 
+Customer       : C0117
+
+     ----- 23/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

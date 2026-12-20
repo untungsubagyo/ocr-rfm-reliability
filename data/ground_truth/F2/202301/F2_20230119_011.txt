@@ -1,0 +1,29 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+MA'LEZAT 1L
+    1 KARTON  x    185.000         185.000
+BDR PUTIH
+    1 KARTON  x    148.000         148.000
+KHAFI 1L
+    1 KARTON  x    185.000         185.000
+MAMAMIA  1/2 L
+    1 KARTON  x    190.000         190.000
+BDR COKLAT
+    1 KARTON  x    148.000         148.000
+------------------------------------------
+Subtotal       :                   856.000
+Bayar Tunai    :                   856.000
+Tot. Item      : 5 
+Customer       : C0121
+
+     ----- 19/01/2023 09.10.42 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

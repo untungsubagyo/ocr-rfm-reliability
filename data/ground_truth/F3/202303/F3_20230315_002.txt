@@ -1,0 +1,37 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0011
+------------------------------------------
+MINYAK KITA 1 LTR/CTN
+10141      1 x    175.000         175.000
+KAPAS SELECTION/DZ
+21050      2 x     55.500         111.000
+ENERGEN NEW ISI 16RTG (CTN)
+06081      1 x    262.000         262.000
+MIE SEDAP AB (CTN)
+07013      1 x    101.000         101.000
+MIE SEDAP ST (CTN)
+07014      1 x    101.000         101.000
+MIE SEDAP GRG KOREA/CTN
+07020      1 x    106.000         106.000
+MIE SEDAP SINGAPORE LAKSA/CTN
+07030      1 x    101.000         101.000
+EKOMIE 2000"12RTG"/CTN
+07068      2 x     71.000         142.000
+GPU LANG 60 (DZ)
+08286      1 x    165.000         165.000
+KOMIX (SLOP)
+08043      2 x     41.000          82.000
+KODOMO SHAMPOO KID MINI/BJ
+29057     12 x      2.050          24.600
+------------------------------------------
+Subtotal       :                 1.370.600
+Bayar Tunai    :                 1.370.600
+Tot. Item      : 11 
+
+     ----- 15/03/2023 10:29:17 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

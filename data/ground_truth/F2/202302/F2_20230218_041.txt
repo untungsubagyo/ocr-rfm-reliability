@@ -1,0 +1,93 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000041
+Kasir    : KASIR
+------------------------------------------
+ENTROSTOP
+    4 PACK    x     78.000         312.000
+PROCOLD
+    1 PACK    x     78.000          78.000
+NAPASIN
+    1 PACK    x    115.000         115.000
+GAJAH 30ML
+    1 PACK    x    116.000         116.000
+PMH
+    1 PACK    x     50.000          50.000
+SALYCIL GAJAH
+    1 KARTON  x    169.000         169.000
+BDR PUTIH
+    3 KARTON  x    146.500         439.500
+ANTIMO (ANAK)
+    3 PACK    x     12.000          36.000
+PARAMEX NYERI OTOT
+    1 PACK    x     39.000          39.000
+SALONPAS
+    3 PACK    x     67.000         201.000
+INSTO
+   12 PACK    x    142.000       1.704.000
+ULTRASILIN
+    1 PACK    x     98.000          98.000
+KONIDIN
+    1 PACK    x     98.000          98.000
+INZANA
+    1 PACK    x     22.000          22.000
+SANGOBION
+    1 PACK    x     63.000          63.000
+CALADIN CAIR(60ML)
+    3 PACK    x    174.000         522.000
+LUWAK WHITE
+    2 KARTON  x    214.000         428.000
+PUYER 38
+    4 PACK    x    142.000         568.000
+DIAPET 12X10 BLS
+    5 PACK    x     49.000         245.000
+SALEP 88 
+    2 PACK    x    120.000         240.000
+PUYER 19
+    1 PACK    x     56.000          56.000
+BODREX EXTRA
+    1 PACK    x     46.000          46.000
+BODREX FLU
+    8 PACK    x     41.000         328.000
+BODREX MIGRA 
+    2 PACK    x     47.500          95.000
+RHEUMACYL
+    5 PACK    x    176.000         880.000
+GELIGA
+    4 PACK    x     92.500         370.000
+ULTRAFLU
+   21 PACK    x     68.750       1.443.750
+KAPAK 10ML
+    1 PACK    x    165.000         165.000
+ANTIMO
+    1 PACK IS x    265.000         265.000
+BDR COKLAT
+    2 KARTON  x    146.500         293.000
+OSKADON
+    9 PACK    x     76.500         688.500
+PARAMEX
+    3 PACK    x     96.500         289.500
+MIXAGRIP HIJAU
+    6 PACK    x     55.000         330.000
+KOMIX
+   20 PACK    x     38.000         760.000
+SIKAT FORMULA
+    1 KARTON  x    176.000         176.000
+BODREX
+    6 PACK    x     85.500         513.000
+PROMAG
+    5 PACK    x     76.000         380.000
+------------------------------------------
+Subtotal       :                12.622.250
+Bayar Tunai    :                12.622.250
+Tot. Item      : 37 
+Customer       : C0135
+
+     ----- 18/02/2023 13.38.19 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

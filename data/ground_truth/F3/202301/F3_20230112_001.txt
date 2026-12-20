@@ -1,0 +1,43 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0042
+------------------------------------------
+MIE SEDAP GORENG/CTN
+07051      5 x    106.000         530.000
+MIE SEDAP ST (CTN)
+07014      2 x    100.600         201.200
+MIE SEDAP AB (CTN)
+07013      2 x    100.600         201.200
+MIE SEDAP KARE/CTN
+07045      1 x    101.000         101.000
+ABC SUSU/CTN
+06024      1 x    136.000         136.000
+KAPAL API SPC MIX (CTN)
+06133      1 x    138.500         138.500
+SARIMI AB COKLAT/CTN
+07019      1 x    103.500         103.500
+TEPUNG BRS ROSEBRND 500/CTN
+05006      1 x    110.000         110.000
+EKOMIE 3.6/CTN
+10380000      2 x     59.500         119.000
+EKOMIE 2000"12RTG"/CTN
+07068      1 x     71.000          71.000
+SWALOW GLOBE (PAK)
+32073      1 x     49.000          49.000
+KOPIKO SAK (BJ)
+09091      5 x      8.400          42.000
+KAPAL API 65 G/RTG
+06220      1 x     51.500          51.500
+JAHE WANGI/RTG
+06080      5 x      9.200          46.000
+------------------------------------------
+Subtotal       :                 1.899.900
+Bayar Tunai    :                 1.899.900
+Tot. Item      : 14 
+
+     ----- 12/01/2023 10:11:55 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

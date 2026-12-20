@@ -1,0 +1,18 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+SURYA 12            5 PACK       1.092.500
+SURYA 16            5 PACK       1.450.000
+SAMPOERNA MILD16    3 PACK         871.500
+234                 2 PACK         343.500
+------------------------------------------
+Subtotal       :                 3.757.500
+Bayar Tunai    :                 3.757.500
+Tot. Item      : 4 
+Customer       : C0064
+
+     ----- 10/02/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

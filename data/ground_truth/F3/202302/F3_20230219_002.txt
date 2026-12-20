@@ -1,0 +1,23 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0019
+------------------------------------------
+INDOFOOD SAUS RENTENG/CTN
+32138      2 x    122.500         245.000
+ROMA KELAPA/CREAM "28"/CTN
+02297      2 x    216.500         433.000
+EKO/WING 500K/CTN
+23087      1 x     51.500          51.500
+BENG BENG BARU/CTN
+02257      1 x    223.500         223.500
+------------------------------------------
+Subtotal       :                   953.000
+Bayar Tunai    :                   953.000
+Tot. Item      : 4 
+
+     ----- 19/02/2023 11:03:22 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

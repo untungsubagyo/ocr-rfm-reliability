@@ -1,0 +1,27 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0011
+------------------------------------------
+MIE SEDAP AB (CTN)
+07013      1 x    101.500         101.500
+MIE SEDAP ST (CTN)
+07014      1 x    101.500         101.500
+MIE SEDAP GORENG/CTN
+07051      1 x    106.500         106.500
+MADURASA (SLOP)
+08086      2 x     10.000          20.000
+ANTANGIN KOTAK ISI 12/PAK
+08414      2 x     32.000          64.000
+VEGETA HERBAL ISI 12/PAK
+08136      2 x     30.500          61.000
+------------------------------------------
+Subtotal       :                   454.500
+Bayar Tunai    :                   454.500
+Tot. Item      : 6 
+
+     ----- 30/01/2023 10:26:07 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

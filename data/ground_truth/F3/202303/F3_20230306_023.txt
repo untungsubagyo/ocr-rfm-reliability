@@ -1,0 +1,41 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000023
+Kasir    : KASIR
+Customer : C0035
+------------------------------------------
+SASA 2000/CTN "12"
+32132      1 x    432.000         432.000
+SASA 100S (CTN)
+10079      1 x    194.000         194.000
+PUCUK HARUM JASMINE 24/CTN
+03179      1 x     59.500          59.500
+INDOMILK KID/CTN
+04082      3 x     90.000         270.000
+ROMA SUPERSTAR/CTN
+02248      1 x    123.500         123.500
+SOSIS SO NICE/CTN
+02263      2 x    110.000         220.000
+KAPAL API SPC MIX (CTN)
+06133      1 x    138.000         138.000
+KAPAL API 7 GR MINI MINI MINI/CTN
+06010      1 x     84.500          84.500
+FRESCO SUSU/CTN
+08141      1 x     97.000          97.000
+ABC SUSU/CTN
+06024      1 x    134.000         134.000
+KAPAL API MANTAP (CTN)
+06030      1 x    124.000         124.000
+ROMA KELAPA "28"/CTN
+02297      1 x    216.500         216.500
+TIGA SAPI/KALENG
+04116      5 x     12.300          61.500
+------------------------------------------
+Subtotal       :                 2.154.500
+Bayar Tunai    :                 2.154.500
+Tot. Item      : 13 
+
+     ----- 06/03/2023 13:09:02 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,41 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000005
+Kasir    : KASIR
+Customer : C0010
+------------------------------------------
+TERIGU PAYUNG/SAK
+32145      3 x    225.000         675.000
+PUCUK HARUM JASMINE 24/CTN
+03179      4 x     59.500         238.000
+KINGKONG (CTN)
+22013      2 x    233.000         466.000
+SOKLIN 380GR/CTN ISI 24
+23181      5 x     97.500         487.500
+SOKLIN PK/CTN
+23148      2 x     55.000         110.000
+ROYAL SOFT SCT 500/CTN 24 RTG
+23226      2 x    103.500         207.000
+ROMA KELAPA/CREAM "28"/CTN
+02297      1 x    216.500         216.500
+ZINC RTG (CTN)
+24139      2 x     87.000         174.000
+LUWAK WHITE COFFIE/CTN
+03165      1 x    215.000         215.000
+BENG BENG BARU/CTN
+02257      1 x    223.000         223.000
+PEWANGI SK 450ML/CTN
+23120      1 x    124.000         124.000
+ROMA MARIE SUSU ROLL 115GR/CTN
+02119      1 x    226.000         226.000
+NABATI LOTTE CHOCOPIE/BOX
+02673      3 x     20.500          61.500
+------------------------------------------
+Subtotal       :                 3.423.500
+Bayar Tunai    :                 3.423.500
+Tot. Item      : 13 
+
+     ----- 08/01/2023 11:17:37 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

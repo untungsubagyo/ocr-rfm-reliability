@@ -1,0 +1,25 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+DII MAS 1L BTL
+    2 KARTON  x    193.000         386.000
+KUCING 3KG
+    3 KARTON  x     36.000         108.000
+BE 40
+    1 KARTON  x    106.000         106.000
+------------------------------------------
+Subtotal       :                   600.000
+Bayar Tunai    :                   600.000
+Tot. Item      : 3 
+Customer       : C0069
+
+     ----- 17/02/2023 09.24.42 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

@@ -1,0 +1,25 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000004
+Kasir    : KASIR
+Customer : C0019
+------------------------------------------
+MADURASA/CTN
+08396      1 x    215.500         215.500
+ROMA MALKIS KELAPA KOPYOR/CTN
+02551      1 x    238.500         238.500
+GO WELL/CTN
+32123      2 x    100.000         200.000
+KAPAS SELECTION/DZ
+21050     12 x     55.500         666.000
+SIDIA HBL/CTN (6 LSN)
+25148      1 x    106.500         106.500
+------------------------------------------
+Subtotal       :                 1.426.500
+Bayar Tunai    :                 1.426.500
+Tot. Item      : 5 
+
+     ----- 15/02/2023 10:57:41 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,16 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+BATU KECIL          6 KARTON     3.360.000
+ADEM SARI           5 KARTON2    4.775.000
+------------------------------------------
+Subtotal       :                 8.135.000
+Bayar Tunai    :                 8.135.000
+Tot. Item      : 2 
+Customer       : C0100
+
+     ----- 27/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

@@ -1,0 +1,25 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0033
+------------------------------------------
+TOP PLUS/CTN
+10287      1 x     46.800          46.800
+TOP KOPI SUSU RTGAN/CTN
+10297      1 x    102.500         102.500
+KOMIX (SLOP)
+08043      1 x     40.000          40.000
+KOPIKO SAK (BJ)
+09091      5 x      8.300          41.500
+KISS SAK
+09085      3 x      5.750          17.250
+------------------------------------------
+Subtotal       :                   248.050
+Bayar Tunai    :                   248.050
+Tot. Item      : 5 
+
+     ----- 28/01/2023 10:51:06 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

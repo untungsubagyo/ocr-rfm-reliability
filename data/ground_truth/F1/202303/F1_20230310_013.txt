@@ -1,0 +1,21 @@
+TOKO F1
+------------------------------------------
+Kasir    : KASIR
+------------------------------------------
+LA 16               2 PACK         558.000
+DJARUM 12           2 PACK         437.000
+SAMPOERNA MILD16    3 PACK         871.500
+DII MAS 900 BTL     3 KARTON       528.000
+SUKUN PUTIH 16      4 PACK         796.000
+234                 2 PACK         343.500
+SUKUN PUTIH 12     10 PACK       1.540.000
+------------------------------------------
+Subtotal       :                 5.074.000
+Bayar Tunai    :                 5.074.000
+Tot. Item      : 7 
+Customer       : C0051
+
+     ----- 10/03/2023 00.00.00 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

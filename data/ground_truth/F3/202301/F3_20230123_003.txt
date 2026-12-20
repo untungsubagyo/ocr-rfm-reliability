@@ -1,0 +1,35 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000003
+Kasir    : KASIR
+Customer : C0014
+------------------------------------------
+ALE-ALE (CTN)
+03038      5 x     18.800          94.000
+MIE SEDAP ST (CTN)
+07014      1 x    101.500         101.500
+ABC PLUS/CTN
+06036      1 x     45.500          45.500
+KARA SANTAN KCL/CTN (36)
+10130      1 x     92.500          92.500
+SOSIS SO NICE/TOPLES
+02264      2 x     19.500          39.000
+SASA 5000/BJ
+10276     10 x      4.600          46.000
+BENG BENG KALPA/BOX
+02222      1 x     20.500          20.500
+ROYAL SOFT RTG 500/RTG
+23198      4 x      4.600          18.400
+SASA 1000S (PAK)
+10084      1 x     18.300          18.300
+INDOFOOD SAUS RENCENG
+32115      2 x      9.000          18.000
+------------------------------------------
+Subtotal       :                   493.700
+Bayar Tunai    :                   493.700
+Tot. Item      : 10 
+
+     ----- 23/01/2023 10:43:26 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

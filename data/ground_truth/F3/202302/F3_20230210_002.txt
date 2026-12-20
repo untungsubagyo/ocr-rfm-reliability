@@ -1,0 +1,33 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0008
+------------------------------------------
+MIE SEDAP AB (CTN)
+07013      1 x    101.500         101.500
+MIE SEDAP GORENG/CTN
+07051      1 x    106.500         106.500
+SOKLIN 380GR/CTN ISI 24
+23181      1 x     98.500          98.500
+LUWAK WHITE COFFIE/CTN
+03165      1 x    215.000         215.000
+TOP PLUS/CTN
+10287      1 x     46.800          46.800
+INDOCAFE COFFEMIX/BAG
+06153      1 x    120.500         120.500
+BENDERA SCT COKLAT (CTN)
+04003      1 x    146.500         146.500
+EKO/WING 500K/CTN
+23087      1 x     51.500          51.500
+BENG-BENG BARU/PAK
+02282      2 x     29.000          58.000
+------------------------------------------
+Subtotal       :                   944.800
+Bayar Tunai    :                   944.800
+Tot. Item      : 9 
+
+     ----- 10/02/2023 10:18:43 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

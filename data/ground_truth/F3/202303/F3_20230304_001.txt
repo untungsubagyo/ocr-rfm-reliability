@@ -1,0 +1,39 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000001
+Kasir    : KASIR
+Customer : C0024
+------------------------------------------
+TERIGU LENCANA MRH (SAK)
+32081      3 x    221.500         664.500
+TERIGU CAKRA/SAK
+32143      1 x    253.000         253.000
+PASEO REFILL SMART "250"
+21036     20 x      9.850         197.000
+ROMA KELAPA "28"/CTN
+02297      1 x    216.500         216.500
+PUCUK HARUM JASMINE 24/CTN
+03179      1 x     59.500          59.500
+TOP KOPI SUSU RTGAN/CTN
+10297      1 x    102.500         102.500
+KARA SANTAN KCL/CTN (36)
+10130      1 x     92.500          92.500
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+SASA SANTAN CAIR/CTN "36"
+10147      1 x     90.000          90.000
+SOKLIN 380GR/CTN ISI 24
+23181      1 x     97.000          97.000
+SOKLIN 900GR (CTN)
+23090      1 x    236.000         236.000
+KAPAS SELECTION/DZ
+21050      1 x     55.500          55.500
+------------------------------------------
+Subtotal       :                 2.297.000
+Bayar Tunai    :                 2.297.000
+Tot. Item      : 12 
+
+     ----- 04/03/2023 11:09:24 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

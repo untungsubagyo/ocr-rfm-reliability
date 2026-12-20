@@ -1,0 +1,78 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+AMP LEM MERAH
+    1 PACK    x     59.000          59.000
+ENTROSTOP
+    1 PACK    x     79.000          79.000
+BDR KALENG COKLAT
+    1 KARTON  x    528.000         528.000
+NAPASIN
+    1 PACK    x    119.000         119.000
+GAJAH 30ML
+    1 PACK    x    117.000         117.000
+BATU KECIL
+    1 KARTON  x    563.000         563.000
+LILINKU
+    1 KARTON  x    244.000         244.000
+SBY TIPIS
+    1 KARTON  x    175.000         175.000
+BODREXIN
+    1 PACK    x     42.000          42.000
+SALYCIL GAJAH
+    1 KARTON  x    171.000         171.000
+DII MAS 750 BTL
+   10 KARTON  x    153.000
+Diskon           -200            1.528.000
+SALONPAS
+    3 PACK    x     68.000         204.000
+INSTO
+    1 PACK    x    144.000         144.000
+RAKYAT GELAS 180ML
+    3 KARTON  x    138.000         414.000
+HEMA ACTION
+    2 PACK    x     60.000         120.000
+DIAPET 12X10 BLS
+    1 PACK    x     51.000          51.000
+MIXAGRIP
+    4 PACK    x     54.000         216.000
+BALSEM LANG
+    1 PACK    x     94.000          94.000
+RHEUMACYL
+    1 PACK    x    179.000         179.000
+GELIGA
+    2 PACK    x     94.000         188.000
+HANSAPLAST
+   10 PACK    x     26.000         260.000
+JERIGEN 18 KG
+   30 PIECES  x     25.000         750.000
+PARAMEX
+    2 PACK    x     99.000         198.000
+MIXAGRIP HIJAU
+    3 PACK    x     57.000         171.000
+JOSS
+    1 KARTON  x    688.000         688.000
+KOMIX
+    5 PACK    x     38.250         191.250
+PROMAG
+   10 PACK    x     77.000         770.000
+MINYAK CURAH
+  540 KILOGRA x     14.400       7.776.000
+LP KALENG ANAK K3
+    1 KARTON  x    110.000         110.000
+------------------------------------------
+Subtotal       :                16.131.250
+Bayar Tunai    :                16.131.250
+Tot. Item      : 29 
+Customer       : C0049
+
+     ----- 29/01/2023 12.12.32 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

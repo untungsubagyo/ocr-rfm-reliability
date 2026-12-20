@@ -1,0 +1,45 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000011
+Kasir    : KASIR
+------------------------------------------
+868
+    1 KARTON2 x  1.025.000       1.025.000
+BDR KALENG COKLAT
+    1 KARTON  x    528.000         528.000
+1001 MA
+    3 PACK    x     34.000         102.000
+GOLDTAPE HITAM
+   50 PACK    x      6.800         340.000
+KAPAK 5ML
+    2 PACK    x    107.000         214.000
+SBY TIPIS
+    1 KARTON  x    175.000         175.000
+BODREXIN
+    5 PACK    x     43.000         215.000
+KAPAK 56 ML
+    1 PACK    x    713.000         713.000
+KRATINGDENG
+    1 KARTON  x    227.000         227.000
+KAPAK 3ML
+    2 PACK    x     62.000         124.000
+KUCING 3KG
+    3 KARTON  x     35.000         105.000
+KAPAK 28ML
+    1 PACK    x    393.000         393.000
+KOMIX
+   50 PACK    x     38.250       1.912.500
+------------------------------------------
+Subtotal       :                 6.073.500
+Bayar Tunai    :                 6.073.500
+Tot. Item      : 13 
+Customer       : C0129
+
+     ----- 25/02/2023 13.13.59 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

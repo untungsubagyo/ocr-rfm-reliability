@@ -1,0 +1,21 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000004
+Kasir    : KASIR
+Customer : C0001
+------------------------------------------
+GULA PASIR/SAK
+05026     10 x    613.500       6.135.000
+TERIGU PAYUNG/SAK
+32145      5 x    214.000       1.070.000
+TERIGU CAKRA/SAK
+32143      5 x    251.000       1.255.000
+------------------------------------------
+Subtotal       :                 8.460.000
+Bayar Tunai    :                 8.460.000
+Tot. Item      : 3 
+
+     ----- 18/03/2023 11:15:25 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

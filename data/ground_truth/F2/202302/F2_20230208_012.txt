@@ -1,0 +1,23 @@
+TOKO F2
+------------------------------------------
+No. Nota : K1-0000012
+Kasir    : KASIR
+------------------------------------------
+DII MAS 900 BTL
+   10 KARTON  x    176.000       1.760.000
+MINYAK KITA 1L RVL
+   10 KARTON  x    162.000       1.620.000
+------------------------------------------
+Subtotal       :                 3.380.000
+Bayar Tunai    :                 3.380.000
+Tot. Item      : 2 
+Customer       : C0129
+
+     ----- 08/02/2023 08.40.06 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
+
+
+
+

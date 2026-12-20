@@ -1,0 +1,29 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000004
+Kasir    : KASIR
+Customer : C0009
+------------------------------------------
+SOKLIN 380GR/CTN ISI 24
+23181      1 x     99.000          99.000
+INDOCAFE COFFEMIX/BAG
+06153      1 x    120.500         120.500
+MAMALIME 55ML/CTN 1000AN
+23096      1 x     56.500          56.500
+TEPUNG BRS ROSEBRND 500/CTN
+05006      1 x    113.000         113.000
+SASA 2000/PAK
+32136      1 x     36.300          36.300
+INDOFOOD RACIK TUMIS/TEMPE
+10202      2 x     15.250          30.500
+GOODDAY CAPPUCINO/RTG
+06203      3 x     16.300          48.900
+------------------------------------------
+Subtotal       :                   504.700
+Bayar Tunai    :                   504.700
+Tot. Item      : 7 
+
+     ----- 06/02/2023 10:49:37 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

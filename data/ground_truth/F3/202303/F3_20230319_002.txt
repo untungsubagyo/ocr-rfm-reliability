@@ -1,0 +1,27 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0002
+------------------------------------------
+GULA PASIR/SAK
+05026      1 x    617.500         617.500
+PUCUK HARUM JASMINE 24/CTN
+03179      2 x     59.500         119.000
+KINGKONG (CTN)
+22013      1 x    233.000         233.000
+KARA SANTAN KCL/CTN (36)
+10130      1 x     92.500          92.500
+KOPIKO SAK (BJ)
+09091      5 x      8.300          41.500
+SASA 1000S (PAK)
+10084      2 x     18.300          36.600
+------------------------------------------
+Subtotal       :                 1.140.100
+Bayar Tunai    :                 1.140.100
+Tot. Item      : 6 
+
+     ----- 19/03/2023 11:05:19 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN

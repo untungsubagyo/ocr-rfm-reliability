@@ -1,0 +1,33 @@
+TOKO F3
+a ------------------------------------------
+No. Nota : KS1-0000002
+Kasir    : KASIR
+Customer : C0022
+------------------------------------------
+TERIGU PAYUNG/SAK
+32145      2 x    219.000         438.000
+TERIGU SEGITIGA (SAK)
+32082      1 x    244.000         244.000
+TEPUNG PADI/ZAK
+32174      1 x    337.500         337.500
+LUWAK WHITE COFFIE/CTN
+03165      1 x    215.000         215.000
+TIGA SAPI/CTN
+04121      1 x    570.000         570.000
+MIE SEDAP ST (CTN)
+07014      2 x    101.300         202.600
+MAX TEA LEMON/PAK
+06195      2 x     34.000          68.000
+SASA 5000/BJ
+10276     10 x      4.600          46.000
+ENERGEN CKT/VAN/RTG
+32117      5 x     16.750          83.750
+------------------------------------------
+Subtotal       :                 2.204.850
+Bayar Tunai    :                 2.204.850
+Tot. Item      : 9 
+
+     ----- 22/02/2023 10:28:02 -----
+
+        BARANG YANG SUDAH DIBELI
+        TIDAK DAPAT DIKEMBALIKAN
